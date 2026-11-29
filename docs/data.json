@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-11-28T00:31:25.658Z",
-    "generatedAtJst": "2026-11-28 09:31:25",
-    "totalNews": 5714,
-    "totalAnalyses": 2594,
+    "generatedAt": "2026-11-29T00:31:25.989Z",
+    "generatedAtJst": "2026-11-29 09:31:25",
+    "totalNews": 5773,
+    "totalAnalyses": 2608,
     "totalCompetitors": 7
   },
   "news": [
@@ -44293,7 +44293,7 @@
       "company": "業界トレンド",
       "title": "総フォロワー100万人のSucleが実データから読み解く『2026年若年層トレンド』を発表 - PR TIMES",
       "url": "https://prtimes.jp/main/html/rd/p/000000186.000044523.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -45221,7 +45221,7 @@
       "company": "脅威の兆候",
       "title": "TWICE ジョンヨン、映画「新兵 ザ・ムービー」で看護将校役を熱演！監督が絶賛“150％満足して ...",
       "url": "https://news.yahoo.co.jp/articles/c2481e0f460f7d73752a9a521e9b81c9f807d85e/images/000",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -45237,7 +45237,7 @@
       "company": "脅威の兆候",
       "title": "結婚相手に「年収5000万円」求めて<b>炎上</b>から3か月 29歳婚活女性が近況報告「関係続かず10人 ...",
       "url": "https://news.yahoo.co.jp/articles/fb97af12ac8fdca50b63c408e89d266196bbf1ff/images/000",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -45245,7 +45245,7 @@
       "company": "脅威の兆候",
       "title": "結婚相手に「年収5000万円」求めて<b>炎上</b>から3か月 29歳婚活女性が近況報告 ... - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/fb97af12ac8fdca50b63c408e89d266196bbf1ff",
-      "status": "未処理"
+      "status": "エラー・要再試行"
     },
     {
       "id": "",
@@ -45253,7 +45253,7 @@
       "company": "脅威の兆候",
       "title": "神社の職員・レッドブルCM・<b>インフルエンサー</b>、神様に背を向けて映え目当てで踊る日本人（2 ...",
       "url": "https://www.jprime.jp/articles/-/44850?page=2",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -45261,7 +45261,7 @@
       "company": "脅威の兆候",
       "title": "<b>契約</b>保留・トレード直訴の巨人・山瀬慎之助、シーズン低迷の言い訳に「論外 - 週刊女性PRIME",
       "url": "https://www.jprime.jp/articles/-/44846",
-      "status": "未処理"
+      "status": "エラー・要再試行"
     },
     {
       "id": "",
@@ -45717,6 +45717,478 @@
       "company": "脅威の兆候",
       "title": "「私と復縁する？」人気美女 YouTuber、過去に「<b>炎上</b>して話題」元カレと赤裸々トーク 現在は ...",
       "url": "https://news.yahoo.co.jp/articles/6c005d5a29e7bb7302641ab4c74314b4381ca109/images/000",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "eスポーツチーム「REJECT」、所属VTuber6名が出演する3DライブREJECT Fes. Vol.1 \"Shine as One\" を2月22日にKT Zepp Yokohamaで開催 | 株式会社REJECTのプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xSFZCQmZfNkw4bUoyaXN3V2otcERmSWNBX29iNE9ibXV1NDNxYjBvZ2oxeEZzVE4tUmJDVTJkQTJSLUxSUnFoUTN3bWpvTU1VSDJHWGFDNDBnWHdOcWNNcnZyczQwWHFsT0E?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "アストリス・アドバイザリー・ジャパン株式会社が株式会社レノバ（証券コード:9519）に関する2027年3月期2Q決算アップデートレポートを発行 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4VTRiZS1kUkFUQ05mSTJLZ1d4SGZKVk4wZnczc1NwS0lBOXpYSXdNTDZ6cEJHNU5LLWRraWxCV0JFRWlOMzFLUUhzZEJQdWtoc244N1BVMWZjbjhhNTJiYTZkM0k3RlhUQkE?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "アストリス・アドバイザリー・ジャパン株式会社が株式会社ＥＲＴＨ Ｇｒｏｕｐ（証券コード:6072）に関する2026年10月の資金調達レポートを発行 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYXB1NFpWckxqb3p4cU80UUVpaXpjWWpQYmJodUVONkdLbEF1azJGTXNYbC1zLWRjbzhEX3dxeTR2MjlKaGZUZUQ4VGRVcVVqOFVOX1oyT0hfeUl0bmY0SHZJUWlKN1BRamc?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "アソビシステム",
+      "title": "一ノ瀬みか、エモーショナルなロックチューン「ラビ・ダン」配信<b>リリース</b> アニメーションMVも ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000964.000017258.html",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "アソビシステム",
+      "title": "Toua、初のクリスマスソング「Xmas with u」配信<b>リリース</b>決定 恋人と過ごす理想の ... - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000962.000017258.html",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-26",
+      "company": "アソビシステム",
+      "title": "MORE STAR、<b>新曲</b>「ANKI WITH ME」を<b>リリース</b> ヤマモトショウ作詞作曲の“令和の勉強ソング”",
+      "url": "https://prtimes.jp/main/html/rd/p/000000963.000017258.html",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "トレンダーズ",
+      "title": "<b>トレンダーズ</b>株式会社が『バーチャル経理アシスタント』を導入しました｜メリービズの ...",
+      "url": "https://www.merrybiz.jp/news/trenders/",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "<b>ナハト</b>、全国の高校生・大学生の夢中を応援する「GAKUFUN AWARD 2026」に ... - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000139.000063127.html",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "まだ何者でもないけど、じつは自分にちょっと期待してる。次の一歩を<b>ナハト</b>で。",
+      "url": "https://www.readytofashion.jp/recruitments/1160868149",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "売るだけの人から、売り方も考える人へ。次は事業を伸ばすことに挑戦しませんか - Wantedly",
+      "url": "https://www.wantedly.com/projects/2645020",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "全国の高校生・大学生の夢中を応援する「GAKUFUN AWARD 2026」にメインスポンサーとして参画",
+      "url": "https://news.nicovideo.jp/watch/nw20039998?news_ref=20_20",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "<b>Macbee Planet</b>が完全子会社のMacbee eightと連結子会社のMacbeevを吸収合併へ",
+      "url": "https://www.nihon-ma.co.jp/news/20261125_7095-17/",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "【Macbee Xの藤原社長が解説】生成AIを「使いこなせている」人の約6割超が単発利用・壁打ちの ...",
+      "url": "https://news.yahoo.co.jp/articles/3589dcb78c3ea7e7abad17ac3a102937944b491c",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "【Macbee Xの藤原社長が解説】生成AIを「使いこなせている」人の約6割超が単発利用・壁打ちの ...",
+      "url": "https://netkeizai.com/articles/detail/20723/2/1/1",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "【Macbee Xの藤原社長が解説】生成AIを「使いこなせている」人の約6割超が単発利用・壁打ちの ...",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/netkeizai/business/netkeizai-20723",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "WOLVES HAND、動物病院運営のJONOを子会社化",
+      "url": "https://ma.kotora.jp/archives/ma-news/ma-news-6371",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "読者への入口がウェブサイトの外へ広がる【今週のメディアニュースレターひとまとめ】11/28号",
+      "url": "https://media-innovation.jp/article/2026/11/28/144082.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "200人に聞いた！訪日外国人向けの情報発信で何を重視する？飲食店の検索・SNS・口コミ活用と ...",
+      "url": "https://www.jiji.com/jc/article?k=000000006.000171756&g=prt",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "主婦ママ・ファミリーに本音で選ばれる4大<b>マーケティング</b>手法 ～信頼・共感・体験・接点の ...",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000696_000005365/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "株式会社bibinと業務提携。再生報酬型UGC<b>マーケティング</b>プラットフォーム「BUZZ YELL」で ...",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000004_000186810/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "トランプ・メディア、株主票獲得に約21億円拠出 代理人費用に「言語道断」の批判",
+      "url": "https://finance.biggo.jp/news/c33c7355-4607-4d11-bc74-12774ff44373",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "Netflix、ラドフォード・スタジオ・センター取得へ。LAの制作投資を強化",
+      "url": "https://branc.jp/article/2026/11/27/3327.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "業界トレンド",
+      "title": "Netflix、<b>日本</b>コンテンツ共創の複数年計画「ウィズ・ジャパン」を発表。「アニメホーム」を190 ...",
+      "url": "https://branc.jp/article/2026/11/27/3328.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "業界トレンド",
+      "title": "バーニーズ ニューヨークで楽しめるホリデーのコンテンツ - ニコニコニュース",
+      "url": "https://news.nicovideo.jp/watch/nw20039485?news_ref=top_newComments",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "物理学者・大槻義彦さんが死去 90歳 長女が公表…生前の貴重なやりとり明かし ... - 宮崎日日新聞",
+      "url": "https://www.the-miyanichi.co.jp/oricon/1296236.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "博多華丸・大吉、探偵に扮し「肩こり」＆「寝不足」の真犯人突き止める あす放送『華 ... - 佐賀新聞",
+      "url": "https://www.saga-s.co.jp/articles/-/1839405",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "『チー付与』実写版・暗殺の母「料理」公開！ - アニメイトタイムズ",
+      "url": "https://www.animatetimes.com/news/details.php?id=1795820848",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "『チー付与』暗殺の母を柴田理恵さんが実写で演じる<b>ショートドラマ</b>公開 - 電ファミニコゲーマー",
+      "url": "https://news.denfaminicogamer.jp/news/2611283a",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "「チー付与」柴田理恵が演じる暗殺の母の日常描く実写<b>ショートドラマ</b>、全3本公開",
+      "url": "https://news.nicovideo.jp/watch/nw20042670?news_ref=search_search",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "業界トレンド",
+      "title": "<b>広告</b>タップでiPhone乗っ取り、暗号資産やパスワード窃取の恐れ、<b>日本</b>も標的に - ビジネス+IT",
+      "url": "https://www.sbbit.jp/article/cont1/188838",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "業界トレンド",
+      "title": "株式会社bibinと業務提携。再生報酬型UGCマーケティングプラットフォーム「BUZZ YELL」で ...",
+      "url": "https://www.jiji.com/jc/article?k=000000004.000186810&g=prt",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "業界トレンド",
+      "title": "法人購買者の82%がAIチャットボットから商品推奨 検索からAIへの移行データをファースト ...",
+      "url": "https://media-innovation.jp/article/2026/11/27/144076.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "UU所属<b>クリエイター</b>のこがちゃんちゃん・るい・ねむるが『オシグラフvol.5』に出演！直筆サイン ...",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000072_000125574/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "業界トレンド",
+      "title": "Vコレ第2弾楽曲「Resonance」のRe-rideアーティストが公開 音魂ヒビク・蒼星すいらが参加",
+      "url": "https://panora.tokyo/archives/164984",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "業界トレンド",
+      "title": "【DRESSTERIOR】<b>YouTube</b>ショップクルーズが大好評！スタイリスト・若狭恵美さんとの初 ...",
+      "url": "https://chofu.keizai.biz/release/692447/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "業界トレンド",
+      "title": "UU所属<b>クリエイター</b>のこがちゃんちゃん・るい・ねむるが『オシグラフvol.5』に出演！直筆サイン ...",
+      "url": "https://news.nicovideo.jp/watch/nw20040565?news_ref=20_20",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "「会社員のお姉さん」<b>インフルエンサー</b>、イメージ激変ニュー巻き髪ヘア公開「戦闘力があがった」",
+      "url": "https://news.livedoor.com/article/detail/32922445/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "飲食店を選ぶ決め手、お客さんの投稿18.0% SOEL<b>調査</b> | Dellows News（デロウズニュース）",
+      "url": "https://news.dellows.jp/1382752/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "業界トレンド",
+      "title": "200人に聞いた！訪日外国人向けの情報発信で何を重視する？飲食店の検索・SNS・口コミ<b>活用</b>と ...",
+      "url": "https://www.excite.co.jp/news/article/Prtimes_2026-11-28-171756-6/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "C Channel、「Threads」特化型のPRトライアウ用新メニューを発表",
+      "url": "https://topics.smt.docomo.ne.jp/article/netkeizai/business/netkeizai-20705",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "「会社員のお姉さん」<b>インフルエンサー</b>「チュロ団子」手にボディー際立つニット「女神様発見〜」",
+      "url": "https://topics.smt.docomo.ne.jp/article/nikkangeinou/entertainment/f-et-tp0-261127-202611270000399",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "城島茂、独立前の“<b>事務所</b>呼び出し”を回想 夜の飲みは全把握「なんで分かんの？」",
+      "url": "https://topics.smt.docomo.ne.jp/article/encount/entertainment/encount-1105637",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "脅威の兆候",
+      "title": "SkyDrive、GMO インターネットグループからの<b>資金調達</b>を実施 - エキサイトニュース",
+      "url": "https://www.excite.co.jp/news/article/Prtimes_2026-11-27-38857-250/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "【調査レポート】採用活動・展示会出展・<b>資金調達</b>などを同時に進める企業の割合 - 福島民友新聞社",
+      "url": "https://www.minyu-net.com/release/prtimes/detail/58509",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "米民主党勝利で経済の先行きが混沌 世界の株価、<b>資金調達</b>はどうなる？ - ライブドアニュース",
+      "url": "https://news.livedoor.com/topics/detail/32917347/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "豊橋のスタートアップ企業を後押し！事業成長や<b>資金調達</b>に向けVCから助言を受ける機会を創出",
+      "url": "https://news.livedoor.com/pr_topics/detail/32914719/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "英中銀、金融リスクの高まり指摘 ＡＩ関連の借り入れ急増で - ｄメニューニュース - NTTドコモ",
+      "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261127015",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "脅威の兆候",
+      "title": "「底辺<b>インフルエンサー</b>みたい」物議醸したTWICEサナの投稿…わかりにくい「#PR」に見るSNS ...",
+      "url": "https://news.livedoor.com/article/detail/32916901/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "「月額8000円を払って経済格差を見せつけられた…」<b>インフルエンサー</b>の有料コミュニティを解約 ...",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/moneypost/life/moneypost-1467749",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "「月額8000円を払って経済格差を見せつけられた…」<b>インフルエンサー</b>の有料コミュニティを解約 ...",
+      "url": "https://news.yahoo.co.jp/articles/b3a9cc4a4a6bfab932204a9050644cf1370a62b3?page=2",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "デビュー ２５周年の一青窈が日本クラウンへの<b>移籍</b>と新曲「こちらこそ」リリースを発表「一曲一 ...",
+      "url": "https://news.yahoo.co.jp/articles/ae762bc1ccd5877368cd3f5f0c41eafa9669fa24/images/000",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "「底辺<b>インフルエンサー</b>みたい」物議醸したTWICEサナの投稿…わかりにくい「#PR」に見るSNS ...",
+      "url": "https://news.livedoor.com/topics/detail/32916901/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "「底辺<b>インフルエンサー</b>みたい」物議醸したTWICEサナの投稿…わかりにくい「#PR」に見るSNS ...",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/searchkoreanews/world/searchkoreanews-38514",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "<b>インフルエンサー</b>やアスリートを起用するアンバサダー契約のひな型を作成した事例",
+      "url": "https://www.bengo4.com/tokyo/a_13101/l_1205611/case/91613/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "大槻義彦さん死去、90歳 反オカルト論客「火の玉教授」最期に反応した数学の難問（写真・画像 1 ...",
+      "url": "https://www.zakzak.co.jp/article/20261127-KISJF527UVHPPAWLHD4AIE7UXY/photo/RXWWCKD4K5HSXFPUNNXGVPCGSM/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "SixTONESファン「電車マック<b>炎上</b>」特定班とファンネミー（写真・画像 1/1） - zakⅡ",
+      "url": "https://www.zakzak.co.jp/article/20261127-D33DC7D7U5GO3GIK4BLB3AT2UE/photo/KCGO575FQFHYXDIAYOEJB5JSYU/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "SixTONESファン「電車マック<b>炎上</b>」特定班とファンネミー - zakⅡ",
+      "url": "https://www.zakzak.co.jp/article/20261127-D33DC7D7U5GO3GIK4BLB3AT2UE/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "婚活番組で「年収5000万」発言で<b>炎上</b>の29歳モデルにDM殺到→「１人ぼっちです」理由説明",
+      "url": "https://news.livedoor.com/article/detail/32913452/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "脅威の兆候",
+      "title": "婚活番組で「年収5000万」発言で<b>炎上</b>の29歳モデルにDM殺到→「１人ぼっちです」理由説明 …",
+      "url": "https://news.yahoo.co.jp/articles/4cf3aa4c885a13b978d1873efb8fc8e88afe0178",
       "status": "未処理"
     }
   ],
@@ -107532,6 +108004,346 @@
         "benchmark": 1
       },
       "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-11-26",
+      "company": "アソビシステム",
+      "title": "MORE STAR、<b>新曲</b>「ANKI WITH ME」を<b>リリース</b> ヤマモトショウ作詞作曲の“令和の勉強ソング”",
+      "url": "https://prtimes.jp/main/html/rd/p/000000963.000017258.html",
+      "totalScore": 17.5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 5,
+        "coreBusiness": 5,
+        "benchmark": 5
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-28",
+      "company": "トレンダーズ",
+      "title": "<b>トレンダーズ</b>株式会社が『バーチャル経理アシスタント』を導入しました｜メリービズの ...",
+      "url": "https://www.merrybiz.jp/news/trenders/",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "eスポーツチーム「REJECT」、所属VTuber6名が出演する3DライブREJECT Fes. Vol.1 \"Shine as One\" を2月22日にKT Zepp Yokohamaで開催 | 株式会社REJECTのプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xSFZCQmZfNkw4bUoyaXN3V2otcERmSWNBX29iNE9ibXV1NDNxYjBvZ2oxeEZzVE4tUmJDVTJkQTJSLUxSUnFoUTN3bWpvTU1VSDJHWGFDNDBnWHdOcWNNcnZyczQwWHFsT0E?oc=5",
+      "totalScore": 17,
+      "breakdown": {
+        "finance": 2,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 4,
+        "coreBusiness": 5,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "アストリス・アドバイザリー・ジャパン株式会社が株式会社レノバ（証券コード:9519）に関する2027年3月期2Q決算アップデートレポートを発行 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4VTRiZS1kUkFUQ05mSTJLZ1d4SGZKVk4wZnczc1NwS0lBOXpYSXdNTDZ6cEJHNU5LLWRraWxCV0JFRWlOMzFLUUhzZEJQdWtoc244N1BVMWZjbjhhNTJiYTZkM0k3RlhUQkE?oc=5",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "アストリス・アドバイザリー・ジャパン株式会社が株式会社ＥＲＴＨ Ｇｒｏｕｐ（証券コード:6072）に関する2026年10月の資金調達レポートを発行 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYXB1NFpWckxqb3p4cU80UUVpaXpjWWpQYmJodUVONkdLbEF1azJGTXNYbC1zLWRjbzhEX3dxeTR2MjlKaGZUZUQ4VGRVcVVqOFVOX1oyT0hfeUl0bmY0SHZJUWlKN1BRamc?oc=5",
+      "totalScore": 6,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "アソビシステム",
+      "title": "一ノ瀬みか、エモーショナルなロックチューン「ラビ・ダン」配信<b>リリース</b> アニメーションMVも ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000964.000017258.html",
+      "totalScore": 15.5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 3,
+        "directRivalry": 4,
+        "coreBusiness": 4,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "アソビシステム",
+      "title": "Toua、初のクリスマスソング「Xmas with u」配信<b>リリース</b>決定 恋人と過ごす理想の ... - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000962.000017258.html",
+      "totalScore": 15.5,
+      "breakdown": {
+        "finance": 2,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 4,
+        "coreBusiness": 4,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "<b>ナハト</b>、全国の高校生・大学生の夢中を応援する「GAKUFUN AWARD 2026」に ... - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000139.000063127.html",
+      "totalScore": 15.5,
+      "breakdown": {
+        "finance": 2,
+        "platform": 1,
+        "humanCapital": 3,
+        "directRivalry": 4,
+        "coreBusiness": 4,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "まだ何者でもないけど、じつは自分にちょっと期待してる。次の一歩を<b>ナハト</b>で。",
+      "url": "https://www.readytofashion.jp/recruitments/1160868149",
+      "totalScore": 11,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 3,
+        "directRivalry": 4,
+        "coreBusiness": 2,
+        "benchmark": 1
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "売るだけの人から、売り方も考える人へ。次は事業を伸ばすことに挑戦しませんか - Wantedly",
+      "url": "https://www.wantedly.com/projects/2645020",
+      "totalScore": 14.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 5,
+        "coreBusiness": 4,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "全国の高校生・大学生の夢中を応援する「GAKUFUN AWARD 2026」にメインスポンサーとして参画",
+      "url": "https://news.nicovideo.jp/watch/nw20039998?news_ref=20_20",
+      "totalScore": 17.75,
+      "breakdown": {
+        "finance": 3,
+        "platform": 3,
+        "humanCapital": 3,
+        "directRivalry": 4,
+        "coreBusiness": 4,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "<b>Macbee Planet</b>が完全子会社のMacbee eightと連結子会社のMacbeevを吸収合併へ",
+      "url": "https://www.nihon-ma.co.jp/news/20261125_7095-17/",
+      "totalScore": 8.75,
+      "breakdown": {
+        "finance": 3,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 1,
+        "benchmark": 2
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "【Macbee Xの藤原社長が解説】生成AIを「使いこなせている」人の約6割超が単発利用・壁打ちの ...",
+      "url": "https://news.yahoo.co.jp/articles/3589dcb78c3ea7e7abad17ac3a102937944b491c",
+      "totalScore": 15.5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 4,
+        "coreBusiness": 5,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "【Macbee Xの藤原社長が解説】生成AIを「使いこなせている」人の約6割超が単発利用・壁打ちの ...",
+      "url": "https://netkeizai.com/articles/detail/20723/2/1/1",
+      "totalScore": 12.25,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 3,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "【Macbee Xの藤原社長が解説】生成AIを「使いこなせている」人の約6割超が単発利用・壁打ちの ...",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/netkeizai/business/netkeizai-20723",
+      "totalScore": 13.75,
+      "breakdown": {
+        "finance": 2,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 4,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "WOLVES HAND、動物病院運営のJONOを子会社化",
+      "url": "https://ma.kotora.jp/archives/ma-news/ma-news-6371",
+      "totalScore": 6.75,
+      "breakdown": {
+        "finance": 3,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 2
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-11-25",
+      "company": "脅威の兆候",
+      "title": "TWICE ジョンヨン、映画「新兵 ザ・ムービー」で看護将校役を熱演！監督が絶賛“150％満足して ...",
+      "url": "https://news.yahoo.co.jp/articles/c2481e0f460f7d73752a9a521e9b81c9f807d85e/images/000",
+      "totalScore": 16,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 4,
+        "directRivalry": 3,
+        "coreBusiness": 5,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-25",
+      "company": "脅威の兆候",
+      "title": "結婚相手に「年収5000万円」求めて<b>炎上</b>から3か月 29歳婚活女性が近況報告「関係続かず10人 ...",
+      "url": "https://news.yahoo.co.jp/articles/fb97af12ac8fdca50b63c408e89d266196bbf1ff/images/000",
+      "totalScore": 6.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-11-25",
+      "company": "脅威の兆候",
+      "title": "神社の職員・レッドブルCM・<b>インフルエンサー</b>、神様に背を向けて映え目当てで踊る日本人（2 ...",
+      "url": "https://www.jprime.jp/articles/-/44850?page=2",
+      "totalScore": 12.25,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 4,
+        "benchmark": 1
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-24",
+      "company": "業界トレンド",
+      "title": "総フォロワー100万人のSucleが実データから読み解く『2026年若年層トレンド』を発表 - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000186.000044523.html",
+      "totalScore": 12.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 4,
+        "benchmark": 4
+      },
+      "status": "分析済"
     }
   ],
   "analyses": [
@@ -156466,6 +157278,272 @@
       "agenda": "トップクリエイターの独立志向が高まる中で、彼らがVAZに所属し続けるために、事務所の提供価値とレベニューシェアモデルをどのように再設計すべきか？",
       "summary": "クリエイターエコノミーは勝者総取り、事務所の価値再考",
       "axis": "両方"
+    },
+    {
+      "id": 2594,
+      "date": "2026-11-26",
+      "company": "アソビシステム",
+      "title": "MORE STAR、<b>新曲</b>「ANKI WITH ME」を<b>リリース</b> ヤマモトショウ作詞作曲の“令和の勉強ソング”",
+      "url": "https://prtimes.jp/main/html/rd/p/000000963.000017258.html",
+      "totalScore": 17.5,
+      "tags": [
+        "#アイドル・ファンビジネス",
+        "#コンテンツ制作",
+        "#自社IP・グッズ"
+      ],
+      "fact": "アソビシステム所属のアイドルグループMORE STARが、学生向けコンセプトの新曲「ANKI WITH ME」を配信リリースし、単独ライブで初披露、YouTubeでMVティザーを公開した。",
+      "intent": "競合のアソビシステムは、若年層をターゲットにしたアイドルグループを通じて、学生に親しみやすい「勉強ソング」というコンセプトで新規ファン層の獲得とエンゲージメント強化を図っている。これは、中毒性のあるコンテンツでSNSでの拡散性を意識し、VAZも強みとするZ世代・若年層へのリーチ力を活かした戦略の一環と推察される。",
+      "impact": "本ニュースは、VAZの2026年注力領域である「アイドルグループ」と直接的に合致しており、競合が具体的な活動を展開していることを示している。特に、「勉強ソング」というZ世代の共感を呼ぶコンセプトは、VAZが強みとする「\"広告っぽくない\"SNSコンテンツ制作」や「Z世代・若年層へのリーチ力」と親和性が高い。アソビシステムがMV公開をYouTubeで行い、今後のIP化やグッズ展開も視野に入れていると考えられるため、VAZが自社アイドルグループのIP化やグッズ展開を検討する上で、競合の戦略を詳細に分析する必要がある。",
+      "agenda": "競合アソビシステムのアイドルプロジェクトにおけるZ世代特化のコンテンツ企画やプロモーション戦略から、VAZのアイドルグループの差別化要素や具体的なコンテンツ戦略にどう活かすべきか？",
+      "summary": "アソビシステムがアイドル新曲でZ世代に訴求",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2595,
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "eスポーツチーム「REJECT」、所属VTuber6名が出演する3DライブREJECT Fes. Vol.1 \"Shine as One\" を2月22日にKT Zepp Yokohamaで開催 | 株式会社REJECTのプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xSFZCQmZfNkw4bUoyaXN3V2otcERmSWNBX29iNE9ibXV1NDNxYjBvZ2oxeEZzVE4tUmJDVTJkQTJSLUxSUnFoUTN3bWpvTU1VSDJHWGFDNDBnWHdOcWNNcnZyczQwWHFsT0E?oc=5",
+      "totalScore": 17,
+      "tags": [
+        "#アイドル・ファンビジネス",
+        "#コンテンツ制作",
+        "#自社IP・グッズ"
+      ],
+      "fact": "株式会社ナハト傘下のeスポーツチーム「REJECT」が、所属VTuber6名による3DライブをKT Zepp Yokohamaで開催する。",
+      "intent": "ナハトはeスポーツチームのIPを多角的に活用し、VTuber市場の成長とファンエンゲージメント手法の進化を取り込みながら、既存ファン層の拡大と新たな収益源の獲得を目指している。",
+      "impact": "本ニュースは、VAZの注力領域である「アイドルグループ」や「所属タレントのグッズ（IP）」と強く合致し、VTuberの3DライブはVAZが検討すべきバーチャルとリアルの融合型ファンエンゲージメントモデルとしてベンチマークになりうる。",
+      "agenda": "VAZのアイドルプロジェクトにおいて、バーチャル技術を活用した3Dライブをどのように導入し、既存のIP展開と融合させるべきか？",
+      "summary": "ナハト傘下のeスポーツチームがVTuber3Dライブを開催",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2596,
+      "date": "2026-11-27",
+      "company": "アソビシステム",
+      "title": "一ノ瀬みか、エモーショナルなロックチューン「ラビ・ダン」配信<b>リリース</b> アニメーションMVも ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000964.000017258.html",
+      "totalScore": 15.5,
+      "tags": [
+        "#アイドル・ファンビジネス",
+        "#コンテンツ制作",
+        "#自社IP・グッズ"
+      ],
+      "fact": "アソビシステム所属の元アイドルグループ「神宿」メンバー一ノ瀬みかが、ソロ4thデジタルシングル「ラビ・ダン」を配信リリースし、アニメーションMVも公開した。",
+      "intent": "アソビシステムは、元アイドルがソロアーティストとして成功するキャリアパスを積極的に支援することで、タレントのエンゲージメントを高め、長期的なIP価値を最大化する戦略を進めていると推測される。アニメーションMVとの組み合わせは、楽曲の視覚的魅力を高め、広範なファン層へのリーチを狙っている。",
+      "impact": "VAZが注力する「アイドルグループ」プロジェクトにおいて、競合アソビシステムが元アイドルタレントのソロアーティストとしてのIP育成に成功している点は重要である。これは、アイドル活動終了後のキャリアパスを多様化させ、タレントの長期的な価値向上に繋がるモデルとして参考にすべき。特に「所属タレントのグッズ（IP）」展開において、楽曲やMVといったデジタルIPの創出は、グッズ化以外の新たな収益源となり得る。",
+      "agenda": "VAZのアイドルプロジェクトにおいて、グループ卒業後のメンバーのキャリアパスとして、ソロアーティスト活動やデジタルIP（楽曲・MV）創出をどのように支援・マネタイズしていくべきか。",
+      "summary": "アソビシステムの元アイドルタレントが新曲リリース、MV公開。",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2597,
+      "date": "2026-11-27",
+      "company": "アソビシステム",
+      "title": "Toua、初のクリスマスソング「Xmas with u」配信<b>リリース</b>決定 恋人と過ごす理想の ... - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000962.000017258.html",
+      "totalScore": 15.5,
+      "tags": [
+        "#コンテンツ制作",
+        "#自社IP・グッズ",
+        "#タレント発掘・育成"
+      ],
+      "fact": "アソビシステム所属のインフルエンサーTouaが初のクリスマスソングを配信リリースし、アーティスト活動を本格化させる。",
+      "intent": "インフルエンサーマーケティング市場の競争激化と広告収益依存脱却のため、タレントのIP化と多角的な収益源確保が業界共通の課題。Touaのような既存のSNS影響力を持つタレントが音楽活動を行うことで、ファンエンゲージメントを深め、広告以外のマネタイズ機会を創出することが狙い。",
+      "impact": "VAZは「所属タレントのグッズ（IP）」と「アイドルグループ」を注力領域としており、Touaによる音楽リリースは、インフルエンサーを起点としたIP創出・拡大戦略の成功事例として注視すべき。特にTouaが10代に支持されている点はVAZの強みであるZ世代・若年層へのリーチ力と合致しており、VAZも自社タレントの音楽活動支援や、それに付随するIP展開を加速させることで新たな収益源を確立できる可能性がある。",
+      "agenda": "自社所属タレントのIP強化のため、Touaのような音楽リリースを含む多角的なタレント活動をどのように支援し、新たな収益源に繋げるべきか？",
+      "summary": "Toua初のクリスマスソング配信、IP強化へ",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2598,
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "<b>ナハト</b>、全国の高校生・大学生の夢中を応援する「GAKUFUN AWARD 2026」に ... - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000139.000063127.html",
+      "totalScore": 15.5,
+      "tags": [
+        "#タレント発掘・育成",
+        "#自社IP・グッズ",
+        "#アイドル・ファンビジネス"
+      ],
+      "fact": "株式会社ナハトが全国の高校生・大学生を対象とした「GAKUFUN AWARD 2026」にメインスポンサーとして参画し、取締役が審査員を務める。",
+      "intent": "ナハトは「若手の抜擢や挑戦を重視し、「ドラマを起こせ。」というミッションのもと、将来のタレントやクリエイター、あるいは社内人材となりうる若年層との接点をイベント協賛を通じて構築し、長期的な人材獲得と企業イメージ向上を図る意図がある。",
+      "impact": "ナハトのこの動きは、VAZの強みであるZ世代・若年層へのリーチ力と、注力領域である「アイドルグループ」「所属タレントのグッズ（IP）」に直接的に関連し、潜在的なタレント獲得競争の激化を意味する。競合が若年層コミュニティへ初期段階から関与することで、VAZの将来的なIP創出やインフルエンサーネットワーク拡大の機会を奪う可能性がある。",
+      "agenda": "Z世代・若年層のタレント・クリエイターの原石を早期に発掘し囲い込むため、VAZは既存の強みを活かした独自の育成プログラムやコミュニティ施策を展開すべきか？",
+      "summary": "ナハトが若年層イベントに協賛し将来のタレントを発掘",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2599,
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "まだ何者でもないけど、じつは自分にちょっと期待してる。次の一歩を<b>ナハト</b>で。",
+      "url": "https://www.readytofashion.jp/recruitments/1160868149",
+      "totalScore": 11,
+      "tags": [
+        "#コンテンツ制作",
+        "#新規マネタイズ事業",
+        "#プランニング・企画"
+      ],
+      "fact": "株式会社ナハトが、「まだ何者でもないけど、じつは自分にちょっと期待してる」というメッセージで幅広いポテンシャル層を対象とした正社員転職・求人情報を公開した。",
+      "intent": "インフルエンサーマーケティング市場の成長が続く中で、競合各社は事業拡大と競争力強化のために優秀な人材確保を急務としています。ナハトはVAZの直接競合であり、特にZ世代・若年層向けコンテンツやインフルエンサーマネジメントにおいて競合性が高いため、今回の採用活動は既存事業の強化や新規事業領域への進出を通じてVAZとの差別化を図ろうとする意図があると考えられます。ポテンシャル重視の採用姿勢は、長期的な視点で組織力を高め、事業の多角化を視野に入れている可能性も示唆しています。",
+      "impact": "ナハトの採用強化は、インフルエンサーマーケティング業界全体における人材獲得競争の激化を加速させる可能性があります。VAZが掲げる2026年注力領域（TikTokショップ、タレントIPグッズ、インフルエンサーネットワーク、アイドルグループ、美容UGC生成）の推進には、企画、営業、マネジメントなど多様な専門性を持つ人材が不可欠です。競合が積極的な採用を行うことで、これらの領域でVAZが必要とする人材の獲得難易度が上がり、注力領域の推進スピードに悪影響を及ぼす懸念があります。特に、VAZの強みである美容・コスメ領域の親和性を鑑みると、競合が同領域の人材を強化した場合、顧客やインフルエンサーの奪い合いが激化するリスクも考慮すべきです。",
+      "agenda": "競合が人材獲得を強化する中、VAZは2026年注力領域の推進に必要な人材をどのように確保し、彼らを惹きつけ定着させるための採用・育成戦略をどのように再構築すべきか？",
+      "summary": "競合ナハトが積極採用で事業強化へ",
+      "axis": "両方"
+    },
+    {
+      "id": 2600,
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "売るだけの人から、売り方も考える人へ。次は事業を伸ばすことに挑戦しませんか - Wantedly",
+      "url": "https://www.wantedly.com/projects/2645020",
+      "totalScore": 14.75,
+      "tags": [
+        "#新規マネタイズ事業",
+        "#プランニング・企画",
+        "#ECコマース"
+      ],
+      "fact": "株式会社ナハトは、事業を伸ばすことを目指し、「VIP事業推進・営業企画」として、単なる営業だけでなく、売り方まで考えるセールス・事業開発人材をWantedlyで募集している。",
+      "intent": "インフルエンサーマーケティング市場において、単なる案件獲得だけでなく、広告主の事業成長に深くコミットする提案力や、D2Cのような高付加価値な新規事業創出が求められるフェーズに入っている。ナハトはこうした市場の変化に対応し、営業を「事業推進の要」と位置付け、顧客の深層ニーズに応える企画力と実行力を兼ね備えた人材を獲得することで、競合との差別化を図り、新たな収益源を確立しようとしていると推察される。",
+      "impact": "ナハトが営業・事業開発の質的向上を図ることは、VAZにとって直接的な競合圧力となる。特に「新規事業 D2C」への言及は、VAZの2026年注力領域である「TikTokショップ」「所属タレントのグッズ（IP）」「美容UGC生成」といった新規マネタイズやECコマース領域と強く重なり、ナハトがこれらの領域で攻勢をかけてくる可能性を示唆している。VAZが強みとする\"広告っぽくない\"コンテンツ制作力に加え、ナハトのように事業全体を伸ばす視点での営業企画力が求められる競争環境になると考えられる。",
+      "agenda": "ナハトが営業企画の質的強化で新規事業・D2Cを推進する中、VAZはアカウントDivのプランニングチームをどのように強化し、注力領域における事業成長を加速させるか？",
+      "summary": "ナハトがD2C・新規事業推進に向け営業企画人材を募集",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2601,
+      "date": "2026-11-27",
+      "company": "株式会社ナハト",
+      "title": "全国の高校生・大学生の夢中を応援する「GAKUFUN AWARD 2026」にメインスポンサーとして参画",
+      "url": "https://news.nicovideo.jp/watch/nw20039998?news_ref=20_20",
+      "totalScore": 17.75,
+      "tags": [
+        "#タレント発掘・育成",
+        "#アイドル・ファンビジネス",
+        "#コンテンツ制作"
+      ],
+      "fact": "株式会社ナハトが全国の高校生・大学生を対象とした「GAKUFUN AWARD 2026」にメインスポンサーとして参画した。",
+      "intent": "ナハトは、Z世代・若年層のクリエイターやタレント発掘競争が激化する中で、早期から将来有望な人材との接点を構築し、育成・囲い込みを図ることで、今後の事業基盤強化や若年層インサイトの獲得を目指していると推察される。",
+      "impact": "本ニュースは、VAZの強みである「Z世代・若年層へのリーチ力」および「所属インフルエンサーを起点としたコンテンツ制作力」が、競合であるナハトの同様のターゲット層へのアプローチによって競争激化することを意味する。特にVAZの注力領域である「アイドルグループ」の創設や「インフルエンサーネットワーク」の拡大において、ナハトが潜在的なタレント層へのアクセスを先行して確立しようとしている点に注目が必要である。",
+      "agenda": "ナハトの若年層向けアワード協賛に対し、VAZは「Z世代・若年層へのリーチ力」や「アイドルグループ」育成の強みを活かし、潜在的タレント/クリエイターとの接点をどのように強化・差別化すべきか？",
+      "summary": "ナハトが若年層向けアワードに協賛",
+      "axis": "両方"
+    },
+    {
+      "id": 2602,
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "【Macbee Xの藤原社長が解説】生成AIを「使いこなせている」人の約6割超が単発利用・壁打ちの ...",
+      "url": "https://news.yahoo.co.jp/articles/3589dcb78c3ea7e7abad17ac3a102937944b491c",
+      "totalScore": 15.5,
+      "tags": [
+        "#新規マネタイズ事業",
+        "#コンテンツ制作",
+        "#広告主動向"
+      ],
+      "fact": "Macbee Xの藤原社長が、生成AIの活用が個人の業務効率化から事業成果を問う段階へ移行している現状と、企業活動の変化の必要性を解説した。",
+      "intent": "Macbee Planetはマーケティングとテクノロジーに強みを持つ企業であり、生成AIを自社のマーケティングソリューションに組み込むことで競合優位性を確立しようとしている。多くの企業が生成AIを単発利用に留める中、同社はより深いレベルでの事業成果への貢献を目指す視点を提示し、市場におけるリーダーシップを示し、新たな顧客獲得や既存顧客への価値向上を狙っている。VAZのようなインフルエンサーマーケティングを主軸とする企業にとっても、広告主からAIを活用した効率的かつ成果に直結するソリューション提案が求められる圧力が高まっている状況が背景にある。",
+      "impact": "Macbee Planetが生成AIを事業成果に直結させる動きは、VAZが競合するマーケティングソリューション市場において、AI活用による提案力の強化が不可欠であることを示唆する。VAZの強みである「コンテンツ制作力」や「\"広告っぽくない\"SNSコンテンツ制作」も、生成AIによる企画立案補助やコンテンツ生成支援によって効率化・高度化できる可能性がある。特にVAZの注力領域である「TikTokショップ」の商品訴求コンテンツや「美容UGC生成」において、生成AIを活用した効率的なコンテンツ制作・分析・最適化は、競合との差別化要因となりうる。また、「新規マネタイズ事業」の立ち上げにおいても、AIを組み込んだ新たなサービス開発は重要な戦略となるだろう。",
+      "agenda": "VAZは、生成AIの活用を単なる効率化ツールとしてではなく、コンテンツ制作、新規事業、広告主への提案において「事業成果」を最大化する戦略的ツールとしてどのように統合すべきか？",
+      "summary": "Macbee Planetが生成AIの事業成果貢献への移行を提唱",
+      "axis": "両方"
+    },
+    {
+      "id": 2603,
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "【Macbee Xの藤原社長が解説】生成AIを「使いこなせている」人の約6割超が単発利用・壁打ちの ...",
+      "url": "https://netkeizai.com/articles/detail/20723/2/1/1",
+      "totalScore": 12.25,
+      "tags": [
+        "#プランニング・企画",
+        "#新規マネタイズ事業",
+        "#プラットフォーム動向"
+      ],
+      "fact": "Macbee Planetの藤原社長が、生成AI利用者の約6割が単発利用や壁打ちに留まっている現状を解説した。",
+      "intent": "デジタルマーケティング業界では、AIによる業務効率化と新規事業創出への期待が高まる一方、多くの企業が具体的な活用ノウハウやビジネスモデルへの統合に課題を抱えている。Macbee Planetは、この課題認識を共有しつつ、AI活用ソリューションの提供を通じて競合優位性を確立しようとしていると推測される。",
+      "impact": "本ニュースは、競合であるMacbee Planetが生成AIの戦略的活用を模索していることを示唆する。VAZの注力領域である美容UGC生成やTikTokショップでのコンテンツ企画・制作において、AIによる効率化は大きな可能性を秘める。しかし、単発利用に留まる現状は、VAZがAIを導入する際の具体的な活用シナリオと業務フローへの統合の重要性を浮き彫りにする。VAZは競合の動向を注視しつつ、AIをコンテンツ制作力強化や新規マネタイズに繋げるためのロードマップを策定する必要がある。",
+      "agenda": "VAZは、生成AIの単発利用に終わらず、タレントIPグッズ制作や美容UGC生成など注力領域でAIを深く統合し、競合優位性を確立する具体的な施策をどのように実行すべきか？",
+      "summary": "Macbee Planet社長が生成AI活用現状を解説",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2604,
+      "date": "2026-11-27",
+      "company": "Macbee Planet",
+      "title": "【Macbee Xの藤原社長が解説】生成AIを「使いこなせている」人の約6割超が単発利用・壁打ちの ...",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/netkeizai/business/netkeizai-20723",
+      "totalScore": 13.75,
+      "tags": [
+        "#新規マネタイズ事業",
+        "#プランニング・企画",
+        "#広告主動向"
+      ],
+      "fact": "Macbee Xの藤原社長は、生成AIの活用が個人の業務効率化から、複数の業務を自律的に実行し事業成果に繋げる段階へと移行していると解説した。",
+      "intent": "競合であるMacbee Planetは、デジタルマーケティング領域において、AIのような先進技術を活用して顧客企業のマーケティング課題解決を目指し、市場での競争優位を確立しようとしている。生成AIの普及に伴い、単なる効率化ツールとしての利用から一歩進んで、具体的な事業成果を追求する段階への移行は、差別化と新たな付加価値創出の機会と捉えられており、自社の知見とソリューション提供力をアピールする意図がある。",
+      "impact": "このニュースは、VAZのマーケティング軸における「新規マネタイズ事業」や「プランニング・企画」に対し、生成AIの本格的な導入と活用を加速させる必要性を示唆する。VAZの強みであるコンテンツ制作力や美容・コスメ領域との親和性をAIで強化し、「TikTokショップ」の商品訴求力向上や「美容UGC生成」の精度向上に繋げることが可能であり、VAZの注力領域の多くでAI活用が競争優位性を生む。競合が事業成果に繋がるAI活用を志向する中、VAZも単なる効率化に留まらず、AIを駆使した独自の付加価値創出戦略が不可欠である。",
+      "agenda": "VAZは生成AIを単なる業務効率化に留めず、自社の注力領域であるTikTokショップ、IPグッズ、インフルエンサーNW、アイドル、美容UGC生成において、いかに事業成果に直結するAI活用戦略を構築し、競合優位性を築くべきか。",
+      "summary": "競合が生成AIを事業成果へ転換する段階を解説",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2605,
+      "date": "2026-11-25",
+      "company": "脅威の兆候",
+      "title": "TWICE ジョンヨン、映画「新兵 ザ・ムービー」で看護将校役を熱演！監督が絶賛“150％満足して ...",
+      "url": "https://news.yahoo.co.jp/articles/c2481e0f460f7d73752a9a521e9b81c9f807d85e/images/000",
+      "totalScore": 16,
+      "tags": [
+        "#タレント移籍・独立",
+        "#アイドル・ファンビジネス",
+        "#自社IP・グッズ"
+      ],
+      "fact": "K-POPアイドルグループTWICEのジョンヨンが映画「新兵 ザ・ムービー」で女優としてデビューし、移籍後の活動に注目が集まっている。",
+      "intent": "K-POP業界では、アイドルグループの活動と並行して、メンバー個々のキャリアパス多様化（演技、ソロ活動、モデルなど）が進んでおり、これによりタレントのIP価値を最大化し、長期的な収益源を確保する戦略が一般的。特に契約更新や移籍のタイミングで新たな活動領域を模索する傾向が強く、ファン層の拡大や多角的なファンエンゲージメントを狙う。今回のジョンヨンの女優デビューは、彼女自身の新たなキャリア構築と、所属事務所がタレントのIP価値を多様な形で活用しようとする意図の現れと解釈できる。",
+      "impact": "本ニュースは、VAZの2026年注力領域である「アイドルグループ」と「所属タレントのグッズ（IP）」に直接的な影響を与える。人気アイドルの多角的な活動展開（女優業進出）は、VAZが育成するアイドルグループのメンバーにも同様のキャリアパス設計の可能性を示唆し、IP価値向上戦略の参考となる。また、「移籍」の示唆は、タレント市場における人材流動の活発化を意味し、VAZのタレントマネジメント戦略や新規アイドル育成において、引き抜き・流出リスクへの対応や魅力的なキャリアパス提示の重要性が増す。特にK-POPアイドルの高い市場価値や多角的な活動展開は、VAZの「Z世代・若年層へのリーチ力」をさらに強化するためのヒントとなる。",
+      "agenda": "VAZのアイドルプロジェクトにおいて、所属タレントのIP価値を最大化するための多角的なキャリアパス（例: 女優業進出）をどのように設計し、実行していくべきか？",
+      "summary": "TWICEジョンヨン女優デビュー、移籍示唆で多角活動",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2606,
+      "date": "2026-11-25",
+      "company": "脅威の兆候",
+      "title": "神社の職員・レッドブルCM・<b>インフルエンサー</b>、神様に背を向けて映え目当てで踊る日本人（2 ...",
+      "url": "https://www.jprime.jp/articles/-/44850?page=2",
+      "totalScore": 12.25,
+      "tags": [
+        "#炎上・リスク",
+        "#コンテンツ制作",
+        "#プラットフォーム動向"
+      ],
+      "fact": "神社でインフルエンサーが「映え」目的で不適切なダンス動画をTikTokに投稿し炎上した。",
+      "intent": "インフルエンサーやコンテンツクリエイターが「映え」やバズを追求するあまり、公共の場や文化的・宗教的施設におけるマナーや倫理観を見失いがちである。TikTokのような短尺動画プラットフォームでは、視覚的インパクトが重視され、倫理的配慮が後回しになる傾向がある。企業や広告主も、インフルエンサーの影響力だけでなく、そのコンテンツの社会的責任やブランド毀損リスクをより厳しく評価するようになっており、インフルエンサーマネジメント側にも高いガバナンスが求められる。",
+      "impact": "VAZの所属タレントマネジメントとコンテンツ制作事業は、本件のような炎上リスクと隣り合わせである。特に注力領域であるTikTokショップや美容UGC生成において、インフルエンサーの不適切な行動やコンテンツが原因で炎上した場合、ブランドイメージの失墜や広告主からの信頼喪失、さらには事業収益への悪影響は避けられない。VAZの強みである「\"広告っぽくない\"SNSコンテンツ制作」は、社会規範を超えるリスクも内包する諸刃の剣と認識すべきである。",
+      "agenda": "所属タレントのSNS活動における倫理ガイドラインを再整備し、炎上リスクを未然に防ぐための具体的な教育体制を強化すべきではないか？また、広告主やパートナー企業に対し、タレントの活動におけるリスク管理体制についてどのように説明責任を果たし、信頼を維持していくべきか？",
+      "summary": "インフルエンサーの不適切SNS投稿による炎上事例",
+      "axis": "両方"
+    },
+    {
+      "id": 2607,
+      "date": "2026-11-24",
+      "company": "業界トレンド",
+      "title": "総フォロワー100万人のSucleが実データから読み解く『2026年若年層トレンド』を発表 - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000186.000044523.html",
+      "totalScore": 12.75,
+      "tags": [
+        "#市場規模・調査",
+        "#プランニング・企画",
+        "#新規マネタイズ事業"
+      ],
+      "fact": "FinT社運営のSNSメディアSucleが、総フォロワー100万人のデータに基づき「お金をかけない自己表現」をキーワードとする2026年若年層トレンドレポートを発表した。",
+      "intent": "FinT社は自社メディア「Sucle」を通じて、若年層のリアルな消費行動や価値観の変化を早期に捉え、これをコンテンツ企画や企業へのマーケティング支援に活かそうとしている。経済状況や価値観の変化から、単に高価な商品を購入するだけでなく、身近なものを活用し工夫することで個性を表現する「お金をかけない自己表現」が台頭しており、彼らが保有するSNSデータがその裏付けを提供することで、広告主やコンテンツ制作者がZ世代の心をつかむ上で不可欠なインサイトを提供している。",
+      "impact": "本トレンドは、VAZの強みである「Z世代・若年層へのリーチ力」と「\"広告っぽくない\"SNSコンテンツ制作」に直結する。特にVAZの注力領域である「美容UGC生成」においては、「100均ミニコスメ缶」のような“お金をかけない自己表現”をテーマにしたコンテンツ企画は、共感を呼びやすく高いUGC創出に繋がりやすい。また、「タレントIPグッズ」開発においても、単価だけでなく、若年層が自己表現に使えるような工夫された安価なアイテムや、DIY要素を取り入れたプロダクト展開を検討するきっかけとなり、これはタイアップ案件のプランニングや新規マネタイズ事業にも応用可能だ。",
+      "agenda": "「お金をかけない自己表現」トレンドを踏まえ、VAZの強みである美容・コスメ領域で、タレントやUGCクリエイターが共感を呼ぶコンテンツやIPグッズを企画するには、具体的にどのようなアプローチが可能か？",
+      "summary": "Sucleが2026年若年層トレンド発表：「お金をかけない自己表現」",
+      "axis": "両方"
     }
   ],
   "competitors": [
@@ -156500,8 +157578,8 @@
   ],
   "home": {
     "monthLabel": "2026年11月",
-    "thisMonthNewsCount": 1260,
-    "thisMonthAnalysisCount": 353,
+    "thisMonthNewsCount": 1319,
+    "thisMonthAnalysisCount": 367,
     "highlights": [
       {
         "id": 0,
@@ -156564,13 +157642,13 @@
     "ranking": [
       {
         "company": "業界トレンド",
-        "totalScore": 15617.75,
-        "count": 1057
+        "totalScore": 15630.5,
+        "count": 1058
       },
       {
         "company": "アソビシステム",
-        "totalScore": 9990.5,
-        "count": 604
+        "totalScore": 10039,
+        "count": 607
       },
       {
         "company": "トレンダーズ",
@@ -156578,14 +157656,14 @@
         "count": 192
       },
       {
-        "company": "脅威の兆候",
-        "totalScore": 2623.5,
-        "count": 188
+        "company": "株式会社ナハト",
+        "totalScore": 2668.89,
+        "count": 178
       },
       {
-        "company": "株式会社ナハト",
-        "totalScore": 2592.89,
-        "count": 173
+        "company": "脅威の兆候",
+        "totalScore": 2651.75,
+        "count": 190
       },
       {
         "company": "GROVE株式会社",
@@ -156594,8 +157672,8 @@
       },
       {
         "company": "Macbee Planet",
-        "totalScore": 1555.67,
-        "count": 123
+        "totalScore": 1597.17,
+        "count": 126
       },
       {
         "company": "TORIHADA",
@@ -156611,39 +157689,39 @@
     "topTags": [
       {
         "tag": "#新規マネタイズ事業",
-        "count": 1102
+        "count": 1108
       },
       {
         "tag": "#コンテンツ制作",
-        "count": 1019
+        "count": 1027
       },
       {
         "tag": "#自社IP・グッズ",
-        "count": 977
+        "count": 983
       },
       {
         "tag": "#アイドル・ファンビジネス",
-        "count": 876
+        "count": 882
       },
       {
         "tag": "#プラットフォーム動向",
-        "count": 621
+        "count": 623
       },
       {
         "tag": "#広告主動向",
-        "count": 547
+        "count": 549
       },
       {
         "tag": "#タレント発掘・育成",
-        "count": 468
+        "count": 471
       },
       {
         "tag": "#ECコマース",
-        "count": 456
+        "count": 457
       },
       {
         "tag": "#プランニング・企画",
-        "count": 356
+        "count": 361
       },
       {
         "tag": "#タイアップ案件",
@@ -156651,9 +157729,9 @@
       }
     ],
     "axisCounts": {
-      "タレント軸": 971,
-      "マーケティング軸": 705,
-      "両方": 881,
+      "タレント軸": 977,
+      "マーケティング軸": 708,
+      "両方": 886,
       "業界全般": 36
     },
     "tagMaster": {
