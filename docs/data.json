@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T00:31:30.298Z",
-    "generatedAtJst": "2026-12-06 09:31:30",
-    "totalNews": 6113,
-    "totalAnalyses": 2697,
+    "generatedAt": "2026-12-07T00:31:27.363Z",
+    "generatedAtJst": "2026-12-07 09:31:27",
+    "totalNews": 6155,
+    "totalAnalyses": 2708,
     "totalCompetitors": 7
   },
   "news": [
@@ -47053,7 +47053,7 @@
       "company": "業界トレンド",
       "title": "TimeTreeが実践した“質の高い認知”を引き出す「<b>TikTok</b>×DOOH」施策のホワイトペーパーを公開",
       "url": "https://kyodonewsprwire.jp/release/202611261125",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -47061,7 +47061,7 @@
       "company": "業界トレンド",
       "title": "2026-12-01 04:40 ジェラフルイオンモール東員店オープンと - - エキサイトニュース",
       "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-01-142962-30/",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -47093,7 +47093,7 @@
       "company": "業界トレンド",
       "title": "審査委員長は足立光氏、「日本のBtoCマーケターTOP10」実施決定 - MarkeZine（マーケジン）",
       "url": "https://markezine.jp/article/detail/78011?p=2",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -47101,7 +47101,7 @@
       "company": "業界トレンド",
       "title": "TimeTreeが実践した“質の高い認知”を引き出す「TikTok×DOOH」施策のホワイトペーパーを公開",
       "url": "https://news.infoseek.co.jp/article/kyodopr202611261125/",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -47109,7 +47109,7 @@
       "company": "業界トレンド",
       "title": "AI時代のPR実践フレームワークを発表 | ビルコム株式会社のプレスリリース - PR TIMES",
       "url": "https://prtimes.jp/main/html/rd/p/000000061.000056738.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -47117,7 +47117,7 @@
       "company": "脅威の兆候",
       "title": "ライブ配信者のマネジメントからAI開発まで手がけるライバー、イノベーションのCVCから資金調達",
       "url": "https://thebridge.jp/2026/11/liver-innovation-hayate-cvc",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -47189,7 +47189,7 @@
       "company": "脅威の兆候",
       "title": "車椅子<b>インフルエンサー</b>内藤沙月被告 娘殺害の裁判で語った日々 - ライブドアニュース",
       "url": "https://news.livedoor.com/topics/detail/32944522/",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -47197,7 +47197,7 @@
       "company": "脅威の兆候",
       "title": "【詳報】“車椅子<b>インフルエンサー</b>”「毎日ごめんねって…」生後3か月の娘を殺害 裁判で語った ...",
       "url": "https://news.livedoor.com/article/detail/32944522/",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -48909,6 +48909,342 @@
       "company": "脅威の兆候",
       "title": "「日本を破ること自体が奇跡」……13連敗の韓国野球、現役選手が高校野球部の&quot;数の差&quot;を指摘",
       "url": "https://topics.smt.docomo.ne.jp/amp/article/qoly/sports/qoly-9260b86ddc304919f53af553ca329e3294baac1f",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "GROVE株式会社",
+      "title": "首都圏中古マンション市場に異変――成約件数6ヵ月連続減少の背景にある「都心・築浅マンション」の在庫急増 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOTAzNUJsRUdscWZMT0NQV1pTLVJDMjc1ekFiWkR3dU5mb3BCd01NZFlnbWNvSG8xUHFleWlydkVZVjk4UEdFZjhQSmZtLXRoSUhBRDh5T2pCWTBMQWpqREExVllBUnFrLXJqdWRYbG15MWNxN3MycVlsbnJQaFNSeVR3?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-25",
+      "company": "GROVE株式会社",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0hLcW8yRmRvRmpGVFpoXzVNLXpPTTRBZU9pTl9fbHRfbnRuUnBTZVdMY2NOTzdQdU12Y0ZybUtaQzNfSkJSNFczY1FQRzJCT3dfR0lNRTBfWmxwV3UzdUU2dlllWkFpU1FVdVBnd05WUi0tZ1gtNFlUdzBBZThacXZ3?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "株式会社ナハト",
+      "title": "地域に根ざした育成で高校生Jリーガーを輩出するロアッソ熊本アカデミーが公式アプリをリリース！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemhkWTA1QTg1ajNSX0lPTlJTY09PWV83cElaNWppZ2lqenpsLWlET3poQzQyOEZzV1o1aHZWVTVLdWQyTDd0d3ZDQlJLUWJaaUVzUGVndHlkR0hiMjA3dVBHWDJ4dHBlMGl3RFZ4c0xqWGxXdlpOMmdTTnhUaVFidDN3?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "Macbee Planet",
+      "title": "Macbee Planet、株式会社ジェーシーアンドジーの完全子会社化に関するお知らせ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRl8xb0hwNnRUbW1BQm9MNTJPQm5waXFsZE9UaVcyVU55UnR0NG0tc09UVExSMUlHeTJnU0dIQ0xhUXppcDZBbVZJQ0t6TlVpRFp3Vm1GbURlSEpDVzFfMUhSMTRVaWg1em9oazh2Z093S3RhTlQ0elZmbWRWZ1ZKRHN3?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2024-09-19",
+      "company": "Macbee Planet",
+      "title": "もっと便利に、お得に活用【WiFiBOX】公式アプリをリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFJGXzVaRUxxckhkUXBtODY2dzNyX0Z0cWF4ZkM2M09ReEUwYzFyRThtbDBaZjQ4UGhuN3NuZUdZdGtZdVdDT2lTUlQ3NS1KYlJIcFhKT3h6SEhLak5yaUdDTVFkTkFiLTJsX2FyU3EtV0IwbXRYTWltbTRwY2FmdVhR?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "株式会社Natee",
+      "title": "CData Software Japan、Azure Marketplace でETL / ELT ツール『CData Sync』の日本語版をリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVEQ3dXd4bC1VcHVGQ2NGMU5lblkzUVptQUlCYTJqMldJbWxKV1poeG1RZFhtS1RDT01vNkktQTB6WFRuc1BwZ0xfT1hsQU5Pa3JDU0ozdkRnVjktZ0RCSVBMLWljandwWkVRV3ZFbURZbDRmRkpQeE9MWDlUNV9xT1Nn?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "TORIHADA",
+      "title": "【4月15日(水) 16:30~開催】海洋が秘めるGX 〜次世代を切り開く地域の実装〜 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOEU2VW5EZkd0bk55bHJqaERiMlQwUV84dzU5d3hzRVF2cUNsbnlDYVBEV3RVeVdOSVZLS2pCa2pXcVRkbHIyM3Njc250VGtNUnRzYURsbHdqemZWWjZBeklpTE1MRjZDVnlIT3lLc2piU1BNOGVaWjl4Y25Ha0tuNXNB?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "TORIHADA",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMDU1YTVxQ0JETVNRVzgwMEJIX19WVnJzWEZxbU5DeE5YYmJSTndhZzNYcTZ5NG9PNjAwbDJKaUhZV1E1Q2FKWVNHRXlQT1pCdzdTam5YZVRJUHl2SlgtYTdqZktrQXpwbTcteGpkOWdBc1MybW9fX21JaVBkN0VGXzhB?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2025-08-06",
+      "company": "TORIHADA",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmNfeTFjLUgxTHZ0eFU4ZDNQaUhiNlNGdzEwY2JQam1xdFBBRHZpNXBKM2RXVFlodnQwRk1tb1o4dUNwUXhCSXVsZEx5YjlVdk5BN242S3lFTjMwbkxKampHaVFNQ3JUS19STWxSRTlMRnpHYzRJV1JiMkpLc1pEVDBn?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "トレンダーズ",
+      "title": "「生活者の本音」を広告クリエイティブへ。 <b>トレンダーズ</b>・しるし・トライコアの3社が新 ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000259.000056551.html",
+      "status": "エラー・要再試行"
+    },
+    {
+      "id": "",
+      "date": "2026-12-04",
+      "company": "トレンダーズ",
+      "title": "「生活者の本音」を広告クリエイティブへ。 <b>トレンダーズ</b>・しるし・トライコアの3社が新 ...",
+      "url": "https://news.nicovideo.jp/watch/nw20088444?news_ref=top_newComments",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-04",
+      "company": "トレンダーズ",
+      "title": "「生活者の本音」を広告クリエイティブへ。 <b>トレンダーズ</b>・しるし・トライコアの3社が新 ...",
+      "url": "https://news.livedoor.com/pr_topics/detail/32978867/",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-04",
+      "company": "トレンダーズ",
+      "title": "生活者インサイト抽出から広告制作まで、新トリプルメディア対応の手法 - Dellows News",
+      "url": "https://news.dellows.jp/1525519/",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "業界トレンド",
+      "title": "福島県田村市で台湾向け現地視察を実施 旅行会社やKOLが観光資源を体感 - Dellows News",
+      "url": "https://news.dellows.jp/990101/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "業界トレンド",
+      "title": "NEXX、韓国2社と提携 tiful韓国事業でブランド発掘や<b>インフルエンサー</b>起用へ - Dellows News",
+      "url": "https://news.dellows.jp/564969/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "業界トレンド",
+      "title": "<b>インフルエンサーマーケティング</b> - 株式会社Boost Planning",
+      "url": "https://boostplanning.co.jp/service/influencer.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "業界トレンド",
+      "title": "小原裕貴の現在は博報堂系HUUMの取締役CMO 嵐の民放5局同時CMに尽力した“伝説のJr.”",
+      "url": "https://mediadogs.jp/2026/12/05/kohara-yuki-now-huum-arashi-cm/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "CLIP STUDIO PAINTがApple初の折りたたみiPhone Duoに対応 - Dellows News",
+      "url": "https://news.dellows.jp/864941/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "気軽に見られる<b>ショートドラマ</b>",
+      "url": "https://ameblo.jp/kinokinotomokodake/entry-12986682094.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "【一挙公開】一番&quot;キュン&quot;とした<b>ショートドラマ</b>が決定！「角醒ハンター オメガホーン」キャスト ...",
+      "url": "https://lp.tokusatsu-fc.jp/share/articles/43171",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "『ノンレムの窓2026・冬』バカリズムがお届けする“新感覚ドラマ” 染谷将太 矢本悠馬 北村有起哉 ...",
+      "url": "https://news.livedoor.com/article/detail/32990174/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "バカリズム脚本ドラマ「ノンレムの窓」第9弾キャスト解禁 染谷将太＆伊藤淳史が主演 - Infoseek",
+      "url": "https://news.infoseek.co.jp/article/modelpress_4888425/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "(画像9/10) バカリズム脚本ドラマ「ノンレムの窓」第9弾キャスト解禁 染谷将太＆伊藤淳史が主演",
+      "url": "https://mdpr.jp/photo/detail/20792030",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "特別賞にHIKAKIN。<b>日本</b>初開催の「<b>TikTok</b> Shop Japan Awards 2026」全27賞の受賞者が決定",
+      "url": "https://article.auone.jp/488bd3de-b15d-4b56-a06b-d157edb0a361",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "<b>TikTok</b>で5000万回再生された“透明な板” その使い道に思わず納得 | チバテレ＋プラス",
+      "url": "https://www.chiba-tv.com/plus/detail/2026122293193",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "【EU】欧州委、メタ<b>広告</b>詐欺対策でDSA違反の暫定判断。通報機能改善の確約は承認",
+      "url": "https://sustainablejapan.jp/2026/12/06/eu-meta-dsa-3/133220",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "あの、SNSで浴びた“批判”告白 三宅香帆「<b>TikTok</b>って治安悪いですよね」 - 徳島新聞",
+      "url": "https://www.topics.or.jp/articles/-/1537156",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "あの、SNSで浴びた“批判”告白 三宅香帆「<b>TikTok</b>って治安悪いですよね」 | ORICON NEWS",
+      "url": "https://373news.com/news/national/oricon/detail/2497703/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "業界トレンド",
+      "title": "Plottなどエンタメ3社が新卒採用合同イベントを2026年11月25日に開催へ - Dellows News",
+      "url": "https://news.dellows.jp/945320/?from=recommend_list",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "業界トレンド",
+      "title": "VTuber<b>事務所</b>ハコネクト所属『翠森アトリ』の誕生日記念グッズ&amp;amp - シブヤ経済新聞",
+      "url": "https://www.shibukei.com/release/697842/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "業界トレンド",
+      "title": "【12月開催】高知アニメ<b>クリエイター</b>アワード歴代受賞者が語る 制作の裏側と受賞後の挑戦",
+      "url": "https://www.inside-games.jp/release/prtimes/20261205/322196.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "業界トレンド",
+      "title": "アカペラ婚!? 女子パフォーマーと特化型<b>YouTube</b>チャンネル代表が結婚 ドレス姿２ショも公開",
+      "url": "https://www.nikkansports.com/entertainment/news/202612040001971.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "年始からの売上拡大に向けて！新規顧客の獲得からリピートまで考えるEC成長戦略 - ECのミカタ",
+      "url": "https://ecnomikata.com/seminar/52246",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "【Wantedly累計応募10,000件突破】49,000社中上位を獲得し続ける「採用×SNS」の裏側を女子 ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000236.000021425.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "韓国のユーチューブ利用者、約6割が時事<b>インフルエンサー</b>のチャンネルを「メディア」と認識 ...",
+      "url": "https://www.afpbb.com/articles/biz/3665863?ctm_campaign=biz_news",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "韓国のユーチューブ利用者、約 6割が時事<b>インフルエンサー</b>のチャンネルを「メディア」と認識 ...",
+      "url": "https://news.yahoo.co.jp/articles/d1dfd6d08c517be897c2859e8aa5304da5d6fa98/images/000",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "業界トレンド",
+      "title": "韓国のユーチューブ利用者、約6割が時事<b>インフルエンサー</b>のチャンネルを「メディア」と認識 ...",
+      "url": "https://www.afpbb.com/articles/-/3665863?cx_part=top_category&cx_position=1",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "脅威の兆候",
+      "title": "カナダ企業運営の鉱山に武装勢力が襲撃、人質の外国人労働者ら8人殺害 パキスタン",
+      "url": "https://www.cnn.co.jp/world/35255900.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "脅威の兆候",
+      "title": "F16戦闘機墜落、CNN記者が解説",
+      "url": "https://www.cnn.co.jp/video/24131.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "脅威の兆候",
+      "title": "「破壊力がすごい」韓国の人気美女ゴルファー、ボリューム感あらわなニット姿にコメント殺到",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/qoly/sports/qoly-ac3ab99e16bf905d19503ef988b352add524f1bc",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "脅威の兆候",
+      "title": "「バルセロナもPSGも、本当は退団したくなかった」ネイマールが語る“サッカー界を揺るがした超 ...",
+      "url": "https://www.excite.co.jp/news/article/Qoly_dd3780db98b1e1a092a833a4640ca2552dbddd51/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "脅威の兆候",
+      "title": "「彼女の身体でフェアウェイが見えない」美女ゴルファー、超ミニトップスでコース登場 ...",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/qoly/sports/qoly-f1e352319101fe9a5fd479cd0d48824023ee9c04",
       "status": "未処理"
     }
   ],
@@ -113444,6 +113780,346 @@
         "benchmark": 4
       },
       "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-11-25",
+      "company": "GROVE株式会社",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0hLcW8yRmRvRmpGVFpoXzVNLXpPTTRBZU9pTl9fbHRfbnRuUnBTZVdMY2NOTzdQdU12Y0ZybUtaQzNfSkJSNFczY1FQRzJCT3dfR0lNRTBfWmxwV3UzdUU2dlllWkFpU1FVdVBnd05WUi0tZ1gtNFlUdzBBZThacXZ3?oc=5",
+      "totalScore": 10,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 5,
+        "coreBusiness": 1,
+        "benchmark": 2
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2025-08-06",
+      "company": "TORIHADA",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmNfeTFjLUgxTHZ0eFU4ZDNQaUhiNlNGdzEwY2JQam1xdFBBRHZpNXBKM2RXVFlodnQwRk1tb1o4dUNwUXhCSXVsZEx5YjlVdk5BN242S3lFTjMwbkxKampHaVFNQ3JUS19STWxSRTlMRnpHYzRJV1JiMkpLc1pEVDBn?oc=5",
+      "totalScore": 12.5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 5,
+        "coreBusiness": 3,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2024-09-19",
+      "company": "Macbee Planet",
+      "title": "もっと便利に、お得に活用【WiFiBOX】公式アプリをリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFJGXzVaRUxxckhkUXBtODY2dzNyX0Z0cWF4ZkM2M09ReEUwYzFyRThtbDBaZjQ4UGhuN3NuZUdZdGtZdVdDT2lTUlQ3NS1KYlJIcFhKT3h6SEhLak5yaUdDTVFkTkFiLTJsX2FyU3EtV0IwbXRYTWltbTRwY2FmdVhR?oc=5",
+      "totalScore": 6.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-06",
+      "company": "TORIHADA",
+      "title": "【4月15日(水) 16:30~開催】海洋が秘めるGX 〜次世代を切り開く地域の実装〜 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOEU2VW5EZkd0bk55bHJqaERiMlQwUV84dzU5d3hzRVF2cUNsbnlDYVBEV3RVeVdOSVZLS2pCa2pXcVRkbHIyM3Njc250VGtNUnRzYURsbHdqemZWWjZBeklpTE1MRjZDVnlIT3lLc2piU1BNOGVaWjl4Y25Ha0tuNXNB?oc=5",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "GROVE株式会社",
+      "title": "首都圏中古マンション市場に異変――成約件数6ヵ月連続減少の背景にある「都心・築浅マンション」の在庫急増 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOTAzNUJsRUdscWZMT0NQV1pTLVJDMjc1ekFiWkR3dU5mb3BCd01NZFlnbWNvSG8xUHFleWlydkVZVjk4UEdFZjhQSmZtLXRoSUhBRDh5T2pCWTBMQWpqREExVllBUnFrLXJqdWRYbG15MWNxN3MycVlsbnJQaFNSeVR3?oc=5",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "株式会社ナハト",
+      "title": "地域に根ざした育成で高校生Jリーガーを輩出するロアッソ熊本アカデミーが公式アプリをリリース！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemhkWTA1QTg1ajNSX0lPTlJTY09PWV83cElaNWppZ2lqenpsLWlET3poQzQyOEZzV1o1aHZWVTVLdWQyTDd0d3ZDQlJLUWJaaUVzUGVndHlkR0hiMjA3dVBHWDJ4dHBlMGl3RFZ4c0xqWGxXdlpOMmdTTnhUaVFidDN3?oc=5",
+      "totalScore": 7.5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "Macbee Planet",
+      "title": "Macbee Planet、株式会社ジェーシーアンドジーの完全子会社化に関するお知らせ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRl8xb0hwNnRUbW1BQm9MNTJPQm5waXFsZE9UaVcyVU55UnR0NG0tc09UVExSMUlHeTJnU0dIQ0xhUXppcDZBbVZJQ0t6TlVpRFp3Vm1GbURlSEpDVzFfMUhSMTRVaWg1em9oazh2Z093S3RhTlQ0elZmbWRWZ1ZKRHN3?oc=5",
+      "totalScore": 10.5,
+      "breakdown": {
+        "finance": 5,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 1,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "株式会社Natee",
+      "title": "CData Software Japan、Azure Marketplace でETL / ELT ツール『CData Sync』の日本語版をリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVEQ3dXd4bC1VcHVGQ2NGMU5lblkzUVptQUlCYTJqMldJbWxKV1poeG1RZFhtS1RDT01vNkktQTB6WFRuc1BwZ0xfT1hsQU5Pa3JDU0ozdkRnVjktZ0RCSVBMLWljandwWkVRV3ZFbURZbDRmRkpQeE9MWDlUNV9xT1Nn?oc=5",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-05",
+      "company": "TORIHADA",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMDU1YTVxQ0JETVNRVzgwMEJIX19WVnJzWEZxbU5DeE5YYmJSTndhZzNYcTZ5NG9PNjAwbDJKaUhZV1E1Q2FKWVNHRXlQT1pCdzdTam5YZVRJUHl2SlgtYTdqZktrQXpwbTcteGpkOWdBc1MybW9fX21JaVBkN0VGXzhB?oc=5",
+      "totalScore": 13.25,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 5,
+        "coreBusiness": 3,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-04",
+      "company": "トレンダーズ",
+      "title": "「生活者の本音」を広告クリエイティブへ。 <b>トレンダーズ</b>・しるし・トライコアの3社が新 ...",
+      "url": "https://news.nicovideo.jp/watch/nw20088444?news_ref=top_newComments",
+      "totalScore": 15.5,
+      "breakdown": {
+        "finance": 3,
+        "platform": 4,
+        "humanCapital": 1,
+        "directRivalry": 4,
+        "coreBusiness": 3,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-04",
+      "company": "トレンダーズ",
+      "title": "「生活者の本音」を広告クリエイティブへ。 <b>トレンダーズ</b>・しるし・トライコアの3社が新 ...",
+      "url": "https://news.livedoor.com/pr_topics/detail/32978867/",
+      "totalScore": 18.75,
+      "breakdown": {
+        "finance": 2,
+        "platform": 4,
+        "humanCapital": 1,
+        "directRivalry": 5,
+        "coreBusiness": 5,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-04",
+      "company": "トレンダーズ",
+      "title": "生活者インサイト抽出から広告制作まで、新トリプルメディア対応の手法 - Dellows News",
+      "url": "https://news.dellows.jp/1525519/",
+      "totalScore": 16.25,
+      "breakdown": {
+        "finance": 2,
+        "platform": 4,
+        "humanCapital": 1,
+        "directRivalry": 4,
+        "coreBusiness": 4,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-01",
+      "company": "業界トレンド",
+      "title": "TimeTreeが実践した“質の高い認知”を引き出す「<b>TikTok</b>×DOOH」施策のホワイトペーパーを公開",
+      "url": "https://kyodonewsprwire.jp/release/202611261125",
+      "totalScore": 14.5,
+      "breakdown": {
+        "finance": 2,
+        "platform": 5,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 3,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-01",
+      "company": "業界トレンド",
+      "title": "2026-12-01 04:40 ジェラフルイオンモール東員店オープンと - - エキサイトニュース",
+      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-01-142962-30/",
+      "totalScore": 5.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-01",
+      "company": "業界トレンド",
+      "title": "審査委員長は足立光氏、「日本のBtoCマーケターTOP10」実施決定 - MarkeZine（マーケジン）",
+      "url": "https://markezine.jp/article/detail/78011?p=2",
+      "totalScore": 6.5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 3
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-01",
+      "company": "業界トレンド",
+      "title": "TimeTreeが実践した“質の高い認知”を引き出す「TikTok×DOOH」施策のホワイトペーパーを公開",
+      "url": "https://news.infoseek.co.jp/article/kyodopr202611261125/",
+      "totalScore": 15.25,
+      "breakdown": {
+        "finance": 1,
+        "platform": 5,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 4,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-01",
+      "company": "業界トレンド",
+      "title": "AI時代のPR実践フレームワークを発表 | ビルコム株式会社のプレスリリース - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000061.000056738.html",
+      "totalScore": 11,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 3,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-01",
+      "company": "脅威の兆候",
+      "title": "ライブ配信者のマネジメントからAI開発まで手がけるライバー、イノベーションのCVCから資金調達",
+      "url": "https://thebridge.jp/2026/11/liver-innovation-hayate-cvc",
+      "totalScore": 12.75,
+      "breakdown": {
+        "finance": 3,
+        "platform": 2,
+        "humanCapital": 3,
+        "directRivalry": 3,
+        "coreBusiness": 2,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-01",
+      "company": "脅威の兆候",
+      "title": "車椅子<b>インフルエンサー</b>内藤沙月被告 娘殺害の裁判で語った日々 - ライブドアニュース",
+      "url": "https://news.livedoor.com/topics/detail/32944522/",
+      "totalScore": 7.5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 3,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-01",
+      "company": "脅威の兆候",
+      "title": "【詳報】“車椅子<b>インフルエンサー</b>”「毎日ごめんねって…」生後3か月の娘を殺害 裁判で語った ...",
+      "url": "https://news.livedoor.com/article/detail/32944522/",
+      "totalScore": 6.5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 3,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
     }
   ],
   "analyses": [
@@ -164312,6 +164988,211 @@
       "agenda": "当社のインフルエンサータイアップにOOHを掛け合わせた「質の高い認知」の独自パッケージをどう開発するか？",
       "summary": "TimeTreeのTikTok×DOOH施策ホワイトペーパー公開",
       "axis": "マーケティング軸"
+    },
+    {
+      "id": 2697,
+      "date": "2026-11-25",
+      "company": "GROVE株式会社",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0hLcW8yRmRvRmpGVFpoXzVNLXpPTTRBZU9pTl9fbHRfbnRuUnBTZVdMY2NOTzdQdU12Y0ZybUtaQzNfSkJSNFczY1FQRzJCT3dfR0lNRTBfWmxwV3UzdUU2dlllWkFpU1FVdVBnd05WUi0tZ1gtNFlUdzBBZThacXZ3?oc=5",
+      "totalScore": 10,
+      "tags": [
+        "#タレント発掘・育成",
+        "#コンテンツ制作"
+      ],
+      "fact": "GROVE株式会社に関する最新のプレスリリース情報がPR TIMESに集約・公開された。",
+      "intent": "競合他社であるGROVEはSeju等のタレントマネジメントを主軸にPRやメディア展開を積極的に行っており、動向を常時キャッチアップする意図がある。",
+      "impact": "本文プレビューが汎用的なGoogle Newsの要約となっており個別具体的なトピックの特定が困難だが、VAZの直接競合である同社の情報発信・PR戦略の定点観測としては重要。",
+      "agenda": "GROVEの最新のタイアップ事例やタレント起用傾向から、自社が学ぶべき差別化ポイントは何か？",
+      "summary": "GROVEのPR TIMES掲載情報更新",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2698,
+      "date": "2025-08-06",
+      "company": "TORIHADA",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmNfeTFjLUgxTHZ0eFU4ZDNQaUhiNlNGdzEwY2JQam1xdFBBRHZpNXBKM2RXVFlodnQwRk1tb1o4dUNwUXhCSXVsZEx5YjlVdk5BN242S3lFTjMwbkxKampHaVFNQ3JUS19STWxSRTlMRnpHYzRJV1JiMkpLc1pEVDBn?oc=5",
+      "totalScore": 12.5,
+      "tags": [
+        "#タイアップ案件",
+        "#新規マネタイズ事業",
+        "#ECコマース"
+      ],
+      "fact": "TORIHADAのPR TIMESにおける最新のプレスリリース一覧情報が更新された。",
+      "intent": "インフルエンサーマーケティング市場の拡大に伴い、競合各社がタイアップ案件や新規サービスの訴求を強化している。",
+      "impact": "直接競合であるTORIHADAの動向把握は重要だが、今回の内容は一覧ページであり、VAZの注力領域への具体的なインパクトは限定的である。",
+      "agenda": "TORIHADAの最新のタイアップ案件や新規事業の打ち手に対し、VAZのアカウントDivはどのような差別化を図るべきか？",
+      "summary": "TORIHADAの最新プレスリリース動向",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2699,
+      "date": "2026-12-05",
+      "company": "Macbee Planet",
+      "title": "Macbee Planet、株式会社ジェーシーアンドジーの完全子会社化に関するお知らせ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRl8xb0hwNnRUbW1BQm9MNTJPQm5waXFsZE9UaVcyVU55UnR0NG0tc09UVExSMUlHeTJnU0dIQ0xhUXppcDZBbVZJQ0t6TlVpRFp3Vm1GbURlSEpDVzFfMUhSMTRVaWg1em9oazh2Z093S3RhTlQ0elZmbWRWZ1ZKRHN3?oc=5",
+      "totalScore": 10.5,
+      "tags": [
+        "#資金調達・M&A",
+        "#新規マネタイズ事業"
+      ],
+      "fact": "Macbee Planetが株式会社ジェーシーアンドジーの完全子会社化を発表した。",
+      "intent": "LTV予測を軸とするデータマーケティング企業のグループ化により、クライアントの獲得効率最適化と案件獲得力強化を図る狙いがある。",
+      "impact": "M&Aによる事業拡大の動きであり、直接的なインフルエンサー獲得やIP展開への影響は薄いが、マーケティング軸における競合の資本戦略として注視すべき動向である。",
+      "agenda": "VAZとして資本提携やM&Aを活用したマーケティング領域の基盤強化を検討すべきか？",
+      "summary": "Macbee Planetがジェーシーアンドジーを完全子会社化",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2700,
+      "date": "2026-12-05",
+      "company": "TORIHADA",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMDU1YTVxQ0JETVNRVzgwMEJIX19WVnJzWEZxbU5DeE5YYmJSTndhZzNYcTZ5NG9PNjAwbDJKaUhZV1E1Q2FKWVNHRXlQT1pCdzdTam5YZVRJUHl2SlgtYTdqZktrQXpwbTcteGpkOWdBc1MybW9fX21JaVBkN0VGXzhB?oc=5",
+      "totalScore": 13.25,
+      "tags": [
+        "#タイアップ案件",
+        "#新規マネタイズ事業",
+        "#ECコマース"
+      ],
+      "fact": "TORIHADAのプレスリリース一覧ページが更新され、最新のマーケティング施策や事業展開が公開されている。",
+      "intent": "インフルエンサーマーケティング市場の競争激化に伴い、各社はタイアップの効率化や新規事業の打ち出しを加速させている。",
+      "impact": "TORIHADAの動向はアカウントDivの競合施策として注視すべきであり、特にTikTokを中心としたマーケティング手法や新規マネタイズはVAZの注力領域におけるベンチマークとなる。",
+      "agenda": "TORIHADAの直近のリリースから、VAZのマーケティング軸における新規提案への対抗策や差別化ポイントをどう再定義すべきか？",
+      "summary": "TORIHADAの最新プレスリリース情報一覧",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2701,
+      "date": "2026-12-04",
+      "company": "トレンダーズ",
+      "title": "「生活者の本音」を広告クリエイティブへ。 <b>トレンダーズ</b>・しるし・トライコアの3社が新 ...",
+      "url": "https://news.nicovideo.jp/watch/nw20088444?news_ref=top_newComments",
+      "totalScore": 15.5,
+      "tags": [
+        "#プランニング・企画",
+        "#広告主動向"
+      ],
+      "fact": "トレンダーズ、しるし、トライコアの3社が生活者の本音を反映した広告クリエイティブに関する新体制を発表した。",
+      "intent": "Z世代をはじめとする生活者の広告慣れが進む中、ステルス性の高い「広告っぽくない」UGCやリアルな本音を起点としたクリエイティブ制作の需要が急増しているため。",
+      "impact": "VAZの強みである「Z世代へのリーチ力」や「美容・コスメ領域のUGC生成」と直接競合する動きであり、広告主の購買プロセス変化に対応するベンチマークとなる。",
+      "agenda": "当社の美容UGC生成やプランニングチームは、生活者の本音をどう言語化してタイアップ提案に組み込むべきか？",
+      "summary": "生活者の本音を反映した新クリエイティブ体制の構築",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2702,
+      "date": "2026-12-04",
+      "company": "トレンダーズ",
+      "title": "「生活者の本音」を広告クリエイティブへ。 <b>トレンダーズ</b>・しるし・トライコアの3社が新 ...",
+      "url": "https://news.livedoor.com/pr_topics/detail/32978867/",
+      "totalScore": 18.75,
+      "tags": [
+        "#プランニング・企画",
+        "#ECコマース",
+        "#広告主動向"
+      ],
+      "fact": "トレンダーズ、しるし、トライコアの3社がSNSの声やECレビューを用いた新トリプルメディア向けの広告クリエイティブ手法を共同開発した。",
+      "intent": "単なる表面的なインフルエンサー起用から、SNSとECのリアルなUGCデータに基づいた「生活者の本音」を起点とする広告訴求へのシフトが加速しているため。",
+      "impact": "VAZの強みである美容・コスメ領域や「広告っぽくない」コンテンツ制作において、データドリブンなUGC生成アプローチは、マーケティング軸（アカウントDiv）の提案力強化の模範となり得る。",
+      "agenda": "当社の美容UGC生成やタイアップ案件において、単感性だけでなくSNS/ECデータに基づくインサイト抽出をどう標準化するか？",
+      "summary": "トレンダーズが生活者インサイトを活用した新広告手法を開発",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2703,
+      "date": "2026-12-04",
+      "company": "トレンダーズ",
+      "title": "生活者インサイト抽出から広告制作まで、新トリプルメディア対応の手法 - Dellows News",
+      "url": "https://news.dellows.jp/1525519/",
+      "totalScore": 16.25,
+      "tags": [
+        "#プランニング・企画",
+        "#広告主動向",
+        "#ECコマース"
+      ],
+      "fact": "トレンダーズとしるしがトライコアと協業し、生活者インサイトとAIを活用した新トリプルメディア対応のクリエイティブ手法を開発した。",
+      "intent": "SNSやECレビューからのデータ抽出とAI活用を掛け合わせることで、新規顧客獲得に直結する精度の高いクリエイティブ制作ニーズが高まっているため。",
+      "impact": "VAZの「美容UGC生成」や「インフルエンサーネットワーク」のマーケティング力強化において、データドリブンなインサイト抽出手法は強いベンチマークとなる。",
+      "agenda": "当社の美容・Z世代領域のタイアップ提案において、AIやレビュー分析を用いたデータドリブンなインサイト抽出をどう組み込むべきか？",
+      "summary": "トレンダーズ、新トリプルメディア対応の広告制作手法を開発",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2704,
+      "date": "2026-12-01",
+      "company": "業界トレンド",
+      "title": "TimeTreeが実践した“質の高い認知”を引き出す「<b>TikTok</b>×DOOH」施策のホワイトペーパーを公開",
+      "url": "https://kyodonewsprwire.jp/release/202611261125",
+      "totalScore": 14.5,
+      "tags": [
+        "#プランニング・企画",
+        "#広告主動向",
+        "#プラットフォーム動向"
+      ],
+      "fact": "LIVE BOARDが、TimeTreeによる「TikTok×DOOH」施策を活用した質の高い認知獲得に関するホワイトペーパーを公開した。",
+      "intent": "単なるインフルエンサー施策による「量」の認知から、実際の利用意向につながる「質」の認知への転換が、広告主の間で急務となっているため。",
+      "impact": "TikTokを軸にしつつリアルメディアを連動させる手法は、VAZが注力する美容UGC生成やタイアップ案件の提案力強化において強力なベンチマークとなる。",
+      "agenda": "アカウントDivの新規タイアップ企画において、TikTokとオフライン施策を統合した「質の高い認知」をどうパッケージ化するか？",
+      "summary": "TimeTreeのTikTokとDOOHを融合した高精度な認知施策",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2705,
+      "date": "2026-12-01",
+      "company": "業界トレンド",
+      "title": "TimeTreeが実践した“質の高い認知”を引き出す「TikTok×DOOH」施策のホワイトペーパーを公開",
+      "url": "https://news.infoseek.co.jp/article/kyodopr202611261125/",
+      "totalScore": 15.25,
+      "tags": [
+        "#プランニング・企画",
+        "#プラットフォーム動向",
+        "#ECコマース"
+      ],
+      "fact": "LIVE BOARDが、TimeTreeによるTikTokとDOOH（デジタル屋外広告）を掛け合わせた認知施策のホワイトペーパーを公開した。",
+      "intent": "デジタル広告のCPA高騰やアドフラウドへの懸念から、リアルな移動空間とSNSを連動させ、質の高い接触機会を創出するオムニチャネル型の認知獲得手法が注目されているため。",
+      "impact": "VAZのマーケティング軸（アカウントDiv）において、Z世代へのリーチを最大化するタイアップ企画の強力なベンチマークとなる。特に2026年注力領域であるTikTok起点のアプローチとリアル施策の融合は、新規マネタイズ事業の提案力強化に直結する。",
+      "agenda": "アカウントDivのタイアップ提案において、単なるSNS内拡散を超えたDOOH等との連動パッケージを次期標準プランとして即座に企画・開発すべきか？",
+      "summary": "TimeTreeのTikTok×DOOH施策ホワイトペーパー公開",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2706,
+      "date": "2026-12-01",
+      "company": "業界トレンド",
+      "title": "AI時代のPR実践フレームワークを発表 | ビルコム株式会社のプレスリリース - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000061.000056738.html",
+      "totalScore": 11,
+      "tags": [
+        "#プランニング・企画",
+        "#広告主動向",
+        "#プラットフォーム動向"
+      ],
+      "fact": "ビルコムがAI時代の購買行動に対応するPRフレームワーク「FEEL」「RADAR」を発表した。",
+      "intent": "生活者がAI検索を前提に商品選定を行う行動変化を受け、企業に対して人間とAI双方に選ばれる統合型PR手法の需要が高まっているため。",
+      "impact": "「人に選ばれる」と「AIに選ばれる」の両立はVAZの美容UGC生成やタイアップ企画にも直結するが、本件自体はPR会社の全般的な手法論であり、直接的な競合インパクトは限定的。",
+      "agenda": "生成AIが生活者の購買意思決定に与える影響を踏まえ、インフルエンサー起点のUGCをどうAI検索に最適化していくべきか？",
+      "summary": "ビルコム、AI時代のPR実践フレームワークを発表",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2707,
+      "date": "2026-12-01",
+      "company": "脅威の兆候",
+      "title": "ライブ配信者のマネジメントからAI開発まで手がけるライバー、イノベーションのCVCから資金調達",
+      "url": "https://thebridge.jp/2026/11/liver-innovation-hayate-cvc",
+      "totalScore": 12.75,
+      "tags": [
+        "#資金調達・M&A",
+        "#タレント発掘・育成"
+      ],
+      "fact": "ライバーがイノベーション等の共同設立CVCファンドから出資を受けた。",
+      "intent": "ライブ配信市場の拡大とAI技術等の新規事業開発に向けた資金需要の高まりが背景にある。",
+      "impact": "タレントマネジメントに留まらずAI開発等へ投資を広げる動きは、VAZが注力するタレントIPや新規事業の資金調達戦略において示唆に富む。",
+      "agenda": "当社のタレントIPや新規事業開発を加速させるための外部資本活用やCVC連携を検討すべきか？",
+      "summary": "ライバー社がCVCから資金調達を実施",
+      "axis": "タレント軸"
     }
   ],
   "competitors": [
@@ -164346,8 +165227,8 @@
   ],
   "home": {
     "monthLabel": "2026年12月",
-    "thisMonthNewsCount": 235,
-    "thisMonthAnalysisCount": 55,
+    "thisMonthNewsCount": 274,
+    "thisMonthAnalysisCount": 64,
     "highlights": [
       {
         "id": 0,
@@ -164410,8 +165291,8 @@
     "ranking": [
       {
         "company": "業界トレンド",
-        "totalScore": 16276,
-        "count": 1101
+        "totalScore": 16316.75,
+        "count": 1104
       },
       {
         "company": "アソビシステム",
@@ -164420,13 +165301,13 @@
       },
       {
         "company": "トレンダーズ",
-        "totalScore": 2849.7200000000003,
-        "count": 198
+        "totalScore": 2900.2200000000003,
+        "count": 201
       },
       {
         "company": "脅威の兆候",
-        "totalScore": 2746,
-        "count": 197
+        "totalScore": 2758.75,
+        "count": 198
       },
       {
         "company": "株式会社ナハト",
@@ -164435,18 +165316,18 @@
       },
       {
         "company": "GROVE株式会社",
-        "totalScore": 1661.3899999999999,
-        "count": 107
+        "totalScore": 1671.3899999999999,
+        "count": 108
       },
       {
         "company": "Macbee Planet",
-        "totalScore": 1659.42,
-        "count": 131
+        "totalScore": 1669.92,
+        "count": 132
       },
       {
         "company": "TORIHADA",
-        "totalScore": 1284.67,
-        "count": 83
+        "totalScore": 1310.42,
+        "count": 85
       },
       {
         "company": "株式会社Natee",
@@ -164457,11 +165338,11 @@
     "topTags": [
       {
         "tag": "#新規マネタイズ事業",
-        "count": 1148
+        "count": 1151
       },
       {
         "tag": "#コンテンツ制作",
-        "count": 1055
+        "count": 1056
       },
       {
         "tag": "#自社IP・グッズ",
@@ -164473,32 +165354,32 @@
       },
       {
         "tag": "#プラットフォーム動向",
-        "count": 650
+        "count": 653
       },
       {
         "tag": "#広告主動向",
-        "count": 567
-      },
-      {
-        "tag": "#タレント発掘・育成",
-        "count": 481
+        "count": 572
       },
       {
         "tag": "#ECコマース",
-        "count": 478
+        "count": 483
+      },
+      {
+        "tag": "#タレント発掘・育成",
+        "count": 483
       },
       {
         "tag": "#プランニング・企画",
-        "count": 374
+        "count": 380
       },
       {
         "tag": "#タイアップ案件",
-        "count": 298
+        "count": 300
       }
     ],
     "axisCounts": {
-      "タレント軸": 1007,
-      "マーケティング軸": 746,
+      "タレント軸": 1009,
+      "マーケティング軸": 755,
       "両方": 907,
       "業界全般": 36
     },
