@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T00:31:28.737Z",
-    "generatedAtJst": "2026-12-10 09:31:28",
-    "totalNews": 6292,
-    "totalAnalyses": 2743,
+    "generatedAt": "2026-12-11T00:31:28.182Z",
+    "generatedAtJst": "2026-12-11 09:31:28",
+    "totalNews": 6341,
+    "totalAnalyses": 2754,
     "totalCompetitors": 7
   },
   "news": [
@@ -50189,7 +50189,7 @@
       "company": "業界トレンド",
       "title": "生成AIで作った<b>ショートドラマ</b>で約3500件の受注獲得 熊本・阿蘇の無名ブランドが勝ち抜く方法",
       "url": "https://news.yahoo.co.jp/articles/2c7d9fb7dbaebce868cdb4de069e8295fd53d525",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50197,7 +50197,7 @@
       "company": "業界トレンド",
       "title": "ユーザー獲得と<b>広告</b>マネタイズ、2026年を総括し2027年に備える―Mistplay、<b>TikTok</b> for Gaming",
       "url": "https://www.inside-games.jp/article/2026/12/09/192348.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50205,7 +50205,7 @@
       "company": "業界トレンド",
       "title": "ユーザー獲得と<b>広告</b>マネタイズ、2026年を総括し2027年に備える―Mistplay、<b>TikTok</b> for Gaming",
       "url": "http://www.gamespark.jp/article/img/2026/12/09/175843/1228580.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50213,7 +50213,7 @@
       "company": "業界トレンド",
       "title": "ユーザー獲得と<b>広告</b>マネタイズ、2026年を総括し2027年に備える―Mistplay、<b>TikTok</b> for Gaming",
       "url": "https://www.gamebusiness.jp/article/2026/12/09/29065.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50221,7 +50221,7 @@
       "company": "業界トレンド",
       "title": "<b>TikTok</b> Shopのブラックフライデーで家電が急成長。ライブ販売が定着へ - Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/articles/280d033928668573e9296877c0863b89ae61e402?page=2",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50229,7 +50229,7 @@
       "company": "業界トレンド",
       "title": "購買データ連携で広がるリテールメディア - Media Innovation",
       "url": "https://media-innovation.jp/special/5751/recent/%E8%B3%BC%E8%B2%B7%E3%83%87%E3%83%BC%E3%82%BF%E9%80%A3%E6%90%BA%E3%81%A7%E5%BA%83%E3%81%8C%E3%82%8B%E3%83%AA%E3%83%86%E3%83%BC%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50237,7 +50237,7 @@
       "company": "業界トレンド",
       "title": "シリーズ累計3.7万人を動員！共感型展示「あの現象に名前を展」最新作『あの現象に ... - PR TIMES",
       "url": "https://prtimes.jp/main/html/rd/p/000000261.000071963.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50245,7 +50245,7 @@
       "company": "業界トレンド",
       "title": "「キムチは中国の伝統食品」中国<b>インフルエンサー</b>による紹介相次ぐ…徐坰徳教授「世界の人々は ...",
       "url": "https://news.yahoo.co.jp/articles/b5a79e3758e3a08d27511452ffa064110b64f7cf",
-      "status": "未処理"
+      "status": "エラー・要再試行"
     },
     {
       "id": "",
@@ -50253,7 +50253,7 @@
       "company": "業界トレンド",
       "title": "「キムチは中国の伝統食品」中国<b>インフルエンサー</b>による紹介相次ぐ…徐坰徳教授「世界の人々は ...",
       "url": "https://topics.smt.docomo.ne.jp/article/japanesejoins/world/japanesejoins-358782",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50261,7 +50261,7 @@
       "company": "業界トレンド",
       "title": "グループ会社IGLOOOが訪日予定の海外<b>インフルエンサー起用</b>のPRサービスを提供開始",
       "url": "https://diamond.jp/zai/articles/-/1076669",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50269,7 +50269,7 @@
       "company": "脅威の兆候",
       "title": "「会社員のお姉さん」<b>インフルエンサー</b>「モザイクの向こう側を…」ボディーあらわニット姿で笑顔",
       "url": "https://topics.smt.docomo.ne.jp/article/nikkangeinou/entertainment/f-et-tp0-261209-202612090000401?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch1",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50285,7 +50285,7 @@
       "company": "脅威の兆候",
       "title": "自治体の除雪費、<b>調達</b>円滑に 地方債使途対象へ法改正 - 福島民友新聞社",
       "url": "https://www.minyu-net.com/newspack/detail/2026120901000370",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50293,7 +50293,7 @@
       "company": "脅威の兆候",
       "title": "国立研究開発法人日本医療研究開発機構（AMED）令和8年度「創薬ベンチャーエコシステム強化 ...",
       "url": "https://news.infoseek.co.jp/article/prtimes_000000004_000174854/",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50341,6 +50341,398 @@
       "company": "脅威の兆候",
       "title": "「見て・触れて・やってみる！」こどもたちのリアルな体験がいっぱい。親子で ... - 宮崎日日新聞",
       "url": "https://www.the-miyanichi.co.jp/pressrelease/prtimes/1323794.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "CANDY TUNE 18都市23公演巡る全国ツアーを完走、GMOアリーナさいたまでの4周年公演をサプライズ発表 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBheXZLU3N5bzAtWlJQZUtHYzkwNmpBV1pscWF0OHBqY0ItNjRITnQtbUdFVHhEM3h0MUFqWHBFNXlEMVN6Sjd0RGhLV2tSMnBmbkRINS1LbXh5SzBERElrZk5WMU9aZDAyR0E?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "アソビシステム",
+      "title": "Toua、初のクリスマスソング「Xmas with u」MV公開 アーティストとしての姿と日常の飾らない表情にフォーカス - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83Q2ZHdm1ERFU2bXAzYVZvUm5NSVozX2lYaWxldk1RY29xd0UzZjdJTmxIUmtGdmhPZFZHXzNDWTRzRkpQUEdYUUR6SGc3SzM0NDJ3bUNER2xJMTJPVWtwb2UtclVIWTRmaVE?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "株式会社ナハト",
+      "title": "eスポーツチーム「REJECT」Shadowverse部門 あぐのむ、『Shadowverse World Grand Prix 2026』に出場 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jRzg4Y3RwTnVSMWczSFBxbDlNZHo4MzlPUVE3Mk5jTnV3bEhkT2NlcnJ1Q0VQcENTLTdSUWhkYWVIeG1hV3lJZmE3aFJZMUZzSkVjU3pfTl9yTGp3UjJlZ3NuVkZ3ZVFfRkE?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "音楽プロデューサー・ヤマモトショウ、<b>アソビシステム</b>所属を発表 FRUITS ZIPPER「わたしの一番 ...",
+      "url": "https://mdpr.jp/news/detail/4890973",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "CANDY TUNE 18都市23<b>公演</b>巡る全国ツアーを完走、GMOアリーナさいたまでの4周年<b>公演</b>を ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000979.000017258.html",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "Toua、初のクリスマスソング「Xmas with u」MV公開 アーティストとしての姿と日常の飾らない ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000977.000017258.html",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "<b>アソビシステム</b>、音楽プロデューサーのヤマモトショウの所属を発表 - Musicman",
+      "url": "https://www.musicman.co.jp/business/755900",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "KAWAII LAB.のクリスマスイベント「Merry KAWAII X&#39;mas」を12/18から渋谷・宮下公園で開催",
+      "url": "https://www.musicman.co.jp/business/755734",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "BtoBにも「<b>インフルエンサー</b>」の時代。NTT DATAらに学ぶLinkedInの“専門家個人”活用",
+      "url": "https://markezine.jp/article/detail/78190",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "中国ではもはやスマホが化粧品を購入する「最大の商店」―仏メディア | ニコニコニュース",
+      "url": "https://news.nicovideo.jp/watch/nw20108324?news_ref=watch_10_nw20074561",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "ステーク、米国の新規登録を停止 州による訴訟が相次ぐ - BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/8ec0231a-2a7f-4061-864f-ad4ca947444e",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "韓国語でInstagramに投稿する訪日韓国人向け集客サービス「Tonakai for Inbound」を提供開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000000021.000144699.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "TikTokが知られざる広告アップデート 出稿ブランドの保護に本腰 - 日経クロストレンド",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01518/00003/?P=2&i_cid=nbpnxr_nextpage_child_nxr",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "<b>日本</b>で成長続くロブロックス。タカラトミーとの連携拡大も「子どもの安全対策」は引き続き課題",
+      "url": "https://www.businessinsider.jp/article/2612-roblox-japan-safety/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "Netflix 2026年第3四半期決算。売上12%増・営業利益率34.6%と高収益を維持。他社提携と ...",
+      "url": "https://branc.jp/article/img/2026/12/09/3367/15153.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "【TIFFレポート】「映画教育はコストではなく投資」。フランス40年の教育制度と改革に学ぶ",
+      "url": "https://branc.jp/article/img/2026/12/09/3364/15113.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "日伊・日中の映画共同製作協定承認と国際共同製作映画支援。経産省と文化庁が12月16日に ...",
+      "url": "https://branc.jp/article/img/2026/12/09/3366/15160.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "Guggenheim家、EIH、Yas Holdingの支援を受けADGMにグローバル本社を開設 | PRワイヤー",
+      "url": "https://www.okinawatimes.co.jp/articles/-/1984395",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "「福岡ドットコム」が地上波ドラマを初制作！うどん屋の娘 - ニコニコニュース",
+      "url": "https://news.nicovideo.jp/watch/nw20109718?news_ref=top_newComments",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "「お客さんめっちゃオシャレっすね」何げない接客から、コンビニで動き出す服の話",
+      "url": "https://article.auone.jp/738874f2-41d7-40b9-95c9-6a08f2fec7d0",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "「不幸になってもいいやって思えるものが見つかったら、人生無敵」 「カメ止め」上田慎一郎監督 ...",
+      "url": "https://dot.asahi.com/articles/photo/299577",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "<b>ショートドラマ</b>アプリ「BUMP」運営のemoleが、りそな銀行のブランド構築を支援 ... - RBB TODAY",
+      "url": "https://www.rbbtoday.com/release/prtimes2-today/20261209/1422086.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "「福岡ドットコム」が地上波ドラマを初制作！うどん屋の娘 × ラーメン屋の息子との嘘から始まった",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000129928.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "AIアシスタントが商品を選ぶ時代、<b>広告</b>はどこに入る？ OpenAIのジレンマ | DIGIDAY［<b>日本</b>版］",
+      "url": "https://digiday.jp/platforms/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "2026年iPhone無料アプリランキング、チャッピーが2年連続で王座。有料1位はアドブロッカー",
+      "url": "https://gori.me/apps/iphone-app-news/173674",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "2026年11月の月間売上は過去最高の約281億円 ー 中古・コレクションを除いても約188億円で ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000204.000033706.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "<b>TikTok</b>が知られざる<b>広告</b>アップデート 出稿ブランドの保護に本腰 - 日経クロストレンド",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01518/00003/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "塚田耕平の経歴 イコラブ・≠MEの楽曲からラブライブ!蓮ノ空、結束バンド「ラブソングが歌え ...",
+      "url": "https://mediadogs.jp/2026/12/09/tsukada-kohei-composer-profile/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "ゲーム実況<b>クリエイター事務所</b> WONDER DIVE、子どものスクリーンタイムをテーマに初の保育園 ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000263.000078713.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "プレスリリース：ゲーム実況<b>クリエイター事務所</b> WONDER DIVE、子どものスクリーンタイムを ...",
+      "url": "https://mainichi.jp/articles/20261209/pr2/00m/020/176000c",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "合同会社MetAI、ライブ配信支援サービスを提供開始 | Dellows News（デロウズニュース）",
+      "url": "https://news.dellows.jp/1582195/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "「ハギーワギー」に続き、オリジナル造形の「キシーミシー」が初のプライズ化！ Poppy Playtime ...",
+      "url": "https://gamehack.jp/388510/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "前例のないアイドル「WINKX」、傷を乗り越えて特別な能力に目覚める（WoW!Korea）",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/wowkorea/entertainment/wowkorea-20261209wow065",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "“未成年者”がネットで権利侵害、<b>VTuber事務所</b>が人物特定 親権者に「損害賠償金」支払いなど ...",
+      "url": "https://www.sanyonews.jp/article/2012215?kw=%E5%8C%BB%E7%99%82",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "【無料アーカイブ動画】食品・飲料のマーケ担当向け「2026年トレンド料理ワード」から紐解く",
+      "url": "https://www.jiji.com/jc/article?k=000000255.000001653&g=prt",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "スマートインプリメント、愛知県主催イベントに登壇 フィリピン人材の採用・受け入れ<b>事例</b>を紹介",
+      "url": "https://news.nicovideo.jp/watch/nw20109822?news_ref=media274_media274",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "メンバーズ、業務仕分けと投資計画策定を支援するAXアセスメントサービス開始 - Dellows News",
+      "url": "https://news.dellows.jp/1613236/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "業界トレンド",
+      "title": "次世代のカルチャーを牽引する<b>インフルエンサー</b>＆クリエイターとの新レーベル「WEGLOW ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000179.000057274.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "脅威の兆候",
+      "title": "「キムチは中国料理」と主張した中国<b>インフルエンサー</b>、韓国方面から非難の嵐「キムチ挑発だ ...",
+      "url": "https://topics.smt.docomo.ne.jp/article/searchkoreanews/world/searchkoreanews-38622",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "脅威の兆候",
+      "title": "PACとNEC、自治体向け人事システム連携で業務提携 | Dellows News（デロウズニュース）",
+      "url": "https://news.dellows.jp/1581375/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "脅威の兆候",
+      "title": "生の歌声に心ときめく一夜を、会場で――交通事故を乗り越えた吾妻里香 - エキサイト",
+      "url": "http://www.excite.co.jp/news/article/Dreamnews_0000371357/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "脅威の兆候",
+      "title": "「BTS」V、初のTikTok動画が1億1790万回再生…K-POP唯一のトップ5入り",
+      "url": "https://www.hwaiting.me/wow/read/545332.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "脅威の兆候",
+      "title": "米FRB、今年2回目の利上げ 議長はトランプ氏の利下げ要求メール「受け取ってない」 - CNN.co.jp",
+      "url": "https://www.cnn.co.jp/business/35256112.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "脅威の兆候",
+      "title": "BtoBにも「<b>インフルエンサー</b>」の時代。NTT DATAらに学ぶLinkedInの“専門家個人”活用",
+      "url": "https://markezine.jp/article/detail/78190?p=3",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "脅威の兆候",
+      "title": "現役ドラフトで12人が<b>移籍</b>…投手が7人、2巡目は2年連続で不成立 - ウーマンエキサイト",
+      "url": "https://woman.excite.co.jp/article/lifestyle/rid_sportsbull_2472506/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "脅威の兆候",
+      "title": "「一生忘れない」<b>独立</b>発表の小池徹平、40歳で下した決断と不安を埋めてくれた“ファンからの言葉”",
+      "url": "https://news.livedoor.com/article/detail/33023171/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "脅威の兆候",
+      "title": "「親の七光り」「コネにも限度がある」との声まで⋯辻希美の娘・希空への過剰バッシングに見る ...",
+      "url": "https://news.yahoo.co.jp/articles/6611218e4f5bc7a7fd1799194e8e44ae1f2ccc36",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "脅威の兆候",
+      "title": "北村総一朗さん死去、91歳 『踊る大捜査線』神田署長で愛された名優（写真・画像 1/1） - zakⅡ",
+      "url": "https://www.zakzak.co.jp/article/20261209-WVEQ264VMNCU5FHVOCWKR7OPBA/photo/3WASJFOMHFJ2LOFUILJTJ3ICHU/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "脅威の兆候",
+      "title": "法律・<b>契約</b>・<b>炎上</b>対策 | 株式会社モカ | クリエイターの価値を最大化する",
+      "url": "https://mochainc.co.jp/category/legal/",
       "status": "未処理"
     }
   ],
@@ -116236,6 +116628,346 @@
         "benchmark": 3
       },
       "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "アソビシステム",
+      "title": "Toua、初のクリスマスソング「Xmas with u」MV公開 アーティストとしての姿と日常の飾らない表情にフォーカス - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83Q2ZHdm1ERFU2bXAzYVZvUm5NSVozX2lYaWxldk1RY29xd0UzZjdJTmxIUmtGdmhPZFZHXzNDWTRzRkpQUEdYUUR6SGc3SzM0NDJ3bUNER2xJMTJPVWtwb2UtclVIWTRmaVE?oc=5",
+      "totalScore": 13.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 3,
+        "directRivalry": 4,
+        "coreBusiness": 3,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "株式会社ナハト",
+      "title": "eスポーツチーム「REJECT」Shadowverse部門 あぐのむ、『Shadowverse World Grand Prix 2026』に出場 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jRzg4Y3RwTnVSMWczSFBxbDlNZHo4MzlPUVE3Mk5jTnV3bEhkT2NlcnJ1Q0VQcENTLTdSUWhkYWVIeG1hV3lJZmE3aFJZMUZzSkVjU3pfTl9yTGp3UjJlZ3NuVkZ3ZVFfRkE?oc=5",
+      "totalScore": 8.5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 3,
+        "directRivalry": 3,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "CANDY TUNE 18都市23公演巡る全国ツアーを完走、GMOアリーナさいたまでの4周年公演をサプライズ発表 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBheXZLU3N5bzAtWlJQZUtHYzkwNmpBV1pscWF0OHBqY0ItNjRITnQtbUdFVHhEM3h0MUFqWHBFNXlEMVN6Sjd0RGhLV2tSMnBmbkRINS1LbXh5SzBERElrZk5WMU9aZDAyR0E?oc=5",
+      "totalScore": 21.25,
+      "breakdown": {
+        "finance": 3,
+        "platform": 3,
+        "humanCapital": 4,
+        "directRivalry": 5,
+        "coreBusiness": 5,
+        "benchmark": 5
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "音楽プロデューサー・ヤマモトショウ、<b>アソビシステム</b>所属を発表 FRUITS ZIPPER「わたしの一番 ...",
+      "url": "https://mdpr.jp/news/detail/4890973",
+      "totalScore": 18.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 5,
+        "directRivalry": 4,
+        "coreBusiness": 5,
+        "benchmark": 5
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "CANDY TUNE 18都市23<b>公演</b>巡る全国ツアーを完走、GMOアリーナさいたまでの4周年<b>公演</b>を ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000979.000017258.html",
+      "totalScore": 20.25,
+      "breakdown": {
+        "finance": 4,
+        "platform": 3,
+        "humanCapital": 3,
+        "directRivalry": 4,
+        "coreBusiness": 5,
+        "benchmark": 5
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "Toua、初のクリスマスソング「Xmas with u」MV公開 アーティストとしての姿と日常の飾らない ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000977.000017258.html",
+      "totalScore": 14.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 3,
+        "directRivalry": 4,
+        "coreBusiness": 3,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "<b>アソビシステム</b>、音楽プロデューサーのヤマモトショウの所属を発表 - Musicman",
+      "url": "https://www.musicman.co.jp/business/755900",
+      "totalScore": 14.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 4,
+        "directRivalry": 5,
+        "coreBusiness": 3,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "KAWAII LAB.のクリスマスイベント「Merry KAWAII X&#39;mas」を12/18から渋谷・宮下公園で開催",
+      "url": "https://www.musicman.co.jp/business/755734",
+      "totalScore": 19.75,
+      "breakdown": {
+        "finance": 2,
+        "platform": 3,
+        "humanCapital": 3,
+        "directRivalry": 5,
+        "coreBusiness": 5,
+        "benchmark": 5
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "生成AIで作った<b>ショートドラマ</b>で約3500件の受注獲得 熊本・阿蘇の無名ブランドが勝ち抜く方法",
+      "url": "https://news.yahoo.co.jp/articles/2c7d9fb7dbaebce868cdb4de069e8295fd53d525",
+      "totalScore": 12.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 5,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 3,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "ユーザー獲得と<b>広告</b>マネタイズ、2026年を総括し2027年に備える―Mistplay、<b>TikTok</b> for Gaming",
+      "url": "https://www.inside-games.jp/article/2026/12/09/192348.html",
+      "totalScore": 8.25,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 2,
+        "benchmark": 2
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "ユーザー獲得と<b>広告</b>マネタイズ、2026年を総括し2027年に備える―Mistplay、<b>TikTok</b> for Gaming",
+      "url": "http://www.gamespark.jp/article/img/2026/12/09/175843/1228580.html",
+      "totalScore": 6.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 2
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "ユーザー獲得と<b>広告</b>マネタイズ、2026年を総括し2027年に備える―Mistplay、<b>TikTok</b> for Gaming",
+      "url": "https://www.gamebusiness.jp/article/2026/12/09/29065.html",
+      "totalScore": 8.25,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 2,
+        "benchmark": 2
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "<b>TikTok</b> Shopのブラックフライデーで家電が急成長。ライブ販売が定着へ - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/280d033928668573e9296877c0863b89ae61e402?page=2",
+      "totalScore": 17.5,
+      "breakdown": {
+        "finance": 2,
+        "platform": 5,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 5,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "購買データ連携で広がるリテールメディア - Media Innovation",
+      "url": "https://media-innovation.jp/special/5751/recent/%E8%B3%BC%E8%B2%B7%E3%83%87%E3%83%BC%E3%82%BF%E9%80%A3%E6%90%BA%E3%81%A7%E5%BA%83%E3%81%8C%E3%82%8B%E3%83%AA%E3%83%86%E3%83%BC%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2",
+      "totalScore": 13.25,
+      "breakdown": {
+        "finance": 4,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 3,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "シリーズ累計3.7万人を動員！共感型展示「あの現象に名前を展」最新作『あの現象に ... - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000261.000071963.html",
+      "totalScore": 12.25,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 3,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "「キムチは中国の伝統食品」中国<b>インフルエンサー</b>による紹介相次ぐ…徐坰徳教授「世界の人々は ...",
+      "url": "https://topics.smt.docomo.ne.jp/article/japanesejoins/world/japanesejoins-358782",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "グループ会社IGLOOOが訪日予定の海外<b>インフルエンサー起用</b>のPRサービスを提供開始",
+      "url": "https://diamond.jp/zai/articles/-/1076669",
+      "totalScore": 5.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "脅威の兆候",
+      "title": "「会社員のお姉さん」<b>インフルエンサー</b>「モザイクの向こう側を…」ボディーあらわニット姿で笑顔",
+      "url": "https://topics.smt.docomo.ne.jp/article/nikkangeinou/entertainment/f-et-tp0-261209-202612090000401?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch1",
+      "totalScore": 5.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "脅威の兆候",
+      "title": "自治体の除雪費、<b>調達</b>円滑に 地方債使途対象へ法改正 - 福島民友新聞社",
+      "url": "https://www.minyu-net.com/newspack/detail/2026120901000370",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-09",
+      "company": "脅威の兆候",
+      "title": "国立研究開発法人日本医療研究開発機構（AMED）令和8年度「創薬ベンチャーエコシステム強化 ...",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000004_000174854/",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
     }
   ],
   "analyses": [
@@ -167959,6 +168691,211 @@
       "agenda": "生成AIを活用したショート動画量産において、プラットフォーム側の規制リスクにどう備えるか？",
       "summary": "中国でAIショートドラマが大量削除、規制強化へ",
       "axis": "業界全般"
+    },
+    {
+      "id": 2743,
+      "date": "2026-12-09",
+      "company": "アソビシステム",
+      "title": "Toua、初のクリスマスソング「Xmas with u」MV公開 アーティストとしての姿と日常の飾らない表情にフォーカス - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83Q2ZHdm1ERFU2bXAzYVZvUm5NSVozX2lYaWxldk1RY29xd0UzZjdJTmxIUmtGdmhPZFZHXzNDWTRzRkpQUEdYUUR6SGc3SzM0NDJ3bUNER2xJMTJPVWtwb2UtclVIWTRmaVE?oc=5",
+      "totalScore": 13.75,
+      "tags": [
+        "#タレント発掘・育成",
+        "#自社IP・グッズ",
+        "#コンテンツ制作"
+      ],
+      "fact": "アソビシステム所属のTouaが初のクリスマスソングのMVを公開した。",
+      "intent": "タレントの音楽活動を通じて単なるSNSの枠を超えたアーティストとしてのブランディングを強化し、IP価値を高める狙いがある。",
+      "impact": "VAZの注力するアイドルプロジェクトやタレントIPグッズ展開において、タレントの表現力・メディア露出を収益化に繋げるアプローチとしてベンチマークになる。",
+      "agenda": "当社のアイドルやタレントのIP展開において、楽曲制作やMV公開を通じたマネタイズモデルをどのように構築すべきか？",
+      "summary": "アソビシステムの所属タレントによる音楽MV公開",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2744,
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "CANDY TUNE 18都市23公演巡る全国ツアーを完走、GMOアリーナさいたまでの4周年公演をサプライズ発表 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBheXZLU3N5bzAtWlJQZUtHYzkwNmpBV1pscWF0OHBqY0ItNjRITnQtbUdFVHhEM3h0MUFqWHBFNXlEMVN6Sjd0RGhLV2tSMnBmbkRINS1LbXh5SzBERElrZk5WMU9aZDAyR0E?oc=5",
+      "totalScore": 21.25,
+      "tags": [
+        "#アイドル・ファンビジネス",
+        "#自社IP・グッズ",
+        "#タレント発掘・育成"
+      ],
+      "fact": "アソビシステム所属のアイドルグループ「CANDY TUNE」が18都市23公演の全国ツアーを完走し、4周年公演の開催をサプライズ発表した。",
+      "intent": "事務所の収益柱として自社IP（アイドル）のライブ動員力やグッズ販売、ファンコミュニティ収益の最大化を図る戦略の一環。",
+      "impact": "VAZが2026年に注力するアイドルプロジェクトおよびタレントIPグッズ展開において、アイドルビジネスのマネタイズモデルやツアー展開のベンチマークとなる。",
+      "agenda": "アソビシステムのアイドル展開における動員力やグッズ収益化の仕組みをどう自社プロジェクトに落とし込むか？",
+      "summary": "アソビシステム所属アイドルが全国ツアー完走と4周年を発表",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2745,
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "音楽プロデューサー・ヤマモトショウ、<b>アソビシステム</b>所属を発表 FRUITS ZIPPER「わたしの一番 ...",
+      "url": "https://mdpr.jp/news/detail/4890973",
+      "totalScore": 18.75,
+      "tags": [
+        "#タレント発掘・育成",
+        "#アイドル・ファンビジネス",
+        "#コンテンツ制作"
+      ],
+      "fact": "FRUITS ZIPPER等を手がける音楽プロデューサーのヤマモトショウがアソビシステムに所属した。",
+      "intent": "アイドルグループのヒットメーカーを組織内に内製化し、IP開発と楽曲のクオリティを継続的に担保する体制を強化する狙いがある。",
+      "impact": "VAZが2026年に注力するアイドルプロジェクトにおいて、プロデューサーの外部依存脱却と自社IPの価値最大化に向けた強力なベンチマークとなる。",
+      "agenda": "当社の2026年アイドルプロジェクトにおいて、外部クリエイター依存を排除し内部にプロデュース機能を内製化するための獲得・提携戦略をどう描くか？",
+      "summary": "音楽プロデューサー・ヤマモトショウ氏のアソビシステム所属",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2746,
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "CANDY TUNE 18都市23<b>公演</b>巡る全国ツアーを完走、GMOアリーナさいたまでの4周年<b>公演</b>を ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000979.000017258.html",
+      "totalScore": 20.25,
+      "tags": [
+        "#自社IP・グッズ",
+        "#アイドル・ファンビジネス",
+        "#タレント発掘・育成"
+      ],
+      "fact": "アソビシステム所属のアイドルグループ「CANDY TUNE」が全国ツアーを完走し、アリーナ規模での4周年公演を発表した。",
+      "intent": "Z世代・若年層向けカルチャーを強みとする同社が、ライブ興行やファンコミュニティを軸にしたIP収益の最大化に成功している背景がある。",
+      "impact": "VAZが2026年に注力するアイドルプロジェクトやタレントIPグッズ展開において、アリーナクラスへのスケールモデルは直接的なベンチマークとなる。",
+      "agenda": "アソビシステムのアイドルIP収益化モデルを分析し、自社アイドルの動員力・グッズ販売をスケールさせるための具体策はあるか？",
+      "summary": "アソビシステムがアイドルツアー完走と大規模会場公演を発表",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2747,
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "Toua、初のクリスマスソング「Xmas with u」MV公開 アーティストとしての姿と日常の飾らない ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000977.000017258.html",
+      "totalScore": 14.75,
+      "tags": [
+        "#タレント発掘・育成",
+        "#自社IP・グッズ",
+        "#アイドル・ファンビジネス"
+      ],
+      "fact": "アソビシステム所属のTouaが、初となるクリスマスソング「Xmas with u」の配信リリースおよびMV公開を行った。",
+      "intent": "Z世代支持の高いクリエイターがインフルエンサー枠を超えて音楽・アーティスト活動へ領域を広げ、IP価値と収益源の多角化を狙うアソビシステムの戦略的展開。",
+      "impact": "タレントの単なるタイアップ案件にとどまらず、オリジナル楽曲やIPグッズ等への展開はVAZが2026年に注力する「所属タレントのグッズ（IP）」やアイドルプロジェクトのベンチマークとなる。",
+      "agenda": "当社の有力タレントを起点とした音楽・IP展開において、単発の話題化から中長期の収益化へ繋げるためのプロデュース体制をどう強化すべきか？",
+      "summary": "アソビシステム所属Toua、初のクリスマスソングMV公開",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2748,
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "<b>アソビシステム</b>、音楽プロデューサーのヤマモトショウの所属を発表 - Musicman",
+      "url": "https://www.musicman.co.jp/business/755900",
+      "totalScore": 14.75,
+      "tags": [
+        "#タレント発掘・育成"
+      ],
+      "fact": "アソビシステムが、音楽プロデューサーのヤマモトショウの所属を発表した。",
+      "intent": "アイドルやアーティストのクリエイティブ強化を狙い、プロデュース体制の体制強化を図ったものと推測される。",
+      "impact": "タレント発掘・育成およびアイドルプロジェクトを推進するVAZのタレント軸において、音楽・クリエイティブ面でのプロデュース力の強化はベンチマークすべき動向である。",
+      "agenda": "アソビシステムのような強力な音楽プロデューサーの獲得に対し、当社のアイドルプロジェクトではどのようなクリエイティブ体制を構築すべきか？",
+      "summary": "アソビシステムがヤマモトショウの所属を発表",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2749,
+      "date": "2026-12-10",
+      "company": "アソビシステム",
+      "title": "KAWAII LAB.のクリスマスイベント「Merry KAWAII X&#39;mas」を12/18から渋谷・宮下公園で開催",
+      "url": "https://www.musicman.co.jp/business/755734",
+      "totalScore": 19.75,
+      "tags": [
+        "#アイドル・ファンビジネス",
+        "#自社IP・グッズ",
+        "#タイアップ案件"
+      ],
+      "fact": "アソビシステムが所属アイドルプロジェクト「KAWAII LAB.」のクリスマスイベントを渋谷・宮下公園で12月18日から開催する。",
+      "intent": "アイドルを軸とした自社IPのマネタイズおよびリアル空間を活用したファンエンゲージメント強化が狙い。",
+      "impact": "VAZが2026年に注力するアイドルプロジェクトおよびタレントIPグッズ展開の直接的なベンチマーク案件。リアルイベントを起点とした収益化とファンコミュニティ形成の手法は、VAZのアイドル戦略に大いに参考になる。",
+      "agenda": "KAWAII LAB.のリアルイベント集客モデルを分析し、VAZのアイドルプロジェクトにおいてどのような体験価値と物販収益の導線を設計すべきか？",
+      "summary": "アソビシステムがKAWAII LAB.の大型クリスマスイベント開催",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2750,
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "生成AIで作った<b>ショートドラマ</b>で約3500件の受注獲得 熊本・阿蘇の無名ブランドが勝ち抜く方法",
+      "url": "https://news.yahoo.co.jp/articles/2c7d9fb7dbaebce868cdb4de069e8295fd53d525",
+      "totalScore": 12.75,
+      "tags": [
+        "#コンテンツ制作",
+        "#ECコマース"
+      ],
+      "fact": "熊本県のブランドが生成AIによる縦型ショートドラマを連日配信し、約3500件の受注につなげた。",
+      "intent": "低コストかつ高頻度のコンテンツ制作が可能な生成AIの進化により、巨額の広告費を投じずともドラマコマースで直販できる手法が確立されつつある背景がある。",
+      "impact": "インフルエンサーを起用した従来型の美容UGC生成やタイアップ施策に対し、AIキャストを活用した低コストなEC誘導は、アカウントDivが推進する新規マネタイズ事業やクライアントへの提案において新たな対抗・参考手法となり得る。",
+      "agenda": "アカウントDivのプランニングチームは、人間のインフルエンサー起用と生成AIショートドラマを組み合わせたハイブリッドなECコマース支援プランを今期中に検証すべきではないか。",
+      "summary": "生成AIショートドラマで無名ブランドが集客と3500件受注",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2751,
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "<b>TikTok</b> Shopのブラックフライデーで家電が急成長。ライブ販売が定着へ - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/280d033928668573e9296877c0863b89ae61e402?page=2",
+      "totalScore": 17.5,
+      "tags": [
+        "#プラットフォーム動向",
+        "#ECコマース",
+        "#新規マネタイズ事業"
+      ],
+      "fact": "TikTok Shopのブラックフライデーでライブ販売が定着し、ブランドが価格敏感なZ世代向けにスタイル重視の入門商品を展開して成果を上げた。",
+      "intent": "プラットフォーム側の機能進化と消費者の購買行動の変化により、SNSとECの垣根が急速になくなり、ライブコマースが単なるプロモーションから直接的な収益化の場へと変貌している。",
+      "impact": "VAZが2026年に注力するTikTokショップおよび美容UGC生成領域に直結する動向であり、インフルエンサーの単なるタイアップ起用を超えた「ライブコマース販売代理・運用型マネタイズ」への早期参入の必要性を示唆している。",
+      "agenda": "所属クリエイターを起用したTikTok Shopでのライブコマース事業を、どのように自社主導の新規マネタイズとして早期に立ち上げるべきか？",
+      "summary": "TikTok Shopライブ販売が定着、家電や美容で急成長",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2752,
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "購買データ連携で広がるリテールメディア - Media Innovation",
+      "url": "https://media-innovation.jp/special/5751/recent/%E8%B3%BC%E8%B2%B7%E3%83%87%E3%83%BC%E3%82%BF%E9%80%A3%E6%90%BA%E3%81%A7%E5%BA%83%E3%81%8C%E3%82%8B%E3%83%AA%E3%83%86%E3%83%BC%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2",
+      "totalScore": 13.25,
+      "tags": [
+        "#新規マネタイズ事業",
+        "#広告主動向",
+        "#ECコマース"
+      ],
+      "fact": "購買IDやID-POSを活用したリテールメディアの裾野がホームセンターなど異業態へ拡大し、広告効果の可視化が進んでいる。",
+      "intent": "ブランドが「認知」から「実売データに紐づく広告効果」の証明を強く求めており、広告プラットフォームとしての店舗・ECデータの価値が急上昇しているため。",
+      "impact": "VAZのマーケティング軸（アカウントDiv）において、タイアップ案件の価値を従来の「Z世代へのリーチ・インプレッション」から「実購買への貢献」まで拡張し、美容・コスメ領域のEC動向やTikTokショップ連動施策の提案力を高める契機となる。",
+      "agenda": "当社のインフルエンサータイアップや美容UGC施策において、いかに購買データと紐づけたROI（投資対効果）を証明し、広告主に新たなマネタイズプランを提示できるか？",
+      "summary": "購買データと連動するリテールメディアの急拡大",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2753,
+      "date": "2026-12-09",
+      "company": "業界トレンド",
+      "title": "シリーズ累計3.7万人を動員！共感型展示「あの現象に名前を展」最新作『あの現象に ... - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000261.000071963.html",
+      "totalScore": 12.25,
+      "tags": [
+        "#プランニング・企画",
+        "#コンテンツ制作"
+      ],
+      "fact": "僕と私と株式会社らが、シリーズ累計3.7万人動員のエモマーケティング企画の最新作を渋谷で開催。",
+      "intent": "Z世代の共感や“あるある”をリアル空間に翻訳し、SNSでのUGC（口コミ）とリアル体験を同時に生み出す体験型プロモーションの需要が高まっているため。",
+      "impact": "VAZの強みであるZ世代リーチやSNS文脈の企画力と親和性が高く、タイアップ案件や新規マネタイズ（自社イベント等の企画）のベンチマークになる。",
+      "agenda": "当社のZ世代向けインフルエンサーを活用した体験型イベントやリアル連動企画の事業化をどのように加速させるか？",
+      "summary": "Z世代向け共感型展示会「あの現象に名前を展〜恋愛編〜」が渋谷で開催。",
+      "axis": "マーケティング軸"
     }
   ],
   "competitors": [
@@ -167993,8 +168930,8 @@
   ],
   "home": {
     "monthLabel": "2026年12月",
-    "thisMonthNewsCount": 403,
-    "thisMonthAnalysisCount": 97,
+    "thisMonthNewsCount": 452,
+    "thisMonthAnalysisCount": 108,
     "highlights": [
       {
         "id": 0,
@@ -168057,13 +168994,13 @@
     "ranking": [
       {
         "company": "業界トレンド",
-        "totalScore": 16585.5,
-        "count": 1123
+        "totalScore": 16641.25,
+        "count": 1127
       },
       {
         "company": "アソビシステム",
-        "totalScore": 10534.5,
-        "count": 635
+        "totalScore": 10657.75,
+        "count": 642
       },
       {
         "company": "トレンダーズ",
@@ -168104,48 +169041,48 @@
     "topTags": [
       {
         "tag": "#新規マネタイズ事業",
-        "count": 1163
+        "count": 1165
       },
       {
         "tag": "#コンテンツ制作",
-        "count": 1064
+        "count": 1068
       },
       {
         "tag": "#自社IP・グッズ",
-        "count": 1030
+        "count": 1035
       },
       {
         "tag": "#アイドル・ファンビジネス",
-        "count": 919
+        "count": 924
       },
       {
         "tag": "#プラットフォーム動向",
-        "count": 658
+        "count": 659
       },
       {
         "tag": "#広告主動向",
-        "count": 574
+        "count": 575
       },
       {
         "tag": "#タレント発掘・育成",
-        "count": 492
+        "count": 498
       },
       {
         "tag": "#ECコマース",
-        "count": 487
+        "count": 490
       },
       {
         "tag": "#プランニング・企画",
-        "count": 388
+        "count": 389
       },
       {
         "tag": "#タイアップ案件",
-        "count": 305
+        "count": 306
       }
     ],
     "axisCounts": {
-      "タレント軸": 1027,
-      "マーケティング軸": 766,
+      "タレント軸": 1034,
+      "マーケティング軸": 770,
       "両方": 909,
       "業界全般": 40
     },
