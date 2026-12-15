@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T00:31:26.325Z",
-    "generatedAtJst": "2026-12-14 09:31:26",
-    "totalNews": 6491,
-    "totalAnalyses": 2781,
+    "generatedAt": "2026-12-15T00:31:29.253Z",
+    "generatedAtJst": "2026-12-15 09:31:29",
+    "totalNews": 6527,
+    "totalAnalyses": 2790,
     "totalCompetitors": 7
   },
   "news": [
@@ -49869,7 +49869,7 @@
       "company": "業界トレンド",
       "title": "中野物産「都こんぶ」2027年テレビCM出演者募集 - オーディションプラス",
       "url": "https://audition.nerim.info/audition-202701/audition-2026120741.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -49893,7 +49893,7 @@
       "company": "業界トレンド",
       "title": "テリロジ ＨＤは反発、国際渡航費発生なしの海外<b>インフルエンサー起用</b>サービス提供 - みんかぶ",
       "url": "https://s.minkabu.jp/news/4680230",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -49901,7 +49901,7 @@
       "company": "業界トレンド",
       "title": "テリロジＨＤは反発、国際渡航費発生なしの海外<b>インフルエンサー起用</b>サービス提供 - 株探",
       "url": "https://kabutan.jp/news/marketnews/?b=n202612080439",
-      "status": "未処理"
+      "status": "エラー・要再試行"
     },
     {
       "id": "",
@@ -49909,7 +49909,7 @@
       "company": "業界トレンド",
       "title": "海外在住の旅行系<b>インフルエンサー</b>を<b>起用</b>した訪日プロモーション開始へ - Dellows News",
       "url": "https://news.dellows.jp/1562000/",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -49917,7 +49917,7 @@
       "company": "業界トレンド",
       "title": "7回の独自<b>調査</b>・延べ2,532名の回答を1冊に。「TaTap<b>調査</b>白書2026」を公開。知る入口がAI ...",
       "url": "https://news.nicovideo.jp/watch/nw20099043?news_ref=top_newComments",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -49925,7 +49925,7 @@
       "company": "業界トレンド",
       "title": "総フォロワー242万人、クレカ・ポイ活・マイル特化の<b>インフルエンサー</b>事務所「タメテク合同 ...",
       "url": "https://prtimes.jp/main/html/rd/p/000000001.000185430.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -49933,7 +49933,7 @@
       "company": "脅威の兆候",
       "title": "株式管理ソフトウェアマーケットリサーチ：調査方法＋業界分析＋売上規模 - アットプレス",
       "url": "https://www.atpress.ne.jp/news/656827",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -49941,7 +49941,7 @@
       "company": "脅威の兆候",
       "title": "中古自動車の製品保証などを手掛けていたリバイス（株）（東京）が民事再生法申請（TSR速報）",
       "url": "https://topics.smt.docomo.ne.jp/article/tsr_net/business/tsr_net-1203588",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -49949,7 +49949,7 @@
       "company": "脅威の兆候",
       "title": "米ブルーオリジン、百億ドル<b>調達</b> ベゾス氏創業以来初の外部<b>資金</b> - 福島民友新聞社",
       "url": "https://www.minyu-net.com/newspack/detail/2026120801000443",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -49973,7 +49973,7 @@
       "company": "脅威の兆候",
       "title": "ハトの「ドローン化」を実現か、ロシア技術企業が主張 科学と倫理の両面から疑念の声 - CNN.co.jp",
       "url": "https://www.cnn.co.jp/world/35255940.html",
-      "status": "未処理"
+      "status": "エラー・要再試行"
     },
     {
       "id": "",
@@ -50013,7 +50013,7 @@
       "company": "脅威の兆候",
       "title": "「答弁で隠すな」人気実業家（38）が政府からの“数百万円の広報スカウト“を暴露…内閣広報官は ...",
       "url": "https://news.yahoo.co.jp/articles/775f9705f9f578fef0f35e63a01c0f7aceaf0198",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50277,7 +50277,7 @@
       "company": "脅威の兆候",
       "title": "明石家さんまと新幹線で偶然隣席→お年玉もらった…<b>インフルエンサー</b>の感激報告にネット反響",
       "url": "https://topics.smt.docomo.ne.jp/article/nikkangeinou/entertainment/f-et-tp0-261208-202612080000212",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50309,7 +50309,7 @@
       "company": "脅威の兆候",
       "title": "Quobly、シリコンベースの量子コンピュータの商用化加速に向け - 福島民友新聞社",
       "url": "https://www.minyu-net.com/release/prwire/detail/202612081866",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -50341,7 +50341,7 @@
       "company": "脅威の兆候",
       "title": "「見て・触れて・やってみる！」こどもたちのリアルな体験がいっぱい。親子で ... - 宮崎日日新聞",
       "url": "https://www.the-miyanichi.co.jp/pressrelease/prtimes/1323794.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -51933,6 +51933,294 @@
       "company": "脅威の兆候",
       "title": "『ダウンタウンDX』西田二郎の時代 AI全盛に求められる〝熱量〟とは（写真・画像 2/3） - zakⅡ",
       "url": "https://www.zakzak.co.jp/article/20261212-UWG4LXBCJBDF5HMH64DM4STHP4/photo/WFTUIRZT6VDMRD7S3XCECLIXBU/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "アソビシステム",
+      "title": "推し活AXプラットフォームを提供するアソビダス、コーポレートサイトをリニューアル 初期費用ゼロでの導入方法や事例を新たに公開 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04Smh4SVpmZWhEN0V6Ny01WnRiaDNNSkxhYzhiUm5PZHM3Y2ZYc21MZ0NFaFh3QzNJcTNQYUNlSkpLTmYtZy1QTjhEeTRyRmw4SzVjQlB6VU1QNkZsSmNKTUg3MFFtdlJvQkE?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ運営の美容特化型イノベーションファーム AMPULE：J-Beautyの海外展開を支援する「美容翻訳メソッド」提供開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9haFI1LU9MWGtiVnYxaXg0SzE4dmhIampGdUtmbzJMQ3hCUWlWT0lNejl6OGVTaVBqZzNUNUpFbDlfR3VRVkVEQS1mVWVCaXBjam43Sy1OWVllQ1RwS09KcHFOVUo0X1BkUGc?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "トレンダーズ",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSTg4U3p6Rnl1YmtTSDdYWjhmdWpFYXZGQVBIV28yTVVtaEpnVkhlQmw5bTVDSUxBc3RnSWotWG1NNjAtTktlMjNQbG1xYm4zazB2NUVUT204b0xVUjJ3T2JzYlBuakY5OFRscHJ4dWdoZklWc3duNUhfOVBYejNvZm1R?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-07",
+      "company": "トレンダーズ",
+      "title": "【Databeat】Adjust連携広告レポート作成ツールリリースのお知らせ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSzFsRTRWUEtReEpxS2RpRnJnSk9kdWhNUUdReTF0Zm82bUFzaU5obXZ6YmtscndjTzE0MkttQUdRZ2dVZWc2WGZHZTlrS0hKSFZyTm94Q0Q1dDk3UFB5MzJDYkwzS18tMi1UTFMzcFRDRjVTbWZBNzcweTNnNnNMa1VB?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "株式会社Natee",
+      "title": "Natee、SGの新曲「雪より先に」のプロモーションを支援。鈴木鈴木とのコラボ企画も公開。 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9waHVuVkJ4TmZsM3B5cmUxbGMzaTZ5VkR6M0VUYUdxTjdPVE9xQUpwYTVHbWt3OFhCN20wdDdYM2x2NU5kUk8ySEtsYkpDMjRKSzBQUXdLZ29DQXBCcTNscG9hdEJVd291ekE?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-07",
+      "company": "株式会社Natee",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTGpQd2p5anhvaDdXWUFUOFdTQTdyd09iU1d4QURfd3FoZ1kzenVtOEx2Ui1EallHMzBDRTRCWTFXV2Jkd2VUc1J1bEhpWHBCc0tqb3FJdUE5RjdoNWhNQzN0NGV5bkNWeWdtZkx2YzJfVl9QWi04bnRqbFk2dm95VEd3?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2025-05-14",
+      "company": "株式会社Natee",
+      "title": "アラスカ航空グループ、ハワイアン航空による成田－シアトル直行便の運航を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZVZCbEF4dnA4OVViQjdQNGFmc1lOV2Rzck55UzNhNHBoUnl5S2NocEVyTFVaVHlSNGF6cHVnRUlVSFBTVWl4YlkyYnFUZmpteUlYaGFxSlQzOHpkVXZvNk44MGRrSkxFVEE3eXpNR1FnOTVhaV9ZUC1KOWxMbnhZZEJR?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-13",
+      "company": "Macbee Planet",
+      "title": "YouTube動画編集者/経験者歓歓迎/プライム上場<b>Macbee Planet</b>グループ/Webサイト運営 ...",
+      "url": "https://jp.indeed.com/viewjob?jk=adf866b2021ff61d",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "訪日インバウンド広告 年間取扱額 No.1」に Google・Meta・ChatGPTなど各媒体の広告と多言語 ...",
+      "url": "http://www.oricon.co.jp/pressrelease/3133099/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "【アップデートのお知らせ】AI自動運用型<b>インフルエンサー</b>広告『Vooster』、新たに「採用数最大 ...",
+      "url": "https://www.jiji.com/jc/article?k=000000160.000032261&g=prt",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "有名<b>インフルエンサー</b>の紹介で購入した人の94.4％が他の情報も確認 口コミが最多、TaTap調査",
+      "url": "https://www.commercepick.com/archives/109070",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "インバウンド<b>マーケティング</b>ジャパン株式会社、訪日インバウンド広告の年間取扱額でNo.1",
+      "url": "https://news.dellows.jp/1657875/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "ワイモバイル「全国統一スマホデビュー検定」とYouTubeアニメ『ヒロたま！ヒロくん』がコラボ ...",
+      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-14-15232-516/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "企業の想いを、心に残る物語へ。ブルーアール、AI<b>ショートドラマ</b>制作「AI SHORT DRAMA ...",
+      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-14-139575-37/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "中国ドラマ「長歓録」「青雀成凰」テレビ初放送、復讐劇2本を全話一挙オンエア - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/97455511d9806f3a5d792aa6278082f671e1d74c",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "ブルーアール、AI<b>ショートドラマ</b>制作サービスを開始 | Dellows News（デロウズニュース）",
+      "url": "https://news.dellows.jp/1658809/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "【兵庫・西宮】生ビールやハイボールが何杯でも半額に！「銀だこ」3日間限定周年祭 - モデルプレス",
+      "url": "https://mdpr.jp/gourmet/detail/4893728",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "鈴木仁出演の<b>ショートドラマ</b>『    なふたり』第二弾が放送｜予定ナビ - Yahoo!リアルタイム検索",
+      "url": "https://search.yahoo.co.jp/realtime/search/yotei/article/0f85779ea8f1d8345459-2132285620961866024?rkf=1&ifr=base_yotei",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "2027年の世界の<b>広告</b>費は減速する？ 電通やWPPの予測から読む成長領域 | DIGIDAY［<b>日本</b>版］",
+      "url": "https://digiday.jp/agencies/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "「女性の来客が少なくて困ってます」とキャラクターが打ち明ける日帰り温泉の<b>TikTok</b>、<b>広告</b>10 ...",
+      "url": "https://japan.cnet.com/release/31232465/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "「女性の来客が少なくて困ってます」とキャラクターが打ち明ける日帰り温泉の<b>TikTok</b>、<b>広告</b>10 ...",
+      "url": "https://news.livedoor.com/pr_topics/detail/33055496/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "「女性の来客が少なくて困ってます」とキャラクターが打ち明ける日帰り温泉の<b>TikTok</b>、<b>広告</b>10 ...",
+      "url": "https://news.nicovideo.jp/watch/nw20123167?news_ref=search_search",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "「<b>TikTok</b> Awards Japan」2026が閉幕。協賛企業のブース出展・特別コラボ企画によりブランドと ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000216.000046801.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "柊ツルギの未成年飲酒同席疑惑をNeo-Porteが否定 レシートや監視カメラまで徹底調査し「事実 ...",
+      "url": "https://news.nicovideo.jp/watch/nw20122037?news_ref=watch_50_nw20078132",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-13",
+      "company": "業界トレンド",
+      "title": "VAZ presents『次世代スター発掘オーディション』VAZFAN 1期生募集",
+      "url": "https://www.audition-debut.com/audition/list/detail/id=16009",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-13",
+      "company": "業界トレンド",
+      "title": "中川翔子「高校生の頃からずっとずっと大好き」憧れの人気アーティストとの感激2S披露「宇宙一 ...",
+      "url": "https://topics.smt.docomo.ne.jp/article/sponichi/entertainment/sponichi-spngoo-20261213-0139",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "有名な1人より「身近な人が何人も」紹介する商品を買いたい人は63.8%。有名<b>インフルエンサー</b>の ...",
+      "url": "https://www.jiji.com/jc/article?k=000000013.000181567&g=prt",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "電通デジタルなど、「ABEMA Conference 2026」でMVPを2年連続受賞 - Dellows News",
+      "url": "https://news.dellows.jp/1656343/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "業界トレンド",
+      "title": "ワイモバイル「全国統一スマホデビュー検定」とYouTubeアニメ『ヒロたま！ヒロくん』がコラボ ...",
+      "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-14-15232-516/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-13",
+      "company": "脅威の兆候",
+      "title": "関文科大臣“パーティー疑惑”の焦点 会費が20万超に? 参加企業は補助金を受け取ったのか ...",
+      "url": "https://news.infoseek.co.jp/article/tbs_3153684/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "脅威の兆候",
+      "title": "現ドラ<b>移籍</b>→オフに自由契約 異国挑戦の巨人23歳、悔しい3被弾…遠ざかる飛躍の道",
+      "url": "https://news.livedoor.com/topics/detail/33048497/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "脅威の兆候",
+      "title": "“ギャラクティコ”の一員となったディオマンデ モウリーニョから信頼を受け、デュエル勝利数や ...",
+      "url": "https://news.livedoor.com/article/detail/33050515/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-13",
+      "company": "脅威の兆候",
+      "title": "「イングランドでの夢は悪夢へと変わった」プレミア<b>移籍</b>の31歳日本人MF - ライブドアニュース",
+      "url": "https://news.livedoor.com/article/detail/33050226/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-13",
+      "company": "脅威の兆候",
+      "title": "アーセナルがユヴェントスの「10番」に再接触か 評価額1億ユーロのユルディズ、動くなら夏？",
+      "url": "https://news.livedoor.com/article/detail/33051620/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-13",
+      "company": "脅威の兆候",
+      "title": "“100億円”超えの<b>移籍</b>金でやってきた21歳新加入FWの本領発揮はこれから？ イプスウィッチ戦で ...",
+      "url": "https://news.livedoor.com/article/detail/33051616/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-13",
+      "company": "脅威の兆候",
+      "title": "110番に電話をかけて「少林寺じゃー！」と叫ぶだけ…大人には意味不明な《迷惑動画》が中学生 ...",
+      "url": "https://news.yahoo.co.jp/articles/eb989183501e38006ea32b91e6af6b641be6d291?page=3",
       "status": "未処理"
     }
   ],
@@ -119188,6 +119476,346 @@
         "benchmark": 3
       },
       "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2025-05-14",
+      "company": "株式会社Natee",
+      "title": "アラスカ航空グループ、ハワイアン航空による成田－シアトル直行便の運航を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZVZCbEF4dnA4OVViQjdQNGFmc1lOV2Rzck55UzNhNHBoUnl5S2NocEVyTFVaVHlSNGF6cHVnRUlVSFBTVWl4YlkyYnFUZmpteUlYaGFxSlQzOHpkVXZvNk44MGRrSkxFVEE3eXpNR1FnOTVhaV9ZUC1KOWxMbnhZZEJR?oc=5",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-13",
+      "company": "Macbee Planet",
+      "title": "YouTube動画編集者/経験者歓歓迎/プライム上場<b>Macbee Planet</b>グループ/Webサイト運営 ...",
+      "url": "https://jp.indeed.com/viewjob?jk=adf866b2021ff61d",
+      "totalScore": 6.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "アソビシステム",
+      "title": "推し活AXプラットフォームを提供するアソビダス、コーポレートサイトをリニューアル 初期費用ゼロでの導入方法や事例を新たに公開 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04Smh4SVpmZWhEN0V6Ny01WnRiaDNNSkxhYzhiUm5PZHM3Y2ZYc21MZ0NFaFh3QzNJcTNQYUNlSkpLTmYtZy1QTjhEeTRyRmw4SzVjQlB6VU1QNkZsSmNKTUg3MFFtdlJvQkE?oc=5",
+      "totalScore": 14,
+      "breakdown": {
+        "finance": 2,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 4,
+        "coreBusiness": 3,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ運営の美容特化型イノベーションファーム AMPULE：J-Beautyの海外展開を支援する「美容翻訳メソッド」提供開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9haFI1LU9MWGtiVnYxaXg0SzE4dmhIampGdUtmbzJMQ3hCUWlWT0lNejl6OGVTaVBqZzNUNUpFbDlfR3VRVkVEQS1mVWVCaXBjam43Sy1OWVllQ1RwS09KcHFOVUo0X1BkUGc?oc=5",
+      "totalScore": 14.5,
+      "breakdown": {
+        "finance": 2,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 4,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "トレンダーズ",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSTg4U3p6Rnl1YmtTSDdYWjhmdWpFYXZGQVBIV28yTVVtaEpnVkhlQmw5bTVDSUxBc3RnSWotWG1NNjAtTktlMjNQbG1xYm4zazB2NUVUT204b0xVUjJ3T2JzYlBuakY5OFRscHJ4dWdoZklWc3duNUhfOVBYejNvZm1R?oc=5",
+      "totalScore": 8,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 1,
+        "benchmark": 2
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-14",
+      "company": "株式会社Natee",
+      "title": "Natee、SGの新曲「雪より先に」のプロモーションを支援。鈴木鈴木とのコラボ企画も公開。 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9waHVuVkJ4TmZsM3B5cmUxbGMzaTZ5VkR6M0VUYUdxTjdPVE9xQUpwYTVHbWt3OFhCN20wdDdYM2x2NU5kUk8ySEtsYkpDMjRKSzBQUXdLZ29DQXBCcTNscG9hdEJVd291ekE?oc=5",
+      "totalScore": 17.25,
+      "breakdown": {
+        "finance": 2,
+        "platform": 4,
+        "humanCapital": 3,
+        "directRivalry": 5,
+        "coreBusiness": 3,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-07",
+      "company": "トレンダーズ",
+      "title": "【Databeat】Adjust連携広告レポート作成ツールリリースのお知らせ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSzFsRTRWUEtReEpxS2RpRnJnSk9kdWhNUUdReTF0Zm82bUFzaU5obXZ6YmtscndjTzE0MkttQUdRZ2dVZWc2WGZHZTlrS0hKSFZyTm94Q0Q1dDk3UFB5MzJDYkwzS18tMi1UTFMzcFRDRjVTbWZBNzcweTNnNnNMa1VB?oc=5",
+      "totalScore": 7.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 2
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-07",
+      "company": "株式会社Natee",
+      "title": "プレスリリース一覧｜プレスリリース・ニュースリリース配信のPR TIMES - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTGpQd2p5anhvaDdXWUFUOFdTQTdyd09iU1d4QURfd3FoZ1kzenVtOEx2Ui1EallHMzBDRTRCWTFXV2Jkd2VUc1J1bEhpWHBCc0tqb3FJdUE5RjdoNWhNQzN0NGV5bkNWeWdtZkx2YzJfVl9QWi04bnRqbFk2dm95VEd3?oc=5",
+      "totalScore": 7,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "業界トレンド",
+      "title": "中野物産「都こんぶ」2027年テレビCM出演者募集 - オーディションプラス",
+      "url": "https://audition.nerim.info/audition-202701/audition-2026120741.html",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "業界トレンド",
+      "title": "テリロジ ＨＤは反発、国際渡航費発生なしの海外<b>インフルエンサー起用</b>サービス提供 - みんかぶ",
+      "url": "https://s.minkabu.jp/news/4680230",
+      "totalScore": 12.75,
+      "breakdown": {
+        "finance": 2,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 3,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "業界トレンド",
+      "title": "海外在住の旅行系<b>インフルエンサー</b>を<b>起用</b>した訪日プロモーション開始へ - Dellows News",
+      "url": "https://news.dellows.jp/1562000/",
+      "totalScore": 11,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 3,
+        "benchmark": 2
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "業界トレンド",
+      "title": "7回の独自<b>調査</b>・延べ2,532名の回答を1冊に。「TaTap<b>調査</b>白書2026」を公開。知る入口がAI ...",
+      "url": "https://news.nicovideo.jp/watch/nw20099043?news_ref=top_newComments",
+      "totalScore": 10.25,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 3,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "業界トレンド",
+      "title": "総フォロワー242万人、クレカ・ポイ活・マイル特化の<b>インフルエンサー</b>事務所「タメテク合同 ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000185430.html",
+      "totalScore": 12.25,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 3,
+        "directRivalry": 2,
+        "coreBusiness": 3,
+        "benchmark": 2
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "脅威の兆候",
+      "title": "株式管理ソフトウェアマーケットリサーチ：調査方法＋業界分析＋売上規模 - アットプレス",
+      "url": "https://www.atpress.ne.jp/news/656827",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "脅威の兆候",
+      "title": "中古自動車の製品保証などを手掛けていたリバイス（株）（東京）が民事再生法申請（TSR速報）",
+      "url": "https://topics.smt.docomo.ne.jp/article/tsr_net/business/tsr_net-1203588",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "脅威の兆候",
+      "title": "米ブルーオリジン、百億ドル<b>調達</b> ベゾス氏創業以来初の外部<b>資金</b> - 福島民友新聞社",
+      "url": "https://www.minyu-net.com/newspack/detail/2026120801000443",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "脅威の兆候",
+      "title": "「答弁で隠すな」人気実業家（38）が政府からの“数百万円の広報スカウト“を暴露…内閣広報官は ...",
+      "url": "https://news.yahoo.co.jp/articles/775f9705f9f578fef0f35e63a01c0f7aceaf0198",
+      "totalScore": 12.75,
+      "breakdown": {
+        "finance": 3,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 3,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "脅威の兆候",
+      "title": "明石家さんまと新幹線で偶然隣席→お年玉もらった…<b>インフルエンサー</b>の感激報告にネット反響",
+      "url": "https://topics.smt.docomo.ne.jp/article/nikkangeinou/entertainment/f-et-tp0-261208-202612080000212",
+      "totalScore": 12.5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 4,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "脅威の兆候",
+      "title": "Quobly、シリコンベースの量子コンピュータの商用化加速に向け - 福島民友新聞社",
+      "url": "https://www.minyu-net.com/release/prwire/detail/202612081866",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-08",
+      "company": "脅威の兆候",
+      "title": "「見て・触れて・やってみる！」こどもたちのリアルな体験がいっぱい。親子で ... - 宮崎日日新聞",
+      "url": "https://www.the-miyanichi.co.jp/pressrelease/prtimes/1323794.html",
+      "totalScore": 5.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
     }
   ],
   "analyses": [
@@ -171617,6 +172245,173 @@
       "agenda": "当社の所属タレントやアイドルプロジェクトにおいて、音声AIやデジタルIPを活用した新規収益化モデルをどう組み込むべきか？",
       "summary": "声優・梶裕貴の音声AI事業化とAIキャラ共演",
       "axis": "タレント軸"
+    },
+    {
+      "id": 2781,
+      "date": "2026-12-14",
+      "company": "アソビシステム",
+      "title": "推し活AXプラットフォームを提供するアソビダス、コーポレートサイトをリニューアル 初期費用ゼロでの導入方法や事例を新たに公開 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04Smh4SVpmZWhEN0V6Ny01WnRiaDNNSkxhYzhiUm5PZHM3Y2ZYc21MZ0NFaFh3QzNJcTNQYUNlSkpLTmYtZy1QTjhEeTRyRmw4SzVjQlB6VU1QNkZsSmNKTUg3MFFtdlJvQkE?oc=5",
+      "totalScore": 14,
+      "tags": [
+        "#自社IP・グッズ",
+        "#新規マネタイズ事業",
+        "#ECコマース"
+      ],
+      "fact": "アソビシステム系の推し活AXプラットフォームを提供するアソビダスが、初期費用ゼロ導入等を掲げコーポレートサイトをリニューアルした。",
+      "intent": "推し活需要のマネタイズ競争が激化する中、IPホルダーやクライアントに対し、導入ハードルを下げたプラットフォーム提供で早期の囲い込みを図る狙いがある。",
+      "impact": "ファンのLTV最大化やIPグッズ展開を2026年注力領域に掲げるVAZにとっても、初期費用を抑えたプラットフォーム型の収益化モデルやファン基盤のシステム化はベンチマークすべきアプローチである。",
+      "agenda": "自社の所属タレントIPやグッズ販売において、初期費用ゼロ等で導入できる推し活プラットフォーム型モデルを対抗策として構築・導入すべきか？",
+      "summary": "アソビダス、推し活AX基盤の訴求強化へコーポレートサイト刷新",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2782,
+      "date": "2026-12-14",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ運営の美容特化型イノベーションファーム AMPULE：J-Beautyの海外展開を支援する「美容翻訳メソッド」提供開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9haFI1LU9MWGtiVnYxaXg0SzE4dmhIampGdUtmbzJMQ3hCUWlWT0lNejl6OGVTaVBqZzNUNUpFbDlfR3VRVkVEQS1mVWVCaXBjam43Sy1OWVllQ1RwS09KcHFOVUo0X1BkUGc?oc=5",
+      "totalScore": 14.5,
+      "tags": [
+        "#新規マネタイズ事業",
+        "#ECコマース",
+        "#ブランドアンバサダー"
+      ],
+      "fact": "トレンダーズが運営するAMPULEが、J-Beautyの海外展開を支援する「美容翻訳メソッド」の提供を開始した。",
+      "intent": "国内の美容・インフルエンサーマーケティング市場の競合激化に伴い、D2Cブランドや国内化粧品メーカーの新たな成長領域である越境EC・海外進出支援へドメインを拡張する狙いがある。",
+      "impact": "VAZの強みである「美容・コスメ領域との親和性」や注力する「美容UGC生成」のノウハウを、国内タイアップに留めずグローバル展開や越境EC支援へ横展開するためのベンチマークとなる動きである。",
+      "agenda": "当社の美容領域の強みを活かし、国内タイアップだけでなく越境ECや海外展開支援への参入余地はないか？",
+      "summary": "トレンダーズ、J-Beautyの海外展開支援メソッド提供",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2783,
+      "date": "2026-12-14",
+      "company": "株式会社Natee",
+      "title": "Natee、SGの新曲「雪より先に」のプロモーションを支援。鈴木鈴木とのコラボ企画も公開。 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9waHVuVkJ4TmZsM3B5cmUxbGMzaTZ5VkR6M0VUYUdxTjdPVE9xQUpwYTVHbWt3OFhCN20wdDdYM2x2NU5kUk8ySEtsYkpDMjRKSzBQUXdLZ29DQXBCcTNscG9hdEJVd291ekE?oc=5",
+      "totalScore": 17.25,
+      "tags": [
+        "#タイアップ案件",
+        "#プランニング・企画"
+      ],
+      "fact": "NateeがSGの新曲「雪より先に」のプロモーションを支援し、鈴木鈴木とのコラボ企画を公開した。",
+      "intent": "音楽アーティストの楽曲認知拡大において、TikTok等に強いインフルエンサーを起用したUGC誘発型プロモーションの需要が高まっているため。",
+      "impact": "VAZのアカウントDivが展開するタイアップ案件・プランニング領域における直接的な競合事例であり、音楽・アーティスト領域の案件獲得における企画力のベンチマークとなる。",
+      "agenda": "Nateeの音楽プロモーション案件において、VAZのZ世代へのリーチ力を活かした独自のプランニングで差別化を図るにはどうすべきか？",
+      "summary": "Nateeによるアーティスト新曲プロモーション支援",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2784,
+      "date": "2026-12-08",
+      "company": "業界トレンド",
+      "title": "テリロジ ＨＤは反発、国際渡航費発生なしの海外<b>インフルエンサー起用</b>サービス提供 - みんかぶ",
+      "url": "https://s.minkabu.jp/news/4680230",
+      "totalScore": 12.75,
+      "tags": [
+        "#新規マネタイズ事業",
+        "#タイアップ案件"
+      ],
+      "fact": "テリロジーHDが、国際渡航費の発生しない海外インフルエンサー起用サービスの提供を開始した。",
+      "intent": "グローバル展開やインバウンド需要の高まりに対し、企業がコストを抑えて海外プロモーションを行いたいというニーズが急増しているため。",
+      "impact": "インフルエンサー起用におけるコスト効率化のトレンドであり、VAZのマーケティング軸における新規マネタイズ事業やタイアップ提案においても、グローバル対応や低コスト化のスキーム構築への示唆となる。",
+      "agenda": "海外インフルエンサーを活用した低コストなプロモーション手法に対し、VAZのタイアップ提案でどのように対抗・応用すべきか？",
+      "summary": "国際渡航費不要の海外インフルエンサー起用サービス",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2785,
+      "date": "2026-12-08",
+      "company": "業界トレンド",
+      "title": "海外在住の旅行系<b>インフルエンサー</b>を<b>起用</b>した訪日プロモーション開始へ - Dellows News",
+      "url": "https://news.dellows.jp/1562000/",
+      "totalScore": 11,
+      "tags": [
+        "#タイアップ案件",
+        "#プランニング・企画",
+        "#広告主動向"
+      ],
+      "fact": "株式会社IGLOOOは、訪日予定のある海外在住の旅行系インフルエンサーを起用し、企業の商品やサービスを母国に紹介するプロモーションサービスを開始した。",
+      "intent": "インフルエンサーの来日コストを抑えつつ、ターゲットに直接刺さるリアルな体験型コンテンツの需要が高まっているため。",
+      "impact": "低コストで海外発信を狙う手法であり、当社のアカウントDivにおけるインバウンドプロモーション等の新規マネタイズ企画やタイアップ提案の参考になる。",
+      "agenda": "当社のインフルエンサーネットワークを活用したインバウンド・越境EC関連のタイアップ案件をどのように企画・実装すべきか？",
+      "summary": "海外インフルエンサーを活用した訪日プロモーション開始",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2786,
+      "date": "2026-12-08",
+      "company": "業界トレンド",
+      "title": "7回の独自<b>調査</b>・延べ2,532名の回答を1冊に。「TaTap<b>調査</b>白書2026」を公開。知る入口がAI ...",
+      "url": "https://news.nicovideo.jp/watch/nw20099043?news_ref=top_newComments",
+      "totalScore": 10.25,
+      "tags": [
+        "#市場規模・調査",
+        "#プランニング・企画"
+      ],
+      "fact": "7回の独自調査・延べ2,532名の回答をまとめた「TaTap調査白書2026」が公開された。",
+      "intent": "Z世代・若年層のトレンドや情報接触の変化が激しい中、マーケティングの意思決定をデータで裏付ける需要が高まっている。",
+      "impact": "VAZの強みであるZ世代へのリーチ力を可視化・訴求するためのデータ基盤として、マーケティング軸の提案力強化に活用できる。",
+      "agenda": "自社の美容・Z世代インフルエンサーのデータを活かした独自調査白書を発行し、営業の差別化を図るべきか？",
+      "summary": "Z世代動向の独自調査白書2026が公開",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2787,
+      "date": "2026-12-08",
+      "company": "業界トレンド",
+      "title": "総フォロワー242万人、クレカ・ポイ活・マイル特化の<b>インフルエンサー</b>事務所「タメテク合同 ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000185430.html",
+      "totalScore": 12.25,
+      "tags": [
+        "#新規マネタイズ事業",
+        "#ECコマース",
+        "#タレント発掘・育成"
+      ],
+      "fact": "クレカ・ポイ活・マイル特化のタメテク合同会社が、PRタイアップやアフィリエイトなど企業向け支援4メニューの提供を開始した。",
+      "intent": "単なるエンタメ・若年層向けから、高単価・生活直結型ジャンルに特化した専門特化型事務所によるBtoBマネタイズ強化の動き。",
+      "impact": "VAZの強みであるZ世代・美容領域とはセグメントが異なるが、特定ジャンル特化型IPによるアフィリエイトやEC連動の収益化モデルは、新規マネタイズ事業の参考になる。",
+      "agenda": "特化型インフルエンサーネットワークを活用した高単価アフィリエイト領域へVAZも参入すべきか？",
+      "summary": "クレカ・ポイ活特化型インフルエンサー事務所の企業支援開始",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2788,
+      "date": "2026-12-08",
+      "company": "脅威の兆候",
+      "title": "「答弁で隠すな」人気実業家（38）が政府からの“数百万円の広報スカウト“を暴露…内閣広報官は ...",
+      "url": "https://news.yahoo.co.jp/articles/775f9705f9f578fef0f35e63a01c0f7aceaf0198",
+      "totalScore": 12.75,
+      "tags": [
+        "#炎上・リスク",
+        "#広告主動向"
+      ],
+      "fact": "政府広報がインフルエンサーを起用したプロモーションをめぐり、起用基準や透明性を巡る議論と炎上が発生している。",
+      "intent": "若年層へのリーチを重視する政府や行政が、従来のメディアから影響力の高いインフルエンサーやYouTuberを起用する動きが加速している背景がある。",
+      "impact": "VAZの「広告っぽくないSNSコンテンツ制作」やタイアップ案件において、クライアントの属性や起用インフルエンサーの選定におけるレピュテーションリスク管理の重要性が再認識される事例である。",
+      "agenda": "政府・自治体などのパブリックセクター案件における炎上リスクを防ぐため、VAZとしての独自の起用・審査ガイドラインをどう再定義すべきか？",
+      "summary": "政府のインフルエンサー起用と拡散力の課題",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2789,
+      "date": "2026-12-08",
+      "company": "脅威の兆候",
+      "title": "明石家さんまと新幹線で偶然隣席→お年玉もらった…<b>インフルエンサー</b>の感激報告にネット反響",
+      "url": "https://topics.smt.docomo.ne.jp/article/nikkangeinou/entertainment/f-et-tp0-261208-202612080000212",
+      "totalScore": 12.5,
+      "tags": [
+        "#タレント発掘・育成",
+        "#コンテンツ制作",
+        "#ブランドアンバサダー"
+      ],
+      "fact": "メイクアップクリエイターのGYUTAEが新幹線で明石家さんまと偶然隣席になり、お年玉をもらったエピソードをXで報告し大反響となった。",
+      "intent": "トップインフルエンサーの日常的な偶発的エピソードが、マスメディアやSNSを巻き込んで爆発的なエンゲージメントを生む典型的なPR構造である。",
+      "impact": "美容領域やZ世代に強いGYUTAE級のタレント力は、VAZが注力する美容UGC生成やタイアップ案件において絶大なアピール力を持つ。個人の偶発的バズを自社IPやタイアップの信頼性向上にどう逆輸入するか設計が求められる。",
+      "agenda": "所属タレントの偶発的なPR機会や外部メディア露出を、自社のタイアップ案件や美容UGC事業の売上拡大にどう最大化させるか？",
+      "summary": "GYUTAEが明石家さんまとの偶発的遭遇と神対応を投稿",
+      "axis": "タレント軸"
     }
   ],
   "competitors": [
@@ -171651,8 +172446,8 @@
   ],
   "home": {
     "monthLabel": "2026年12月",
-    "thisMonthNewsCount": 600,
-    "thisMonthAnalysisCount": 135,
+    "thisMonthNewsCount": 635,
+    "thisMonthAnalysisCount": 144,
     "highlights": [
       {
         "id": 0,
@@ -171715,18 +172510,18 @@
     "ranking": [
       {
         "company": "業界トレンド",
-        "totalScore": 16756.5,
-        "count": 1135
+        "totalScore": 16802.75,
+        "count": 1139
       },
       {
         "company": "アソビシステム",
-        "totalScore": 10754.25,
-        "count": 647
+        "totalScore": 10768.25,
+        "count": 648
       },
       {
         "company": "トレンダーズ",
-        "totalScore": 2931.2200000000003,
-        "count": 203
+        "totalScore": 2945.7200000000003,
+        "count": 204
       },
       {
         "company": "株式会社ナハト",
@@ -171735,8 +172530,8 @@
       },
       {
         "company": "脅威の兆候",
-        "totalScore": 2789.25,
-        "count": 200
+        "totalScore": 2814.5,
+        "count": 202
       },
       {
         "company": "GROVE株式会社",
@@ -171755,22 +172550,22 @@
       },
       {
         "company": "株式会社Natee",
-        "totalScore": 1206.08,
-        "count": 76
+        "totalScore": 1223.33,
+        "count": 77
       }
     ],
     "topTags": [
       {
         "tag": "#新規マネタイズ事業",
-        "count": 1174
+        "count": 1178
       },
       {
         "tag": "#コンテンツ制作",
-        "count": 1074
+        "count": 1075
       },
       {
         "tag": "#自社IP・グッズ",
-        "count": 1046
+        "count": 1047
       },
       {
         "tag": "#アイドル・ファンビジネス",
@@ -171782,28 +172577,28 @@
       },
       {
         "tag": "#広告主動向",
-        "count": 579
+        "count": 581
       },
       {
         "tag": "#タレント発掘・育成",
-        "count": 505
+        "count": 507
       },
       {
         "tag": "#ECコマース",
-        "count": 495
+        "count": 498
       },
       {
         "tag": "#プランニング・企画",
-        "count": 395
+        "count": 398
       },
       {
         "tag": "#タイアップ案件",
-        "count": 307
+        "count": 310
       }
     ],
     "axisCounts": {
-      "タレント軸": 1047,
-      "マーケティング軸": 784,
+      "タレント軸": 1048,
+      "マーケティング軸": 792,
       "両方": 909,
       "業界全般": 40
     },
