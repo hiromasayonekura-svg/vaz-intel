@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T00:31:26.201Z",
-    "generatedAtJst": "2026-12-22 09:31:26",
-    "totalNews": 6946,
-    "totalAnalyses": 2889,
+    "generatedAt": "2026-12-23T00:31:25.867Z",
+    "generatedAtJst": "2026-12-23 09:31:25",
+    "totalNews": 7009,
+    "totalAnalyses": 2900,
     "totalCompetitors": 7
   },
   "news": [
@@ -53413,7 +53413,7 @@
       "company": "業界トレンド",
       "title": "灯白社、代表取締役・小木曽一輝が『Forbes JAPAN』別冊『WHERE THE IP | ニコニコニュース",
       "url": "https://news.nicovideo.jp/watch/nw20130963?news_ref=top_newComments",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -53501,7 +53501,7 @@
       "company": "業界トレンド",
       "title": "「昔よく見ていたのに…」日本からも追悼の声 29歳で突然この世を去った韓国の人気美容系 ...",
       "url": "https://article.auone.jp/601af6cc-80d5-43fc-9e2d-fa5663362ed5",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -53509,7 +53509,7 @@
       "company": "業界トレンド",
       "title": "「昔よく見ていたのに…」日本からも追悼の声 29歳で突然この世を去った韓国の人気美容系 ...",
       "url": "https://www.rbbtoday.com/article/2026/12/16/257444.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -53517,7 +53517,7 @@
       "company": "業界トレンド",
       "title": "IMK Lincia、BitStarと提携 育成プログラムの<b>クリエイター</b>が参加 - Dellows News",
       "url": "https://news.dellows.jp/1704029/",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -53597,7 +53597,7 @@
       "company": "脅威の兆候",
       "title": "IMK Lincia、BitStarと業務提携。BitStar Next・BitStar Boostのクリエイターが再生報酬型UGC ...",
       "url": "https://www.rbbtoday.com/release/prtimes2-today/20261216/1427295.html",
-      "status": "未処理"
+      "status": "エラー・要再試行"
     },
     {
       "id": "",
@@ -53605,7 +53605,7 @@
       "company": "脅威の兆候",
       "title": "ミラティブ、One Acreの全株式取得を決議 12月23日実行予定 - Dellows News",
       "url": "https://news.dellows.jp/1709418/",
-      "status": "未処理"
+      "status": "エラー・要再試行"
     },
     {
       "id": "",
@@ -53637,7 +53637,7 @@
       "company": "脅威の兆候",
       "title": "ライノフラックス、シリーズA 第1弾で29億円を<b>調達</b> - PR TIMES｜RBB TODAY",
       "url": "https://www.rbbtoday.com/release/prtimes2-today/20261216/1427487.html",
-      "status": "未処理"
+      "status": "処理済"
     },
     {
       "id": "",
@@ -55573,6 +55573,510 @@
       "company": "脅威の兆候",
       "title": "ぱんちゃん璃奈「10億でも出ません」暴露連発でフォロワー1万人増のワケ（2/2ページ） - zakⅡ",
       "url": "https://www.zakzak.co.jp/article/20261220-MW3FX6VIXFAGZOQQHEOJJCXYOE/2/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2018-06-19",
+      "company": "GROVE株式会社",
+      "title": "Vstar JapanとGROVE、動画クリエイターの中国進出支援で業務提携 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tcGU3a3JNMlpKcmIxVFdDNi1XZ1pTMkR5bUMwZ3RXaTAzSkYzMkc2NTB5TEd5S09hOWoxd3otNFBTQjM1NnFXcFhTZ1M2SE9DM0NLMXA5MHBySG9KNjdUOHBtVjdOTG92eWc?oc=5",
+      "status": "エラー・要再試行"
+    },
+    {
+      "id": "",
+      "date": "2020-10-08",
+      "company": "GROVE株式会社",
+      "title": "個性派ファッションインスタグラマーkinoko アパレルブランド「Omat Unelma」を立ち上げ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tNjQxVU1WamszUEd2cm5jRlA3NU5kWmhIRllHRFdIM0dUTS02T1l1NzFuRUtQS1dEQm5JcGg3YUVfejlKZXFVRGs5b1pMaTJIZ2NvTGg4ZmFhdDZpUTdMQ3BaUVVlNTY3SXc?oc=5",
+      "status": "エラー・要再試行"
+    },
+    {
+      "id": "",
+      "date": "2025-10-04",
+      "company": "アソビシステム",
+      "title": "fav me、キュートな“猫系ツンデレ女子”になりきった「すきなんかじゃ...にゃい！」Music Videoを公開 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ya3dvOGF0QWJqXzdjODMwSnFteFlBdXM1WndDWlB3RjB6QlFOQlplTUJxTEhNRzdYWDdnSHdqZE1xendkeVh2aThyc1QyNWt1X3ZWTHpQc2Z3Sm94S0VOMVBLeUNFRjBDd2c?oc=5",
+      "status": "エラー・要再試行"
+    },
+    {
+      "id": "",
+      "date": "2025-10-17",
+      "company": "アソビシステム",
+      "title": "原宿カルチャーが息づく “もうひとつの東京” がニューヨークに。「SUSHIDELIC」がカフェ＆アートスペース「TOKIODELIC」としてリニューアルオープン | アソビシステム株式会社のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85SF9wRGZmcXBPUUVaWEhRWWc4c3FYbVlydWlVa29HN003Nmo4NnVaaDVtZ3dJRzQ0N1FUdDZZeWNyaE9wM2hFWnV5cEdQOXNvQVB0QjllcUdmdGVyT1JtMnZXTVp6Q2JjN3c?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2023-02-01",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ、Twitter広告認定パートナープログラムにおいて「Blue Partner」に認定 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DbGNBcFpIdHY1eHpCczdMRVJKOWZLNDJ1RVl3RGNHLWF0RDdHTEdFbDhVOVdzcE1XdnhXS0FHbERjSlNpa01lRTREQmtYWlZEM0pZQ0dtLTktZlFSdkdyS2I5aF9NMzIyQy0tUWRR?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2025-12-09",
+      "company": "トレンダーズ",
+      "title": "【東京グレートベアーズ】ホームゲームにて「ｍｓｈ presents ラブ・ライナーDAY」開催！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMbnByWDBVR01VcUpvc0tSc1FPSlZ6VS0xVlF1RWV4dW5qby04RDBDZmRiVnNjUXF3Qk5qV1JWbzNTY0RZMHh1bjZVZHVEV0xvTmFwZjRjRllWc1RNSnU3bmdJUjZQc29MTlE?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2020-10-14",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ、共創型インキュベーションプラットフォーム「TREND STUDIO」を設立 トレンド分析やSNS分析のノウハウを活用しメーカーの商品企画・開発を支援 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UNkg0VGs1NjRRV1dSR1o1d1NTeTA2UWZHbGtXQ0Z3YXI0ZDJwVGlXT3JVM29BLVdLLTZ6bHdMMTR2SE16SXZJWmkyZ19zVmtRYTEySnNvemVVV2ptWF9KNXlBQUdhcFI5YWc?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2024-11-18",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ、食メディア「おうちごはん」をABCスタイル社に事業譲渡 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jLWl3ZGYyd0FqZ0tBMTVyTWs5S1VBaDVzWFhIbjFRRHE2YmYtenB6NTQ5WWFXRzZwV0ZOUFZjVmpab0xCT3NjY05lUUxqemhGeE16VEhvQXloYmVaNkZ4UzdUd0lza0tSWVE?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "Macbee Planet",
+      "title": "マクビープラネットグループのAIVIAが未来予測を楽しめるポイ活アプリ「PIQON」の正式版をリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PeFU0b0VfV3U2MmJTeFY5b3hoajczS0lWVlBEcTFBSlB2cTRWT2tPdHJoNExOZ1ZMYXZmeFpwT2JCaDVtWTZFS2ZRNEU0SUhUZTUwSkNKNmFhUHpzRnBDYXd0cWFZbTVRWVE?oc=5",
+      "status": "エラー・要再試行"
+    },
+    {
+      "id": "",
+      "date": "2026-04-02",
+      "company": "Macbee Planet",
+      "title": "All Ads、2026年度の新卒入社式を開催 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wVkk1MGRSdmhyXzBBX242c0cxZG5CSlM1N0VvUU13aF8xZ0VIOUNjQ0Y0Z01MMWx6Ykc3bzFfLWZHNmRrb0c0cEFrZW15a3BHc2xqdU9oNXgzVkFhTWljWnVkU3BJU0xmRkE?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2022-03-01",
+      "company": "Macbee Planet",
+      "title": "Macbee Planetが事業にコミットするシェアオフィスを展開するNUWORKSと業務提携を開始し他業種への展開を加速 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tX3otNERLYWFfM0I1TDg1TE5aSTBUc1J0aU5mcmFWb09vWTJPUXVNRlZYaHRUZHdQRUVuSk92UXNHR0JVcFVRNmpkNS1ybUR3bWhOaVlKMy1QMlhPTkt5Qjc3ZEpxTngyNmc?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2021-08-02",
+      "company": "株式会社Natee",
+      "title": "個人の可能性を信じる、クリエイターエコノミーカンパニーNateeの公式サイトをリニューアル！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05VXgwVjU5RHJseDBaRFJ3QzJvVVRiVDMwNEZhTFdLTGoyTFMxaWZvTXlHMWJTLTFoVENQYUdvWmQ2QkRrd3RLRURNUUh2N1dkeEFGbXZ5aHE5OWpUa2JybjN5UlBkOHlpX2c?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2021-05-06",
+      "company": "TORIHADA",
+      "title": "初回放送内容確定、Podcast「伊吹とよへ ラジオみかん」本日5月6日（木）18時スタート。 波乱万丈の初回収録はスタジオへ向かう道中から！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ybjViSG9RbkhLU0lZa0lMX2tRdU9FTHZ3V3BrRnlmZ1B0QlNnR2Z0RUpGTXhUbEMxNDRXdTFMOEhCMXRYSndVWV90WlExUjYyem1SWkt5MDhMQXBUX3h5QVJXaklyOFNzZnc?oc=5",
+      "status": "エラー・要再試行"
+    },
+    {
+      "id": "",
+      "date": "2024-10-28",
+      "company": "TORIHADA",
+      "title": "「オムライス兄さん」プロデュース「ドヤ顔たまご」が10/28オンライン販売開始！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oSlFUOWREV3VwUmZxVG9teGJ2d1UwQ1lVa2NRMGZNNV9iRW5NMHRNZWtPbVA5Q01hRWgydl9raVNsWFVWMUtHUXBFTmRxYWU3SzNpR0l4Mnp3SzRmcGNsYVFHQzRrTkg2Tmc?oc=5",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "GROVE株式会社",
+      "title": "牛カツ業態を海外展開、12月17日に3店舗オープン | Dellows News（デロウズニュース）",
+      "url": "https://news.dellows.jp/1768185/",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "アソビシステム",
+      "title": "log you、16thデジタルシングル「ぜんぶ好き！」を配信 | Dellows News（デロウズニュース）",
+      "url": "https://news.dellows.jp/1770297/",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "トレンダーズ",
+      "title": "<b>トレンダーズ</b>(株)配当 | 6069.T 配当履歴と利回り - BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/quote/6069.T/dividend",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "Macbee Planet",
+      "title": "【セミナー聴講メモ】<b>Macbee Planet</b>（7095）新経営体制で目指す再成長。 | 三井智映子 ...",
+      "url": "https://ameblo.jp/mitsui-chieko/entry-12988154204.html",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "Macbee Planet",
+      "title": "[<b>Macbee Planet</b> 7095] 融資・カード、対面診療などが増収を牽引。事業見通しは改善も、業績予想 ...",
+      "url": "https://irtv.jp/channel/25377",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "Macbee Planet",
+      "title": "20時から今年最後の生配信。 | 三井智映子オフィシャルブログ「ちえこのなかみ」 powered by ...",
+      "url": "https://ameblo.jp/mitsui-chieko/entry-12988088289.html",
+      "status": "エラー・要再試行"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "Macbee Planet",
+      "title": "【営業債権及びその他の債権の推移／第3四半期】<b>Macbee Planet</b>（<b>マクビープラネット</b>）(7095)",
+      "url": "https://www.kabutore.biz/zaimubunseki/zaimu.html?zaimukeyword=%E5%96%B6%E6%A5%AD%E5%82%B5%E6%A8%A9%E5%8F%8A%E3%81%B3%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E5%82%B5%E6%A8%A9imgno7&code=7095&kessan=thirdquarter&zaimusyorui=taisyaku",
+      "status": "処理済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "1割超が購入・契約などを経験｜ChatGPT広告に関するユーザー調査 2026年11月：時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?k=000000429.000068228&g=prt",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "誰が貧乏くじを引くのか？ 2027年広告<b>市場</b>を揺らす予算先送りと価格調整 | DIGIDAY［日本版］",
+      "url": "https://digiday.jp/agencies/media-buying-briefing-q4-ad-activity-is-ending-on-a-soft-note-which-doesnt-bode-well-for-2027/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "ママ・主婦向け<b>インフルエンサー</b>PR「ママポスト」を提供開始、Instagram 5メディア合計150万 ...",
+      "url": "https://www.jiji.com/jc/article?k=000000001.000190276&g=prt",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "AIと購買行動の変化から考えるEC<b>マーケティング</b>の新潮流。「いつも．EC戦略カンファレンス2027",
+      "url": "https://news.nicovideo.jp/watch/nw20160541?news_ref=watch_20_nw19787745",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "個人クリエイターによる経済活動（クリエイターエコノミー）に関する調査を実施（2026年）",
+      "url": "https://www.yano.co.jp/press-release/show/press_id/4239",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "慶大に健全な情報空間づくりめざす産学の新組織 朝日新聞社など参加",
+      "url": "https://www.asahi.com/articles/ASVDP3QRTVDPULFA01GM.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "業界トレンド",
+      "title": "フォーブス ジャパン、IP<b>エコノミー</b>の未来を形作る影響力ある100人にサウジのCEOを選出",
+      "url": "https://www.arabnews.jp/arts-culture/%E3%83%95%E3%82%A9%E3%83%BC%E3%83%96%E3%82%B9-%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3ip%E3%82%A8%E3%82%B3%E3%83%8E%E3%83%9F%E3%83%BC%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E5%BD%A2%E4%BD%9C%E3%82%8B%E5%BD%B1%E9%9F%BF%E5%8A%9B%E3%81%82%E3%82%8B100%E4%BA%BA%E3%81%AB%E3%82%B5%E3%82%A6%E3%82%B8%E3%81%AEceo%E3%82%92%E9%81%B8%E5%87%BA-3002002",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "業界トレンド",
+      "title": "慶大に健全な情報空間づくりめざす産学の新組織 朝日新聞社など参加",
+      "url": "https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVDP3QRTVDPULFA01GM",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "業界トレンド",
+      "title": "大画面デジタルガチャ「PLAY <b>ECONOMY</b>」を、<b>日本</b>文化共育技術研究会の文化継承プロジェクト ...",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000014_000139924/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "業界トレンド",
+      "title": "セルシス、全世界の<b>クリエイター</b>に向けたコミック・マンガコンテスト「第9回 Global Comic ...",
+      "url": "https://ascii.jp/elem/000/004/462/4462793/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "盛景太匆匆 《马應露×李雪丹》",
+      "url": "https://ameblo.jp/lunamyu/entry-12988190222.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "nowhere film、中野優作氏率いるBUDDICAの縦型<b>ショートドラマ</b>制作とSNS運用を担当",
+      "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-22-148541-15/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "大東まみ、EP『交差点』全6曲が<b>縦型ドラマ</b>化！配信開始【コメントあり】 - Ameba News",
+      "url": "https://news.ameba.jp/entry/20261222-42268720/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "nowhere film、中野優作氏率いるBUDDICAの縦型<b>ショートドラマ</b>制作とSNS運用を担当",
+      "url": "https://www.jiji.com/jc/article?k=000000015.000148541&g=prt",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "縦型<b>ショートドラマ</b>アプリ「FANY :D」にて新作4作品を12月22日（火）より順次配信開始",
+      "url": "https://entamerush.jp/731156/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "シャトルロックジャパン、「SNS<b>広告</b>運用代行サービス」を提供開始。主要SNSからChatGPT<b>広告</b> ...",
+      "url": "https://www.jiji.com/jc/article?k=000000268.000017404&g=prt",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "SNSで知り合った”<b>日本</b>人女性”が”副業”を紹介 50代男性が現金約292万円だまし取られる 秋田",
+      "url": "https://news.ntv.co.jp/n/abs/category/society/abdef6cd5659e1445d91c7cefd618fba18",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "<b>ＴｉｋＴｏｋ</b>→ＬＩＮＥでやりとり 秋田市の５０代男性、２９２万円の詐欺被害",
+      "url": "https://www.sakigake.jp/news/article/20261222AK0009/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "2026年PR動画再生数、YouTube首位はAmazon／インスタではP&amp;G【BitStar調査】",
+      "url": "https://markezine.jp/news/detail/78380",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "業界トレンド",
+      "title": "Laka創業者イ・ミンミ×美容<b>クリエイター</b>・ミンスコの新メイクブランド「NUNFLASH」2027年 ...",
+      "url": "https://news.nicovideo.jp/watch/nw20159009?news_ref=watch_20_nw20048911",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "業界トレンド",
+      "title": "Laka創業者イ・ミンミ×美容<b>クリエイター</b>・ミンスコの新メイクブランド「NUNFLASH」2027年 ...",
+      "url": "https://be-story.jp/prtimes/305386/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "業界トレンド",
+      "title": "VTuber樋凪理世、所属予定の<b>事務所</b>が（またも）デビュー前に解散 1年ぶり3度目 - KAI-YOU",
+      "url": "https://kai-you.net/article/97501",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "業界トレンド",
+      "title": "2度の<b>事務所</b>解散を経ても活動してきたVTuberに、訪れた転機と悲劇 - KAI-YOU（カイユウ）",
+      "url": "https://kai-you.net/article/97501/images/1",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "業界トレンド",
+      "title": "新メイクアップブランドNUNFLASH、2027年上半期のローンチ目指す - Dellows News",
+      "url": "https://news.dellows.jp/1771953/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "AI検索の対策を何から始めるべきか？ 代理店が頼るクリエイターと小売の<b>活用</b>法",
+      "url": "https://digiday.jp/brands/agencies-race-to-stay-ahead-of-demand-for-ai-visibility-creator-marketing-fixes/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "ミドルシニア層はAI広告に意外と寛容 AIと気づいて見るのをやめた人は2割、10～30代は4割",
+      "url": "https://www.jiji.com/jc/article?k=000000059.000100857&g=prt",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "SNSに強い総合<b>マーケティング</b>会社TaTap、公式YouTubeチャンネルの登録者数が3万人を突破 ...",
+      "url": "https://news.nicovideo.jp/watch/nw20160470?from=a_news_5595807",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "業界トレンド",
+      "title": "2027年に注力したい施策、「AIO・LLMO対策」が1位に PRIZMA<b>調査</b> - ECのミカタ",
+      "url": "https://ecnomikata.com/ecnews/marketing/53140/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "脅威の兆候",
+      "title": "ママ・主婦向け<b>インフルエンサー</b>PR「ママポスト」を提供開始、Instagram 5メディア合計150万 ...",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000001_000190276/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "脅威の兆候",
+      "title": "ジャパンブランディングが系統用蓄電池の融資事例をオンライン解説 - とれまがニュース",
+      "url": "https://news.toremaga.com/economy/finance/4420038.html",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "脅威の兆候",
+      "title": "ベンチャーサポート税理士法人とスタートアップ税理士法人、12月19日付で経営統合へ",
+      "url": "https://news.livedoor.com/pr_article/detail/33112669/?from_page=internal",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "脅威の兆候",
+      "title": "クエスト Research Memo（2）：幅広い顧客基盤を持つ<b>独立</b>系 ITサービス企業 - みんかぶ",
+      "url": "https://s.minkabu.jp/news/4689920",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "脅威の兆候",
+      "title": "55kgの減量でガリガリに…韓国<b>インフルエンサー</b>、身体に残った“激ヤセの痕跡”を除去へ ...",
+      "url": "https://news.livedoor.com/topics/detail/33123006/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "脅威の兆候",
+      "title": "デザイナー歴20年、<b>インフルエンサー</b>のサムネイルやLPを手がけるプロが「AIは敵ではなく武器 ...",
+      "url": "https://news.livedoor.com/article/detail/33121615/?from_page=internal",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "脅威の兆候",
+      "title": "26歳日本人が「均衡を破った」 <b>移籍</b>後公式戦初ゴールで“泥沼回避”…現地注目「辛くも切り抜けた」",
+      "url": "https://www.excite.co.jp/news/article/football_zone_1507899799365386994/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "脅威の兆候",
+      "title": "ティアフォー(593A) <b>独立</b>役員届出書 - みんかぶ",
+      "url": "https://minkabu.jp/news/4689389",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "脅威の兆候",
+      "title": "JARO、2月に広告法務セミナー <b>景表法</b>「管理上の措置」の実務を解説 - ウェルネスデイリーニュース",
+      "url": "https://wellness-news.co.jp/posts/261221-6/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-22",
+      "company": "脅威の兆候",
+      "title": "フォロワー数650万人超の<b>インフルエンサー</b>、母と叔母“顔出し”にネット衝撃「若い」「不老不死な ...",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/encount/entertainment/encount-1120979",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "脅威の兆候",
+      "title": "河合郁人の<b>契約</b>解除で盛岡市が大使休止 武蔵村山市も協議へ（写真・画像 1/1） - zakⅡ",
+      "url": "https://www.zakzak.co.jp/article/20261221-Y4VS4MYEPNCGNIYXAJKWBETDJU/photo/FG4W5XBLOFNDXKZQ4VNJFQ53XA/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "脅威の兆候",
+      "title": "河合郁人の<b>契約</b>解除で盛岡市が大使休止 武蔵村山市も協議へ - zakⅡ",
+      "url": "https://www.zakzak.co.jp/article/20261221-Y4VS4MYEPNCGNIYXAJKWBETDJU/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "脅威の兆候",
+      "title": "河合郁人クビの事務所に、志らく苦言「責任取らせることと人生見捨てるは別」 - zakⅡ",
+      "url": "https://www.zakzak.co.jp/article/20261220-VHIGTZ3TPRFLXIQ2TITCLWBB4E/",
+      "status": "未処理"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "脅威の兆候",
+      "title": "【ＭＬＢ】スキーンズが恋人ダンとＮＨＬ観戦…選手会執行小委員会メンバーとして〝視察〟の ...",
+      "url": "https://article.auone.jp/6abd64db-d806-464e-a9fc-692b6804a7ab",
       "status": "未処理"
     }
   ],
@@ -125548,6 +126052,346 @@
         "benchmark": 1
       },
       "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2020-10-14",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ、共創型インキュベーションプラットフォーム「TREND STUDIO」を設立 トレンド分析やSNS分析のノウハウを活用しメーカーの商品企画・開発を支援 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UNkg0VGs1NjRRV1dSR1o1d1NTeTA2UWZHbGtXQ0Z3YXI0ZDJwVGlXT3JVM29BLVdLLTZ6bHdMMTR2SE16SXZJWmkyZ19zVmtRYTEySnNvemVVV2ptWF9KNXlBQUdhcFI5YWc?oc=5",
+      "totalScore": 15.75,
+      "breakdown": {
+        "finance": 2,
+        "platform": 3,
+        "humanCapital": 1,
+        "directRivalry": 4,
+        "coreBusiness": 4,
+        "benchmark": 5
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2023-02-01",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ、Twitter広告認定パートナープログラムにおいて「Blue Partner」に認定 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DbGNBcFpIdHY1eHpCczdMRVJKOWZLNDJ1RVl3RGNHLWF0RDdHTEdFbDhVOVdzcE1XdnhXS0FHbERjSlNpa01lRTREQmtYWlZEM0pZQ0dtLTktZlFSdkdyS2I5aF9NMzIyQy0tUWRR?oc=5",
+      "totalScore": 13.75,
+      "breakdown": {
+        "finance": 2,
+        "platform": 4,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 3,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2022-03-01",
+      "company": "Macbee Planet",
+      "title": "Macbee Planetが事業にコミットするシェアオフィスを展開するNUWORKSと業務提携を開始し他業種への展開を加速 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tX3otNERLYWFfM0I1TDg1TE5aSTBUc1J0aU5mcmFWb09vWTJPUXVNRlZYaHRUZHdQRUVuSk92UXNHR0JVcFVRNmpkNS1ybUR3bWhOaVlKMy1QMlhPTkt5Qjc3ZEpxTngyNmc?oc=5",
+      "totalScore": 8.75,
+      "breakdown": {
+        "finance": 3,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 3
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2025-12-09",
+      "company": "トレンダーズ",
+      "title": "【東京グレートベアーズ】ホームゲームにて「ｍｓｈ presents ラブ・ライナーDAY」開催！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMbnByWDBVR01VcUpvc0tSc1FPSlZ6VS0xVlF1RWV4dW5qby04RDBDZmRiVnNjUXF3Qk5qV1JWbzNTY0RZMHh1bjZVZHVEV0xvTmFwZjRjRllWc1RNSnU3bmdJUjZQc29MTlE?oc=5",
+      "totalScore": 16,
+      "breakdown": {
+        "finance": 2,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 4,
+        "coreBusiness": 5,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-04-02",
+      "company": "Macbee Planet",
+      "title": "All Ads、2026年度の新卒入社式を開催 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wVkk1MGRSdmhyXzBBX242c0cxZG5CSlM1N0VvUU13aF8xZ0VIOUNjQ0Y0Z01MMWx6Ykc3bzFfLWZHNmRrb0c0cEFrZW15a3BHc2xqdU9oNXgzVkFhTWljWnVkU3BJU0xmRkE?oc=5",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2024-10-28",
+      "company": "TORIHADA",
+      "title": "「オムライス兄さん」プロデュース「ドヤ顔たまご」が10/28オンライン販売開始！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oSlFUOWREV3VwUmZxVG9teGJ2d1UwQ1lVa2NRMGZNNV9iRW5NMHRNZWtPbVA5Q01hRWgydl9raVNsWFVWMUtHUXBFTmRxYWU3SzNpR0l4Mnp3SzRmcGNsYVFHQzRrTkg2Tmc?oc=5",
+      "totalScore": 19.75,
+      "breakdown": {
+        "finance": 2,
+        "platform": 4,
+        "humanCapital": 4,
+        "directRivalry": 5,
+        "coreBusiness": 4,
+        "benchmark": 5
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2024-11-18",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ、食メディア「おうちごはん」をABCスタイル社に事業譲渡 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jLWl3ZGYyd0FqZ0tBMTVyTWs5S1VBaDVzWFhIbjFRRHE2YmYtenB6NTQ5WWFXRzZwV0ZOUFZjVmpab0xCT3NjY05lUUxqemhGeE16VEhvQXloYmVaNkZ4UzdUd0lza0tSWVE?oc=5",
+      "totalScore": 8,
+      "breakdown": {
+        "finance": 3,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 3
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "GROVE株式会社",
+      "title": "牛カツ業態を海外展開、12月17日に3店舗オープン | Dellows News（デロウズニュース）",
+      "url": "https://news.dellows.jp/1768185/",
+      "totalScore": 5,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "アソビシステム",
+      "title": "log you、16thデジタルシングル「ぜんぶ好き！」を配信 | Dellows News（デロウズニュース）",
+      "url": "https://news.dellows.jp/1770297/",
+      "totalScore": 14.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 3,
+        "directRivalry": 2,
+        "coreBusiness": 5,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "トレンダーズ",
+      "title": "<b>トレンダーズ</b>(株)配当 | 6069.T 配当履歴と利回り - BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/quote/6069.T/dividend",
+      "totalScore": 7,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "Macbee Planet",
+      "title": "【セミナー聴講メモ】<b>Macbee Planet</b>（7095）新経営体制で目指す再成長。 | 三井智映子 ...",
+      "url": "https://ameblo.jp/mitsui-chieko/entry-12988154204.html",
+      "totalScore": 13.25,
+      "breakdown": {
+        "finance": 4,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 4,
+        "coreBusiness": 2,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "Macbee Planet",
+      "title": "[<b>Macbee Planet</b> 7095] 融資・カード、対面診療などが増収を牽引。事業見通しは改善も、業績予想 ...",
+      "url": "https://irtv.jp/channel/25377",
+      "totalScore": 11.25,
+      "breakdown": {
+        "finance": 4,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 2,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-21",
+      "company": "Macbee Planet",
+      "title": "【営業債権及びその他の債権の推移／第3四半期】<b>Macbee Planet</b>（<b>マクビープラネット</b>）(7095)",
+      "url": "https://www.kabutore.biz/zaimubunseki/zaimu.html?zaimukeyword=%E5%96%B6%E6%A5%AD%E5%82%B5%E6%A8%A9%E5%8F%8A%E3%81%B3%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E5%82%B5%E6%A8%A9imgno7&code=7095&kessan=thirdquarter&zaimusyorui=taisyaku",
+      "totalScore": 8.5,
+      "breakdown": {
+        "finance": 4,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 2
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2021-08-02",
+      "company": "株式会社Natee",
+      "title": "個人の可能性を信じる、クリエイターエコノミーカンパニーNateeの公式サイトをリニューアル！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05VXgwVjU5RHJseDBaRFJ3QzJvVVRiVDMwNEZhTFdLTGoyTFMxaWZvTXlHMWJTLTFoVENQYUdvWmQ2QkRrd3RLRURNUUh2N1dkeEFGbXZ5aHE5OWpUa2JybjN5UlBkOHlpX2c?oc=5",
+      "totalScore": 10.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 4,
+        "coreBusiness": 2,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2025-10-17",
+      "company": "アソビシステム",
+      "title": "原宿カルチャーが息づく “もうひとつの東京” がニューヨークに。「SUSHIDELIC」がカフェ＆アートスペース「TOKIODELIC」としてリニューアルオープン | アソビシステム株式会社のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85SF9wRGZmcXBPUUVaWEhRWWc4c3FYbVlydWlVa29HN003Nmo4NnVaaDVtZ3dJRzQ0N1FUdDZZeWNyaE9wM2hFWnV5cEdQOXNvQVB0QjllcUdmdGVyT1JtMnZXTVp6Q2JjN3c?oc=5",
+      "totalScore": 10.5,
+      "breakdown": {
+        "finance": 2,
+        "platform": 2,
+        "humanCapital": 1,
+        "directRivalry": 3,
+        "coreBusiness": 2,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-16",
+      "company": "業界トレンド",
+      "title": "灯白社、代表取締役・小木曽一輝が『Forbes JAPAN』別冊『WHERE THE IP | ニコニコニュース",
+      "url": "https://news.nicovideo.jp/watch/nw20130963?news_ref=top_newComments",
+      "totalScore": 7.75,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 3,
+        "directRivalry": 2,
+        "coreBusiness": 1,
+        "benchmark": 2
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-16",
+      "company": "業界トレンド",
+      "title": "「昔よく見ていたのに…」日本からも追悼の声 29歳で突然この世を去った韓国の人気美容系 ...",
+      "url": "https://article.auone.jp/601af6cc-80d5-43fc-9e2d-fa5663362ed5",
+      "totalScore": 8.25,
+      "breakdown": {
+        "finance": 1,
+        "platform": 1,
+        "humanCapital": 2,
+        "directRivalry": 2,
+        "coreBusiness": 2,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
+    },
+    {
+      "id": "",
+      "date": "2026-12-16",
+      "company": "業界トレンド",
+      "title": "「昔よく見ていたのに…」日本からも追悼の声 29歳で突然この世を去った韓国の人気美容系 ...",
+      "url": "https://www.rbbtoday.com/article/2026/12/16/257444.html",
+      "totalScore": 14,
+      "breakdown": {
+        "finance": 1,
+        "platform": 3,
+        "humanCapital": 3,
+        "directRivalry": 2,
+        "coreBusiness": 4,
+        "benchmark": 3
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-16",
+      "company": "業界トレンド",
+      "title": "IMK Lincia、BitStarと提携 育成プログラムの<b>クリエイター</b>が参加 - Dellows News",
+      "url": "https://news.dellows.jp/1704029/",
+      "totalScore": 18.25,
+      "breakdown": {
+        "finance": 2,
+        "platform": 5,
+        "humanCapital": 4,
+        "directRivalry": 3,
+        "coreBusiness": 4,
+        "benchmark": 4
+      },
+      "status": "分析済"
+    },
+    {
+      "id": "",
+      "date": "2026-12-16",
+      "company": "脅威の兆候",
+      "title": "ライノフラックス、シリーズA 第1弾で29億円を<b>調達</b> - PR TIMES｜RBB TODAY",
+      "url": "https://www.rbbtoday.com/release/prtimes2-today/20261216/1427487.html",
+      "totalScore": 8,
+      "breakdown": {
+        "finance": 5,
+        "platform": 1,
+        "humanCapital": 1,
+        "directRivalry": 1,
+        "coreBusiness": 1,
+        "benchmark": 1
+      },
+      "status": "スコア低のため対象外"
     }
   ],
   "analyses": [
@@ -179971,6 +180815,209 @@
       "agenda": "自社アイドルプロジェクトにおいて解散や契約終了時のリスクヘッジとセカンドキャリア支援の規定はどう整備されているか？",
       "summary": "解散したアイドルグループのメンバー全員が事務所退所",
       "axis": "タレント軸"
+    },
+    {
+      "id": 2889,
+      "date": "2020-10-14",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ、共創型インキュベーションプラットフォーム「TREND STUDIO」を設立 トレンド分析やSNS分析のノウハウを活用しメーカーの商品企画・開発を支援 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UNkg0VGs1NjRRV1dSR1o1d1NTeTA2UWZHbGtXQ0Z3YXI0ZDJwVGlXT3JVM29BLVdLLTZ6bHdMMTR2SE16SXZJWmkyZ19zVmtRYTEySnNvemVVV2ptWF9KNXlBQUdhcFI5YWc?oc=5",
+      "totalScore": 15.75,
+      "tags": [
+        "#プランニング・企画",
+        "#新規マネタイズ事業",
+        "#ECコマース"
+      ],
+      "fact": "トレンダーズがメーカーの商品企画・開発を支援する共創型インキュベーションプラットフォーム「TREND STUDIO」を設立した。",
+      "intent": "単なるPR案件の受注から、クライアントの川上である商品開発・ブランド共創へと入り込むことで、高単価かつ長期的なLTVを確保する狙いがある。",
+      "impact": "VAZが注力する美容UGC生成やマーケティング軸の新規マネタイズに直結する動きであり、インフルエンサーの知見を元にした上流工程への食い込みはVAZのプランニングチームもベンチマークすべきモデルである。",
+      "agenda": "インフルエンサーのSNSデータを活用した商品開発支援において、VAZはどのように独自の強みを発揮してメーカーの上流工程に食い込むべきか？",
+      "summary": "トレンダーズが共創型プラットフォーム「TREND STUDIO」設立",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2890,
+      "date": "2023-02-01",
+      "company": "トレンダーズ",
+      "title": "トレンダーズ、Twitter広告認定パートナープログラムにおいて「Blue Partner」に認定 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DbGNBcFpIdHY1eHpCczdMRVJKOWZLNDJ1RVl3RGNHLWF0RDdHTEdFbDhVOVdzcE1XdnhXS0FHbERjSlNpa01lRTREQmtYWlZEM0pZQ0dtLTktZlFSdkdyS2I5aF9NMzIyQy0tUWRR?oc=5",
+      "totalScore": 13.75,
+      "tags": [
+        "#プランニング・企画",
+        "#新規マネタイズ事業",
+        "#プラットフォーム動向"
+      ],
+      "fact": "トレンダーズがTwitter広告認定パートナープログラムの「Blue Partner」に認定された。",
+      "intent": "プラットフォーム側の公式認定を取得することで、企業のSNSマーケティング予算獲得における信頼性と提案力を強化する狙いがある。",
+      "impact": "SNS広告の公式認定による案件獲得力強化はアカウントDivの競合脅威。美容UGC生成やタイアップ提案において、VAZも媒体公式パートナー等の権威性確保が急務となる。",
+      "agenda": "プラットフォームの公式認定獲得による案件獲得力強化に対し、VAZのアカウントDivはどのような差別化戦略をとるべきか？",
+      "summary": "トレンダーズ、Twitter広告のBlue Partnerに認定",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2891,
+      "date": "2025-12-09",
+      "company": "トレンダーズ",
+      "title": "【東京グレートベアーズ】ホームゲームにて「ｍｓｈ presents ラブ・ライナーDAY」開催！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMbnByWDBVR01VcUpvc0tSc1FPSlZ6VS0xVlF1RWV4dW5qby04RDBDZmRiVnNjUXF3Qk5qV1JWbzNTY0RZMHh1bjZVZHVEV0xvTmFwZjRjRllWc1RNSnU3bmdJUjZQc29MTlE?oc=5",
+      "totalScore": 16,
+      "tags": [
+        "#ブランドアンバサダー",
+        "#タイアップ案件",
+        "#ECコマース"
+      ],
+      "fact": "トレンダーズが支援する案件として、スポーツチームのホームゲームで美容ブランド「ラブ・ライナー」の冠試合が開催された。",
+      "intent": "インフルエンサーマーケティングにとどまらず、リアルイベントやスポーツを起点としたオフラインのタッチポイント創出により、ブランドの認知拡大と購買導線強化を狙うもの。",
+      "impact": "美容領域やZ世代へのアプローチに強みを持つトレンダーズが、リアル・スポーツ連動型のプロモーションを展開した事例。VAZの注力領域である美容UGC生成やタイアップ案件における、アプローチ手法の多角化の参考になる。",
+      "agenda": "美容領域のタイアップにおいて、単なるSNS投稿に留まらないリアル連動型のパッケージ提案をどう構築すべきか？",
+      "summary": "トレンダーズがラブ・ライナーでスポーツ協賛",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2892,
+      "date": "2024-10-28",
+      "company": "TORIHADA",
+      "title": "「オムライス兄さん」プロデュース「ドヤ顔たまご」が10/28オンライン販売開始！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oSlFUOWREV3VwUmZxVG9teGJ2d1UwQ1lVa2NRMGZNNV9iRW5NMHRNZWtPbVA5Q01hRWgydl9raVNsWFVWMUtHUXBFTmRxYWU3SzNpR0l4Mnp3SzRmcGNsYVFHQzRrTkg2Tmc?oc=5",
+      "totalScore": 19.75,
+      "tags": [
+        "#自社IP・グッズ",
+        "#タレント発掘・育成"
+      ],
+      "fact": "TORIHADA所属のクリエイター「オムライス兄さん」を起用したプロデュース商品「ドヤ顔たまご」がオンラインで販売開始された。",
+      "intent": "インフルエンサー個人の認知やバズ力を単なるタイアップ案件の消費に終わらせず、自社発のフィジカルなIP・物販ビジネスへと昇華させ、継続的な収益柱を構築する狙いがある。",
+      "impact": "VAZが2026年に注力する「所属タレントのグッズ（IP）」領域と完全に合致しており、SNSの集客力をECコマースや物販に直結させるベンチマークすべき事例である。",
+      "agenda": "当社の所属タレントを起点としたオリジナルIP・グッズ開発において、EC販売までを最速でスケールさせるための体制構築はどうあるべきか？",
+      "summary": "TORIHADAがオムライス兄さんプロデュースグッズをオンライン発売",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2893,
+      "date": "2026-12-21",
+      "company": "アソビシステム",
+      "title": "log you、16thデジタルシングル「ぜんぶ好き！」を配信 | Dellows News（デロウズニュース）",
+      "url": "https://news.dellows.jp/1770297/",
+      "totalScore": 14.75,
+      "tags": [
+        "#タレント発掘・育成",
+        "#アイドル・ファンビジネス",
+        "#自社IP・グッズ"
+      ],
+      "fact": "アソビシステム所属のlog youが16thデジタルシングルを配信し、TGC静岡のオープニングアクト出演や主催公演の開催を発表した。",
+      "intent": "アイドルやアーティストの定常的な楽曲リリースと大型リアルイベント（TGC等）を連動させ、ファンエンゲージメントとIP価値を継続的に高める戦略。",
+      "impact": "VAZが2026年に注力するアイドルプロジェクトにおいて、楽曲・ライブ展開と大型イベントを起点とした露出獲得は直接的なベンチマークとなる。",
+      "agenda": "アソビシステムのアイドル展開を参考に、当社の新規アイドルグループにおいて早期に大型イベントやタイアップを獲得する導線をどう構築するか？",
+      "summary": "アソビシステム所属アーティストの楽曲配信と大型フェス出演",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2894,
+      "date": "2026-12-21",
+      "company": "Macbee Planet",
+      "title": "【セミナー聴講メモ】<b>Macbee Planet</b>（7095）新経営体制で目指す再成長。 | 三井智映子 ...",
+      "url": "https://ameblo.jp/mitsui-chieko/entry-12988154204.html",
+      "totalScore": 13.25,
+      "tags": [
+        "#新規マネタイズ事業",
+        "#資金調達・M&A"
+      ],
+      "fact": "Macbee Planetが新経営体制による再成長に向けたIRセミナーを実施した。",
+      "intent": "データ活用やLTVマーケティングに強みを持つ同社が、体制刷新を通じてさらなる事業拡大やマーケティング領域でのシェア獲得を狙う意図がある。",
+      "impact": "直接的なインフルエンサーIP領域ではないものの、アカウントDivが対峙するマーケティング予算やタイアップ案件の獲得競争において、高度なデータドリブン提案を行う競合の動向として注視すべきである。",
+      "agenda": "Macbee Planetの新体制によるデータ活用型のマーケティング手法に対し、当社のZ世代インサイトやUGC生成力をどう差別化して提案していくか？",
+      "summary": "Macbee Planetの新経営体制と再成長戦略",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2895,
+      "date": "2026-12-21",
+      "company": "Macbee Planet",
+      "title": "[<b>Macbee Planet</b> 7095] 融資・カード、対面診療などが増収を牽引。事業見通しは改善も、業績予想 ...",
+      "url": "https://irtv.jp/channel/25377",
+      "totalScore": 11.25,
+      "tags": [
+        "#資金調達・M&A",
+        "#新規マネタイズ事業"
+      ],
+      "fact": "Macbee Planetの2027年4月期第2四半期は、融資・カード等の増収を牽引に売上収益が前年同期比27.1%増となるも、減損等の影響で利益予想を下方修正した。",
+      "intent": "LTV予測に基づく高度なデータマーケティングを武器に急拡大してきたが、事業ポートフォリオの拡大に伴う一過性のコスト負担やリスク管理が課題となっている。",
+      "impact": "同社の動向はマーケティング軸の広告主側の予算配分やD2C企業の動向を測る上で重要だが、VAZの注力領域であるTikTokショップやタレントIP・美容UGCとは直接的な関連性は低い。",
+      "agenda": "広告主の予算動向やデータマーケティングの高度化が進む中、当社のタイアップ案件におけるROI証明力をいかに高めるか？",
+      "summary": "Macbee Planet、増収も一過性費用で下方修正",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2896,
+      "date": "2021-08-02",
+      "company": "株式会社Natee",
+      "title": "個人の可能性を信じる、クリエイターエコノミーカンパニーNateeの公式サイトをリニューアル！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05VXgwVjU5RHJseDBaRFJ3QzJvVVRiVDMwNEZhTFdLTGoyTFMxaWZvTXlHMWJTLTFoVENQYUdvWmQ2QkRrd3RLRURNUUh2N1dkeEFGbXZ5aHE5OWpUa2JybjN5UlBkOHlpX2c?oc=5",
+      "totalScore": 10.75,
+      "tags": [
+        "#プランニング・企画",
+        "#新規マネタイズ事業"
+      ],
+      "fact": "株式会社Nateeがクリエイターエコノミーカンパニーとしての公式サイトをリニューアルした。",
+      "intent": "競合のNateeがブランドイメージを刷新することで、Z世代向けマーケティングやTikTok特化型ソリューションの受注拡大を狙ったものと推測される。",
+      "impact": "直接的なタレント獲得やIPグッズ展開への影響は薄いが、マーケティング軸におけるブランディングや案件獲得競争においてVAZの競合としての存在感を高める動きであり注視が必要である。",
+      "agenda": "Nateeのリニューアルに見るブランディング戦略に対抗し、VAZのマーケティング優位性をどうアピールすべきか？",
+      "summary": "Nateeが公式サイトを全面リニューアル",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2897,
+      "date": "2025-10-17",
+      "company": "アソビシステム",
+      "title": "原宿カルチャーが息づく “もうひとつの東京” がニューヨークに。「SUSHIDELIC」がカフェ＆アートスペース「TOKIODELIC」としてリニューアルオープン | アソビシステム株式会社のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85SF9wRGZmcXBPUUVaWEhRWWc4c3FYbVlydWlVa29HN003Nmo4NnVaaDVtZ3dJRzQ0N1FUdDZZeWNyaE9wM2hFWnV5cEdQOXNvQVB0QjllcUdmdGVyT1JtMnZXTVp6Q2JjN3c?oc=5",
+      "totalScore": 10.5,
+      "tags": [
+        "#自社IP・グッズ",
+        "#新規マネタイズ事業"
+      ],
+      "fact": "アソビシステムがニューヨークの「SUSHIDELIC」をカフェ＆アートスペース「TOKIODELIC」としてリニューアルオープンした。",
+      "intent": "国内カルチャーの海外展開やオフライン空間を活用したIPの体験価値向上、新たな収益源の確立を狙ったものと推測される。",
+      "impact": "オフライン展開や海外進出を通じたIPマネタイズの事例であり、VAZの注力するタレントIPグッズや新規マネタイズ事業において参考となるが、直接的な領域の重なりは限定的である。",
+      "agenda": "アソビシステムの海外拠点展開のようなオフラインIPビジネスは、VAZのタレントグッズ・IP展開において今後検討すべき選択肢か？",
+      "summary": "アソビシステム、NYの拠点をリニューアル",
+      "axis": "マーケティング軸"
+    },
+    {
+      "id": 2898,
+      "date": "2026-12-16",
+      "company": "業界トレンド",
+      "title": "「昔よく見ていたのに…」日本からも追悼の声 29歳で突然この世を去った韓国の人気美容系 ...",
+      "url": "https://www.rbbtoday.com/article/2026/12/16/257444.html",
+      "totalScore": 14,
+      "tags": [
+        "#タレント発掘・育成",
+        "#美容UGC"
+      ],
+      "fact": "YouTube登録者数111万人を誇る韓国の第1世代ビューティークリエイターDaddoaさんが29歳で死去した。",
+      "intent": "Kビューティーのグローバル展開を牽引した先駆者の急逝であり、美容系クリエイターのメンタルケアや事務所のマネジメント責任が問われる業界背景がある。",
+      "impact": "美容領域に強みを持つVAZの注力領域（美容UGC生成・タレントマネジメント）において、トップクリエイターの継続性とリスク管理の重要性を示唆する事例である。",
+      "agenda": "美容系クリエイターの長期的なキャリア支援およびメンタルケア体制をどう構築すべきか？",
+      "summary": "韓国の人気美容系YouTuberの訃報と功績",
+      "axis": "タレント軸"
+    },
+    {
+      "id": 2899,
+      "date": "2026-12-16",
+      "company": "業界トレンド",
+      "title": "IMK Lincia、BitStarと提携 育成プログラムの<b>クリエイター</b>が参加 - Dellows News",
+      "url": "https://news.dellows.jp/1704029/",
+      "totalScore": 18.25,
+      "tags": [
+        "#タレント発掘・育成",
+        "#新規マネタイズ事業",
+        "#プラットフォーム動向"
+      ],
+      "fact": "IMK LinciaがBitStarと業務提携し、BitStarの育成プログラム参加クリエイターが所属を維持したまま「BUZZ YELL」の再生報酬型UGC案件に参加可能となった。",
+      "intent": "プラットフォーム側の仕様変更やショート動画市場の急拡大に伴い、トップ層だけでなく育成段階（ロングテール）のクリエイターマネタイズが業界共通の課題となっており、ネットワーク規模の拡大を急ぐ狙いがある。",
+      "impact": "VAZの注力領域である「インフルエンサーネットワーク」や「美容UGC生成」に直結する動きであり、育成層のマネタイズチャネルとして再生報酬型プラットフォーム連携は当社も検討すべきモデルである。",
+      "agenda": "当社所属・育成クリエイターの早期マネタイズおよびUGC生成力強化に向け、外部プラットフォームとの連携や自社ネットワーク開放を進めるべきか？",
+      "summary": "IMK LinciaとBitStarが提携、育成中クリエイターのUGC案件参加を解放",
+      "axis": "両方"
     }
   ],
   "competitors": [
@@ -180005,8 +181052,8 @@
   ],
   "home": {
     "monthLabel": "2026年12月",
-    "thisMonthNewsCount": 993,
-    "thisMonthAnalysisCount": 200,
+    "thisMonthNewsCount": 1043,
+    "thisMonthAnalysisCount": 205,
     "highlights": [
       {
         "id": 0,
@@ -180069,18 +181116,18 @@
     "ranking": [
       {
         "company": "業界トレンド",
-        "totalScore": 17133.75,
-        "count": 1162
+        "totalScore": 17166,
+        "count": 1164
       },
       {
         "company": "アソビシステム",
-        "totalScore": 11177,
-        "count": 672
+        "totalScore": 11202.25,
+        "count": 674
       },
       {
         "company": "トレンダーズ",
-        "totalScore": 3212.9700000000003,
-        "count": 221
+        "totalScore": 3258.4700000000003,
+        "count": 224
       },
       {
         "company": "株式会社ナハト",
@@ -180099,24 +181146,24 @@
       },
       {
         "company": "Macbee Planet",
-        "totalScore": 1740.92,
-        "count": 138
+        "totalScore": 1765.42,
+        "count": 140
       },
       {
         "company": "TORIHADA",
-        "totalScore": 1509.42,
-        "count": 97
+        "totalScore": 1529.17,
+        "count": 98
       },
       {
         "company": "株式会社Natee",
-        "totalScore": 1321.33,
-        "count": 83
+        "totalScore": 1332.08,
+        "count": 84
       }
     ],
     "topTags": [
       {
         "tag": "#新規マネタイズ事業",
-        "count": 1220
+        "count": 1227
       },
       {
         "tag": "#コンテンツ制作",
@@ -180124,15 +181171,15 @@
       },
       {
         "tag": "#自社IP・グッズ",
-        "count": 1075
+        "count": 1078
       },
       {
         "tag": "#アイドル・ファンビジネス",
-        "count": 952
+        "count": 953
       },
       {
         "tag": "#プラットフォーム動向",
-        "count": 683
+        "count": 685
       },
       {
         "tag": "#広告主動向",
@@ -180140,25 +181187,25 @@
       },
       {
         "tag": "#タレント発掘・育成",
-        "count": 537
+        "count": 541
       },
       {
         "tag": "#ECコマース",
-        "count": 518
+        "count": 520
       },
       {
         "tag": "#プランニング・企画",
-        "count": 423
+        "count": 426
       },
       {
         "tag": "#タイアップ案件",
-        "count": 316
+        "count": 317
       }
     ],
     "axisCounts": {
-      "タレント軸": 1083,
-      "マーケティング軸": 846,
-      "両方": 919,
+      "タレント軸": 1086,
+      "マーケティング軸": 853,
+      "両方": 920,
       "業界全般": 40
     },
     "tagMaster": {
